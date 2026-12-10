@@ -41,9 +41,17 @@ CLASSES_7 = [
 ]
 
 
+def _load_phikon_offline_safe():
+    """Loads owkin/phikon strictly offline from local HuggingFace cache when available."""
+    try:
+        return AutoModel.from_pretrained("owkin/phikon", local_files_only=True)
+    except Exception:
+        return AutoModel.from_pretrained("owkin/phikon")
+
+
 def load_phikon_frozen(device="cpu"):
     """Branch A: Frozen histological foundation ViT."""
-    model = AutoModel.from_pretrained("owkin/phikon")
+    model = _load_phikon_offline_safe()
     for p in model.parameters():
         p.requires_grad = False
     return model.to(device)
@@ -51,7 +59,7 @@ def load_phikon_frozen(device="cpu"):
 
 def load_phikon_finetuned(device="cpu", unfreeze_blocks=4):
     """Branch B: Phikon ViT with top-N transformer blocks unfrozen."""
-    model = AutoModel.from_pretrained("owkin/phikon")
+    model = _load_phikon_offline_safe()
     for p in model.parameters():
         p.requires_grad = False
 

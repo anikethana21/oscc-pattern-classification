@@ -1,0 +1,50 @@
+[
+  {
+    "stage": "Model_110_20X",
+    "returncode": 0,
+    "duration_minutes": 120.8,
+    "accuracy": 0.9141849529780565,
+    "macro_f1": 0.8011710653833066,
+    "best_epoch": 6
+  },
+  {
+    "stage": "Model_110_40X",
+    "returncode": 0,
+    "duration_minutes": 624.76,
+    "accuracy": 0.9403242497412901,
+    "macro_f1": 0.857986498162948,
+    "best_epoch": 2
+  },
+  {
+    "stage": "Model_111_20X",
+    "returncode": 0,
+    "duration_minutes": 231.77,
+    "accuracy": 0.9228056426332288,
+    "macro_f1": 0.82376357720015,
+    "best_epoch": 10
+  },
+  {
+    "stage": "Model_111_40X",
+    "returncode": 0,
+    "duration_minutes": 214.88,
+    "accuracy": 0.9510175922731977,
+    "macro_f1": 0.8881842725816924,
+    "best_epoch": 9
+  },
+  {
+    "stage": "Model_104_4_new20X",
+    "returncode": 0,
+    "duration_minutes": 138.08,
+    "accuracy": 0.9192789968652038,
+    "macro_f1": 0.8191137661129938,
+    "best_epoch": 10
+  },
+  {
+    "stage": "Model_104_4_new40X",
+    "returncode": 0,
+    "duration_minutes": 204.24,
+    "accuracy": 0.9365298378751293,
+    "macro_f1": 0.8625406686347326,
+    "best_epoch": 4
+  }
+]

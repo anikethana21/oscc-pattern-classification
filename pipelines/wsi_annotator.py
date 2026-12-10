@@ -31,11 +31,14 @@ import torch.nn.functional as F
 import torchvision.transforms as T
 
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
+os.environ["HF_HUB_OFFLINE"] = "1"
+os.environ["TRANSFORMERS_OFFLINE"] = "1"
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT))
 sys.path.insert(0, str(PROJECT_ROOT / "models" / "104.4_tri_branch_wsi_7class"))
 sys.path.insert(0, str(PROJECT_ROOT / "models" / "110_unified_cluster_classifier"))
+sys.path.insert(0, str(PROJECT_ROOT / "models" / "111_cross_attention_cluster_classifier"))
 
 from model104_4_architecture import Model104_4_ClassifierNet, CLASSES_7
 
@@ -76,22 +79,45 @@ def make_16_crops(img_tensor_512: torch.Tensor) -> torch.Tensor:
 
 
 def load_annotator_model(model_type: str, weights_path: Path, device: torch.device):
-    if model_type == "110":
-        from model110_architecture import Model110_UnifiedNet
-        model = Model110_UnifiedNet(num_classes=7, prototypes_per_class=2, unfreeze_blocks=4, device=device).to(device)
+    ckpt = torch.load(str(weights_path), map_location=device, weights_only=False)
+    outlier_gate = None
+    if model_type == "111":
+        from model111_architecture import Model111_CrossAttentionUnifiedNet
+        from model110_architecture import OutlierRadiusGate512
+        model = Model111_CrossAttentionUnifiedNet(
+            num_classes=7,
+            prototypes_per_class=ckpt.get("prototypes_per_class", 2),
+            cluster_dim=ckpt.get("cluster_dim", 512),
+            embed_dim=512,
+            num_heads=8,
+            unfreeze_blocks=4,
+            device=device,
+        ).to(device)
+        if isinstance(ckpt, dict) and "outlier_gate" in ckpt:
+            outlier_gate = OutlierRadiusGate512.from_dict(ckpt["outlier_gate"])
+    elif model_type == "110":
+        from model110_architecture import Model110_UnifiedNet, OutlierRadiusGate512
+        model = Model110_UnifiedNet(
+            num_classes=7,
+            prototypes_per_class=ckpt.get("prototypes_per_class", 2),
+            cluster_dim=ckpt.get("cluster_dim", 512),
+            unfreeze_blocks=4,
+            device=device,
+        ).to(device)
+        if isinstance(ckpt, dict) and "outlier_gate" in ckpt:
+            outlier_gate = OutlierRadiusGate512.from_dict(ckpt["outlier_gate"])
     else:
         model = Model104_4_ClassifierNet(num_classes=7, unfreeze_blocks=4, device=device).to(device)
 
-    ckpt = torch.load(str(weights_path), map_location=device)
     state = ckpt["model_state_dict"] if isinstance(ckpt, dict) and "model_state_dict" in ckpt else ckpt
     state = {k.replace("module.", ""): v for k, v in state.items()}
     model.load_state_dict(state)
     model.eval()
-    return model
+    return model, outlier_gate
 
 
 @torch.no_grad()
-def infer_batch(model, model_type: str, tile_paths: list[str], device: torch.device, proto_temp: float = 0.25):
+def infer_batch(model, outlier_gate, model_type: str, tile_paths: list[str], device: torch.device, proto_temp: float = 0.25):
     tf = T.Compose([
         T.ToTensor(),
         T.Normalize(mean=IMAGENET_MEAN, std=IMAGENET_STD),
@@ -107,36 +133,44 @@ def infer_batch(model, model_type: str, tile_paths: list[str], device: torch.dev
     batch_16 = torch.stack(crops_16_list, dim=0).to(device)
 
     with torch.amp.autocast("cuda" if device.type == "cuda" else "cpu"):
-        if model_type == "110":
-            logits, _, dists, _ = model(batch_16, batch_512)
-            probs_cls = F.softmax(logits, dim=-1)
-            # Compute per-class min prototype distance [B, 7]
+        if model_type in ("110", "111"):
+            logits, z_cluster, dists, _ = model(batch_16, batch_512)
+            probs_cls = F.softmax(logits.float(), dim=-1)
             B = dists.size(0)
-            dists_per_cls = dists.view(B, 7, -1).min(dim=-1).values
+            dists_per_cls = dists.float().view(B, 7, -1).min(dim=-1).values
             probs_proto = F.softmax(-dists_per_cls / proto_temp, dim=-1)
-            # Dynamic dual-head fusion (70% classification boundary + 30% prototype proximity)
             probs = (0.7 * probs_cls + 0.3 * probs_proto).cpu().numpy()
             min_dists = dists_per_cls.min(dim=-1).values.cpu().numpy()
-            return probs, min_dists
+            outlier_flags = [False] * B
+            if outlier_gate is not None:
+                protos_norm = F.normalize(model.prototypes.float(), p=2, dim=-1).cpu().numpy()
+                proto_map = model.proto_class_map.cpu().numpy()
+                z_np = z_cluster.float().cpu().numpy()
+                outlier_flags = [outlier_gate.evaluate(z_np[i], protos_norm, proto_map, CLASSES_7)["is_outlier"] for i in range(B)]
+            return probs, min_dists, outlier_flags
         else:
             logits, _, _ = model(batch_16, batch_512)
             probs = F.softmax(logits, dim=-1).cpu().numpy()
-            return probs, np.full(len(tile_paths), -1.0, dtype=np.float32)
+            return probs, np.full(len(tile_paths), -1.0, dtype=np.float32), [False] * len(tile_paths)
 
 
 def run_annotator(
     tiles_dir: Path,
     out_dir: Path,
-    model_type: str = "104.4",
+    model_type: str = "111",
+    zoom_tag: str = "40X",
     weights_path: Path | None = None,
     batch_size: int = 16,
     rearrange_mode: str = "move",
     skip_blank: bool = True,
 ):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    z_upper = zoom_tag.upper()
     if weights_path is None:
-        if model_type == "110":
-            weights_path = PROJECT_ROOT / "models" / "110_unified_cluster_classifier" / "weights" / "model110_best.pt"
+        if model_type == "111":
+            weights_path = PROJECT_ROOT / "models" / "111_cross_attention_cluster_classifier" / "weights" / f"model111_{z_upper}_best.pt"
+        elif model_type == "110":
+            weights_path = PROJECT_ROOT / "models" / "110_unified_cluster_classifier" / "weights" / f"model110_{z_upper}_best.pt"
         else:
             weights_path = PROJECT_ROOT / "models" / "104.4_tri_branch_wsi_7class" / "weights" / "model104_4_best.pt"
 
@@ -156,16 +190,16 @@ def run_annotator(
     if df_tiles.empty:
         return
 
-    model = load_annotator_model(model_type, weights_path, device)
+    model, outlier_gate = load_annotator_model(model_type, weights_path, device)
     out_dir.mkdir(parents=True, exist_ok=True)
 
     records = []
     paths = df_tiles["tile_path"].tolist()
     for start in range(0, len(paths), batch_size):
         batch_df = df_tiles.iloc[start:start + batch_size]
-        probs_batch, dists_batch = infer_batch(model, model_type, batch_df["tile_path"].tolist(), device)
+        probs_batch, dists_batch, ood_batch = infer_batch(model, outlier_gate, model_type, batch_df["tile_path"].tolist(), device)
 
-        for (_, row), probs, min_dist in zip(batch_df.iterrows(), probs_batch, dists_batch):
+        for (_, row), probs, min_dist, is_ood in zip(batch_df.iterrows(), probs_batch, dists_batch, ood_batch):
             pred_idx = int(np.argmax(probs))
             pred_cls = CLASSES_7[pred_idx]
             conf = float(probs[pred_idx])
@@ -181,10 +215,11 @@ def run_annotator(
                 "pred_class": pred_cls,
                 "confidence": conf,
                 "cluster_dist": float(min_dist),
+                "is_outlier": bool(is_ood),
                 "prob_dispersive": float(probs[CLASSES_7.index("dispersive")]),
                 "prob_noncohesive": float(probs[CLASSES_7.index("noncohesive")]),
                 "prob_cohesive": float(probs[CLASSES_7.index("cohesive")]),
-                "priority_rank": CLASS_PRIORITY_RANK[pred_cls],
+                "priority_rank": 99 if is_ood else CLASS_PRIORITY_RANK[pred_cls],
             })
 
     if not records:
@@ -207,7 +242,7 @@ def run_annotator(
         rank_counters[key] = rank_counters.get(key, 0) + 1
         rank_num = rank_counters[key]
 
-        cls_folder = CLASS_FOLDER_MAP[rec["pred_class"]]
+        cls_folder = "00_outliers_flagged" if rec.get("is_outlier") else CLASS_FOLDER_MAP[rec["pred_class"]]
         dest_dir = out_dir / rec["wsi_name"] / rec["zoom"] / cls_folder
         dest_dir.mkdir(parents=True, exist_ok=True)
 
@@ -235,10 +270,11 @@ def run_annotator(
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Stage 2: Dynamic WSI Tile Annotator & Sorter")
+    parser = argparse.ArgumentParser(description="Stage 2: Dynamic WSI Tile Annotator & Sorter (Flagship Model 111 Default)")
     parser.add_argument("--tiles_dir", type=str, default=str(PROJECT_ROOT / "generated_wsi_tiles"))
     parser.add_argument("--out_dir", type=str, default=str(PROJECT_ROOT / "wsi_mining_output"))
-    parser.add_argument("--model", type=str, choices=["104.4", "110"], default="104.4")
+    parser.add_argument("--model", type=str, choices=["111", "110", "104.4"], default="111")
+    parser.add_argument("--zoom", type=str, choices=["40X", "20X"], default="40X")
     parser.add_argument("--weights", type=str, default=None)
     parser.add_argument("--batch_size", type=int, default=16)
     parser.add_argument("--mode", type=str, choices=["move", "copy"], default="move")
@@ -248,6 +284,7 @@ def main():
         tiles_dir=Path(args.tiles_dir),
         out_dir=Path(args.out_dir),
         model_type=args.model,
+        zoom_tag=args.zoom,
         weights_path=Path(args.weights) if args.weights else None,
         batch_size=args.batch_size,
         rearrange_mode=args.mode,

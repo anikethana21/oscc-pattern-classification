@@ -36,8 +36,10 @@ Spanning multiple design generations (from baseline ResNets to multi-scale Visio
 | **Model 7** | 40x | Foundation Feature Metric Clustering | 3 Classes | 91.20% | 0.9105 | Unsupervised manifold analysis |
 | **Model 8** | 40x | Deep Phikon Domain-Adapted Classifier | 3 Classes | 93.80% | 0.9387 | Unfreezing layers 8-11 with layerwise decay |
 | **Model 9.3** | 40x | Multi-Prototype Sub-Clustering Net | 3 Classes | **94.21%** | **0.9431** | 🏆 **40x Metric Sub-Clustering Champion** (6 Centroids) |
-| **Model 104.4** | **20x** | **7-Class Gated Tri-Branch + Focal Loss ($\gamma=2$)** | **7 Classes** | **97.19%** | **0.9747** | 🏆 **Next-Gen 7-Class State-of-the-Art Screener** |
-| **Model 109.4** | **20x** | **Multi-Prototype Metric Net + Outlier Gate** | **5 Biological** | **97.33%** | **0.9750** | 🏆 **Next-Gen Biological Metric Champion** (10 Centroids) |
+| **Model 104.4** | **20x** | **7-Class Gated Tri-Branch + Focal Loss ($\gamma=2$)** | **7 Classes** | **97.19%** | **0.9747** | Legacy `dataset_20x_master` Screener (`91.93%` / `0.8191` on `2,552` raw set) |
+| **Model 109.4** | **20x** | **Multi-Prototype Metric Net + Outlier Gate** | **5 Biological** | **97.33%** | **0.9750** | Metric Clustering Champion (10 Centroids) |
+| **Model 110** | **20x / 40x** | **Gated Tri-Branch + 512-D Hypersphere + Warmup Pruning** | **7 Classes** | 91.42% / 94.03% | 0.8012 / 0.8580 | Unified Classification + Clustering Baseline |
+| **Model 111** | **40x / 20x** | **Bidirectional Cross-Attention + 512-D Hypersphere + Outlier Gate** | **7 Classes** | **95.10% / 92.28%** | **0.8882 / 0.8238** | 🏆 **NEW FLAGSHIP CHAMPION** (`E:\OSCC_Dataset` 27k Multi-Collector Benchmark) |
 
 ---
 
@@ -63,8 +65,10 @@ oscc-pattern-classification/
 │   ├── 07_phikon_cluster/            # Model 7: Latent clustering & PCA projections
 │   ├── 08_phikon_deep_vit/           # Model 8: Deep fine-tuned ViT blocks 8-11 (93.80% Acc)
 │   ├── 09_metric_clustering/         # Model 9 Suite: 9.1, 9.2, and 9.3 Champions (94.21% Acc)
-│   ├── 104.4_tri_branch_wsi_7class/  # Model 104.4: 20x 7-Class Unified Screener (97.19% Acc, 0.9747 F1)
-│   └── 109.4_metric_clustering_5class/ # Model 109.4: 20x 5-Class 10 Sub-Centroid Net (97.33% Acc, 0.9750 F1)
+│   ├── 104.4_tri_branch_wsi_7class/  # Model 104.4: Gated Tri-Branch Screener
+│   ├── 109.4_metric_clustering_5class/ # Model 109.4: 5-Class Metric Clustering Net
+│   ├── 110_unified_cluster_classifier/ # Model 110: Unified Gated Tri-Branch + 512-D Hypersphere
+│   └── 111_cross_attention_cluster_classifier/ # 🏆 Model 111 Flagship: Cross-Attention + 512-D Hypersphere + OOD Gate
 │
 ├── apps/                             # Interactive Demonstration & Clinical Applications
 │   └── streamlit_wsi_demo/           # Streamlit Web UI: Gigapixel WSI Streaming & Dynamic Heatmap
@@ -116,7 +120,7 @@ oscc-pattern-classification/
 
 ---
 
-## 🚀 Interactive Streamlit WSI Platform (Model 104.4)
+## 🚀 Interactive Flagship Streamlit Platform (Model 111 Default)
 
 An interactive diagnostic demonstrator is available for clinical Whole Slide Image (WSI) screening:
 - **Gigapixel Ingestion:** Reads up to **65,000 × 65,000 px** TIFF/WSI biopsy scans via memory-mapped pyramidal streaming (`tifffile`) with zero `MemoryError`.
@@ -125,12 +129,12 @@ An interactive diagnostic demonstrator is available for clinical Whole Slide Ima
 
 ### Launch Instructions:
 ```bash
-# Option 1: Double-click desktop shortcut
-C:\Users\anike\Desktop\LAUNCH_OSCC_MODEL104_DEMO.bat
+# Option 1: Double-click Flagship desktop shortcut
+C:\Users\anike\Desktop\LAUNCH_OSCC_MODEL111_FLAGSHIP.bat
 
 # Option 2: Command line execution
 cd D:\Project
-streamlit run apps/streamlit_wsi_demo/demo_app_104_4.py --server.port 8501
+streamlit run apps/streamlit_wsi_demo/app2.py --server.port 8501
 ```
 
 ---

@@ -9,8 +9,10 @@ from torchvision import transforms
 from PIL import Image
 import numpy as np
 
-# Set environment variable to avoid OpenMP duplicate runtime warning
+# Set environment variables for offline safety and OpenMP stability
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
+os.environ["HF_HUB_OFFLINE"] = "1"
+os.environ["TRANSFORMERS_OFFLINE"] = "1"
 
 # -----------------------------------------------------------------------------
 # Base Repository Paths
@@ -24,6 +26,8 @@ if not PROJECT_ROOT.exists():
 
 # Add models path to sys.path
 sys.path.insert(0, str(PROJECT_ROOT))
+sys.path.insert(0, str(PROJECT_ROOT / "models" / "111_cross_attention_cluster_classifier"))
+sys.path.insert(0, str(PROJECT_ROOT / "models" / "110_unified_cluster_classifier"))
 sys.path.insert(0, str(PROJECT_ROOT / "models" / "104.4_tri_branch_wsi_7class"))
 sys.path.insert(0, str(PROJECT_ROOT / "models" / "109.4_metric_clustering_5class"))
 sys.path.insert(0, str(PROJECT_ROOT / "models" / "04_cascade_series" / "4.3.2_champion_40x"))
@@ -173,32 +177,66 @@ class TriBranchWSIClassifier(nn.Module):
 # -----------------------------------------------------------------------------
 # Configuration & Class Dictionaries
 # -----------------------------------------------------------------------------
+_DISPLAY_NAMES_7 = {
+    "cohesive": "Cohesive Invasive Pattern",
+    "dysplasia": "Epithelial Dysplasia (Pre-Malignant)",
+    "noncohesive": "Non-Cohesive Invasive Pattern",
+    "dispersive": "Dispersive Invasive Cells (High Risk)",
+    "normal": "Normal Squamous Epithelium",
+    "no_feature": "Stroma / Fibrovascular / No Feature",
+    "blank": "Glass Slide / Blank Background",
+}
+_BADGE_COLORS_7 = {
+    "cohesive": "#1f77b4",
+    "dysplasia": "#ff7f0e",
+    "noncohesive": "#2ca02c",
+    "dispersive": "#d62728",
+    "normal": "#17becf",
+    "no_feature": "#7f7f7f",
+    "blank": "#bcbd22",
+}
+_CLASSES_7 = ["cohesive", "dysplasia", "noncohesive", "dispersive", "normal", "no_feature", "blank"]
+
 MODELS_CATALOG = {
-    "Model 104.4 · Tri-Branch WSI (7-Class Champion)": {
+    "Model 111 · Cross-Attention Flagship (40X 7-Class)": {
+        "id": "111",
+        "checkpoint": PROJECT_ROOT / "models" / "111_cross_attention_cluster_classifier" / "weights" / "model111_40X_best.pt",
+        "classes": _CLASSES_7,
+        "display_names": _DISPLAY_NAMES_7,
+        "badge_colors": _BADGE_COLORS_7,
+        "acc": "95.10%",
+        "f1": "0.8882",
+        "zoom": "40X High-Power (Flagship)"
+    },
+    "Model 111 · Cross-Attention Flagship (20X 7-Class)": {
+        "id": "111",
+        "checkpoint": PROJECT_ROOT / "models" / "111_cross_attention_cluster_classifier" / "weights" / "model111_20X_best.pt",
+        "classes": _CLASSES_7,
+        "display_names": _DISPLAY_NAMES_7,
+        "badge_colors": _BADGE_COLORS_7,
+        "acc": "92.28%",
+        "f1": "0.8238",
+        "zoom": "20X WSI (Flagship)"
+    },
+    "Model 110 · Gated Tri-Branch + 512-D (40X 7-Class)": {
+        "id": "110",
+        "checkpoint": PROJECT_ROOT / "models" / "110_unified_cluster_classifier" / "weights" / "model110_40X_best.pt",
+        "classes": _CLASSES_7,
+        "display_names": _DISPLAY_NAMES_7,
+        "badge_colors": _BADGE_COLORS_7,
+        "acc": "94.03%",
+        "f1": "0.8580",
+        "zoom": "40X High-Power"
+    },
+    "Model 104.4 · Legacy Tri-Branch WSI (20X 7-Class)": {
         "id": "104.4",
         "checkpoint": PROJECT_ROOT / "models" / "104.4_tri_branch_wsi_7class" / "weights" / "model104_4_best.pt",
-        "classes": ["cohesive", "dysplasia", "noncohesive", "dispersive", "normal", "no_feature", "blank"],
-        "display_names": {
-            "cohesive": "Cohesive Invasive Pattern",
-            "dysplasia": "Epithelial Dysplasia (Pre-Malignant)",
-            "noncohesive": "Non-Cohesive Invasive Pattern",
-            "dispersive": "Dispersive Invasive Cells (High Risk)",
-            "normal": "Normal Squamous Epithelium",
-            "no_feature": "Stroma / Fibrovascular / No Feature",
-            "blank": "Glass Slide / Blank Background"
-        },
-        "badge_colors": {
-            "cohesive": "#1f77b4",
-            "dysplasia": "#ff7f0e",
-            "noncohesive": "#2ca02c",
-            "dispersive": "#d62728",
-            "normal": "#17becf",
-            "no_feature": "#7f7f7f",
-            "blank": "#bcbd22"
-        },
-        "acc": "97.19%",
+        "classes": _CLASSES_7,
+        "display_names": _DISPLAY_NAMES_7,
+        "badge_colors": _BADGE_COLORS_7,
+        "acc": "97.19% (val-570)",
         "f1": "0.9747",
-        "zoom": "20x WSI"
+        "zoom": "20X WSI"
     },
     "Model 109.4 · Metric Sub-Clustering (5-Class)": {
         "id": "109.4",
@@ -322,7 +360,46 @@ input_mode = st.sidebar.radio("Select Image Source", ["Upload Custom Patch", "Pi
 def get_model(model_name: str):
     meta = MODELS_CATALOG[model_name]
     dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    
+    ckpt_path = meta["checkpoint"]
+    outlier_gate = None
+
+    if meta["id"] == "111":
+        from model111_architecture import Model111_CrossAttentionUnifiedNet
+        from model110_architecture import OutlierRadiusGate512
+        ckpt = torch.load(ckpt_path, map_location=dev, weights_only=False)
+        model = Model111_CrossAttentionUnifiedNet(
+            num_classes=len(meta["classes"]),
+            prototypes_per_class=ckpt.get("prototypes_per_class", 2),
+            cluster_dim=ckpt.get("cluster_dim", 512),
+            embed_dim=512,
+            num_heads=8,
+            unfreeze_blocks=4,
+            device=dev,
+        ).to(dev)
+        clean_dict = {k.replace("module.", ""): v for k, v in ckpt["model_state_dict"].items()}
+        model.load_state_dict(clean_dict, strict=False)
+        if "outlier_gate" in ckpt:
+            outlier_gate = OutlierRadiusGate512.from_dict(ckpt["outlier_gate"])
+        model.eval()
+        return model, dev, outlier_gate
+
+    if meta["id"] == "110":
+        from model110_architecture import Model110_UnifiedNet, OutlierRadiusGate512
+        ckpt = torch.load(ckpt_path, map_location=dev, weights_only=False)
+        model = Model110_UnifiedNet(
+            num_classes=len(meta["classes"]),
+            prototypes_per_class=ckpt.get("prototypes_per_class", 2),
+            cluster_dim=ckpt.get("cluster_dim", 512),
+            unfreeze_blocks=4,
+            device=dev,
+        ).to(dev)
+        clean_dict = {k.replace("module.", ""): v for k, v in ckpt["model_state_dict"].items()}
+        model.load_state_dict(clean_dict, strict=False)
+        if "outlier_gate" in ckpt:
+            outlier_gate = OutlierRadiusGate512.from_dict(ckpt["outlier_gate"])
+        model.eval()
+        return model, dev, outlier_gate
+
     if meta["id"] == "104.4":
         model = TriBranchWSIClassifier(num_classes=len(meta["classes"]), unfreeze_blocks=4, device=dev).to(dev)
     elif meta["id"] == "109.4":
@@ -332,18 +409,17 @@ def get_model(model_name: str):
         from m4_stage2_model import TriBranchClassifier
         model = TriBranchClassifier(num_classes=3).to(dev)
 
-    ckpt_path = meta["checkpoint"]
     if ckpt_path.exists():
-        ckpt = torch.load(ckpt_path, map_location=dev)
+        ckpt = torch.load(ckpt_path, map_location=dev, weights_only=False)
         if isinstance(ckpt, dict) and "model_state_dict" in ckpt:
             ckpt = ckpt["model_state_dict"]
         elif isinstance(ckpt, dict) and "state_dict" in ckpt:
             ckpt = ckpt["state_dict"]
         clean_dict = {k.replace("module.", ""): v for k, v in ckpt.items()}
         model.load_state_dict(clean_dict, strict=False)
-    
+
     model.eval()
-    return model, dev
+    return model, dev, outlier_gate
 
 
 # -----------------------------------------------------------------------------
@@ -370,8 +446,13 @@ if input_mode == "Upload Custom Patch":
         image_to_process = load_image_safely(uploaded)
         sample_title = uploaded.name
 else:
-    # Discover available sample tiles
-    sample_files = list((PROJECT_ROOT / "40x-20261024T155519Z-1-001" / "40x").glob("*/*.png"))
+    # Discover available sample tiles from E:\OSCC_Dataset or local fallback
+    sample_files = []
+    for cand_root in [Path(r"E:\OSCC_Dataset\40X"), Path(r"E:\OSCC_Dataset\20X")]:
+        if cand_root.exists():
+            for cls_d in sorted(cand_root.iterdir()):
+                if cls_d.is_dir():
+                    sample_files.extend(list(cls_d.glob("*.png"))[:2])
     if not sample_files:
         sample_files = list(PROJECT_ROOT.glob("**/*.png"))[:15]
     
@@ -398,7 +479,7 @@ if image_to_process is not None:
     with col2:
         st.subheader("📊 Diagnostic Prediction")
         with st.spinner("Executing deep neural inference..."):
-            model, dev = get_model(selected_model_name)
+            model, dev, outlier_gate = get_model(selected_model_name)
 
             # Preprocessing
             img_512 = image_to_process.resize((512, 512), Image.Resampling.BILINEAR)
@@ -411,19 +492,28 @@ if image_to_process is not None:
             t_512 = t_512.unsqueeze(0).to(dev)
 
             # Forward pass
+            ood_info = None
             with torch.no_grad():
                 with torch.amp.autocast("cuda" if dev.type == "cuda" else "cpu"):
-                    if model_meta["id"] == "104.4":
+                    if model_meta["id"] in ("111", "110"):
+                        logits, z_cluster, dists, _ = model(crops_16, t_512)
+                        probs_cls = F.softmax(logits.float(), dim=-1)
+                        dists_per_cls = dists.float().view(1, 7, -1).min(dim=-1).values
+                        probs_proto = F.softmax(-dists_per_cls / 0.25, dim=-1)
+                        probs = (0.7 * probs_cls + 0.3 * probs_proto).squeeze(0).cpu().numpy()
+                        if outlier_gate is not None:
+                            protos_norm = F.normalize(model.prototypes.float(), p=2, dim=-1).cpu().numpy()
+                            proto_map = model.proto_class_map.cpu().numpy()
+                            ood_info = outlier_gate.evaluate(z_cluster.float().squeeze(0).cpu().numpy(), protos_norm, proto_map, model_meta["classes"])
+                    elif model_meta["id"] == "104.4":
                         logits, latent, gate_weights = model(crops_16, t_512)
-                        weights_arr = gate_weights.squeeze(0).cpu().numpy()
+                        probs = F.softmax(logits, dim=-1).squeeze(0).cpu().numpy()
                     elif model_meta["id"] == "109.4":
                         logits, _, _, _ = model(crops_16, t_512)
-                        weights_arr = None
+                        probs = F.softmax(logits, dim=-1).squeeze(0).cpu().numpy()
                     else:
                         logits = model(crops_16, t_512) if hasattr(model, "crops") else model(t_512)
-                        weights_arr = None
-
-                probs = F.softmax(logits, dim=-1).squeeze(0).cpu().numpy()
+                        probs = F.softmax(logits, dim=-1).squeeze(0).cpu().numpy()
 
             pred_idx = int(np.argmax(probs))
             pred_class = model_meta["classes"][pred_idx]
@@ -438,6 +528,17 @@ if image_to_process is not None:
             st.metric("Top Confidence Score", f"{confidence * 100:.2f}%")
         with m_col2:
             st.metric("Pattern Category", pred_class.capitalize())
+
+        if ood_info is not None:
+            if ood_info["is_outlier"]:
+                st.warning(
+                    f"⚠️ **512-D Hypersphere Outlier Flagged** (`dist = {ood_info['min_dist']:.3f} > R_c = {ood_info['cluster_radius']:.3f}`) "
+                    f"— possible tissue fold, stain artifact, or edge anomaly."
+                )
+            else:
+                st.info(
+                    f"✅ **512-D Hypersphere Verified In-Cluster** (`dist = {ood_info['min_dist']:.3f} ≤ R_c = {ood_info['cluster_radius']:.3f}`)"
+                )
 
         st.markdown("---")
         
