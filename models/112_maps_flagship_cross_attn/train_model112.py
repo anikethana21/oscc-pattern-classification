@@ -21,7 +21,7 @@ import argparse
 from pathlib import Path
 import numpy as np
 import pandas as pd
-from PIL import Image, ImageFilter
+from PIL import Image
 
 import torch
 import torch.nn.functional as F
@@ -32,6 +32,7 @@ from sklearn.metrics import accuracy_score, f1_score, classification_report
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 os.environ["HF_HUB_OFFLINE"] = "1"
 os.environ["TRANSFORMERS_OFFLINE"] = "1"
+os.environ["MPLBACKEND"] = "Agg"
 
 MODEL_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = MODEL_DIR.parent.parent
@@ -153,7 +154,8 @@ def train_model112(
         shuffle=False,
         num_workers=num_workers,
         pin_memory=True,
-        prefetch_factor=2 if num_workers > 0 else None,
+        persistent_workers=(num_workers > 0),
+        prefetch_factor=4 if num_workers > 0 else None,
     )
 
     model = Model112_MAPSFlagshipNet(
@@ -212,7 +214,7 @@ def train_model112(
             num_workers=num_workers,
             pin_memory=True,
             drop_last=True,
-            prefetch_factor=2 if num_workers > 0 else None,
+            prefetch_factor=4 if num_workers > 0 else None,
         )
 
         model.train()

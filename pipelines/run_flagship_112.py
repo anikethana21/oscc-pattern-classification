@@ -20,6 +20,9 @@ from pathlib import Path
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 os.environ["HF_HUB_OFFLINE"] = "1"
 os.environ["TRANSFORMERS_OFFLINE"] = "1"
+os.environ["MPLBACKEND"] = "Agg"
+os.environ["PYTHONUNBUFFERED"] = "1"
+os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 PYTHON_EXE = Path(r"D:\Project\venv\Scripts\python.exe")
@@ -57,6 +60,9 @@ def run_flagship_zoom(zoom: str, manifest: Path, epochs: int, batch_size: int, n
     env["KMP_DUPLICATE_LIB_OK"] = "TRUE"
     env["HF_HUB_OFFLINE"] = "1"
     env["TRANSFORMERS_OFFLINE"] = "1"
+    env["MPLBACKEND"] = "Agg"
+    env["PYTHONUNBUFFERED"] = "1"
+    env["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
 
     cmd = [
         str(PYTHON_EXE), "-u", str(SCRIPT_112),
@@ -88,18 +94,63 @@ def run_flagship_zoom(zoom: str, manifest: Path, epochs: int, batch_size: int, n
     return res
 
 
+def run_preflight(zooms: list[str]) -> bool:
+    """Verify datasets, CUDA GPU, and 100% offline Phikon cache before starting."""
+    log("Running 100% offline pre-flight checks (GPU + datasets + Phikon cache)...")
+    for z in zooms:
+        manifest = MANIFEST_40X if z == "40X" else MANIFEST_20X
+        if not manifest.exists() or manifest.stat().st_size == 0:
+            log(f"PREFLIGHT ERROR: Missing or empty manifest: {manifest}")
+            return False
+    env = os.environ.copy()
+    env["KMP_DUPLICATE_LIB_OK"] = "TRUE"
+    env["HF_HUB_OFFLINE"] = "1"
+    env["TRANSFORMERS_OFFLINE"] = "1"
+    env["MPLBACKEND"] = "Agg"
+    code = (
+        "import sys, torch; "
+        "sys.path.insert(0, r'D:\\Project\\models\\104.4_tri_branch_wsi_7class'); "
+        "from model104_4_architecture import load_phikon_frozen; "
+        "assert torch.cuda.is_available(), 'CUDA unavailable'; "
+        "m = load_phikon_frozen('cpu'); "
+        "print('OFFLINE_OK | GPU:', torch.cuda.get_device_name(0), '| Phikon:', type(m).__name__)"
+    )
+    res = subprocess.run([str(PYTHON_EXE), "-c", code], capture_output=True, text=True, env=env)
+    if res.returncode != 0:
+        log(f"PREFLIGHT FAILED:\n{res.stdout}\n{res.stderr}")
+        return False
+    for line in res.stdout.strip().splitlines():
+        log(f"PREFLIGHT: {line}")
+    return True
+
+
 def main():
     parser = argparse.ArgumentParser(description="Flagship-Only Training Pipeline (Model 112 MAPSNet)")
     parser.add_argument("--epochs", type=int, default=12)
     parser.add_argument("--batch_size", type=int, default=8)
     parser.add_argument("--num_workers", type=int, default=4)
     parser.add_argument("--zooms", type=str, nargs="+", choices=["40X", "20X"], default=["40X", "20X"])
+    parser.add_argument("--max_hours", type=float, default=14.0)
+    parser.add_argument("--preflight_only", action="store_true", help="Verify offline cache, datasets, and CUDA then exit without training")
     args = parser.parse_args()
+
+    if not run_preflight(args.zooms):
+        raise SystemExit(1)
+
+    if args.preflight_only:
+        log("PREFLIGHT INITIALIZATION READY (Training paused — waiting for start command).")
+        return
 
     prevent_windows_sleep(True)
     summary = []
+    overall_start = time.time()
     try:
-        for zoom in args.zooms:
+        for idx, zoom in enumerate(args.zooms):
+            elapsed_hrs = (time.time() - overall_start) / 3600.0
+            if idx > 0 and elapsed_hrs >= args.max_hours:
+                log(f"SKIPPING Model_112_MAPS_{zoom}: time budget ({args.max_hours:.1f}h) reached (elapsed {elapsed_hrs:.2f}h).")
+                summary.append({"stage": f"Model_112_MAPS_{zoom}", "returncode": -1, "skipped": True, "reason": "time_budget"})
+                continue
             manifest = MANIFEST_40X if zoom == "40X" else MANIFEST_20X
             res = run_flagship_zoom(zoom, manifest, args.epochs, args.batch_size, args.num_workers)
             summary.append(res)
