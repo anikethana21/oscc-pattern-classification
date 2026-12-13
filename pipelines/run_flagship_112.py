@@ -22,7 +22,6 @@ os.environ["HF_HUB_OFFLINE"] = "1"
 os.environ["TRANSFORMERS_OFFLINE"] = "1"
 os.environ["MPLBACKEND"] = "Agg"
 os.environ["PYTHONUNBUFFERED"] = "1"
-os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 PYTHON_EXE = Path(r"D:\Project\venv\Scripts\python.exe")
@@ -62,7 +61,7 @@ def run_flagship_zoom(zoom: str, manifest: Path, epochs: int, batch_size: int, n
     env["TRANSFORMERS_OFFLINE"] = "1"
     env["MPLBACKEND"] = "Agg"
     env["PYTHONUNBUFFERED"] = "1"
-    env["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
+    env.pop("PYTORCH_CUDA_ALLOC_CONF", None)
 
     cmd = [
         str(PYTHON_EXE), "-u", str(SCRIPT_112),
@@ -127,7 +126,7 @@ def run_preflight(zooms: list[str]) -> bool:
 def main():
     parser = argparse.ArgumentParser(description="Flagship-Only Training Pipeline (Model 112 MAPSNet)")
     parser.add_argument("--epochs", type=int, default=12)
-    parser.add_argument("--batch_size", type=int, default=8)
+    parser.add_argument("--batch_size", type=int, default=6)
     parser.add_argument("--num_workers", type=int, default=4)
     parser.add_argument("--zooms", type=str, nargs="+", choices=["40X", "20X"], default=["40X", "20X"])
     parser.add_argument("--max_hours", type=float, default=14.0)

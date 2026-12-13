@@ -150,12 +150,12 @@ def train_model112(
 
     val_loader = DataLoader(
         OSCC112Dataset(val_df, mode="val"),
-        batch_size=batch_size * 2,
+        batch_size=batch_size,
         shuffle=False,
         num_workers=num_workers,
         pin_memory=True,
         persistent_workers=(num_workers > 0),
-        prefetch_factor=4 if num_workers > 0 else None,
+        prefetch_factor=2 if num_workers > 0 else None,
     )
 
     model = Model112_MAPSFlagshipNet(
@@ -214,7 +214,7 @@ def train_model112(
             num_workers=num_workers,
             pin_memory=True,
             drop_last=True,
-            prefetch_factor=4 if num_workers > 0 else None,
+            prefetch_factor=2 if num_workers > 0 else None,
         )
 
         model.train()
@@ -244,15 +244,18 @@ def train_model112(
 
             total_loss += loss.item() * labels.size(0)
             outliers_pruned += n_out
-            if (step + 1) % 50 == 0 or (step + 1) == len(train_loader):
+            if (step + 1) % 25 == 0 or (step + 1) == len(train_loader):
                 print(f"  [112 {tag} Ep {ep:02d}/{epochs:02d} | Step {step+1:03d}/{len(train_loader):03d}] Loss: {loss.item():.4f} (Arc {c_loss.item():.4f}, Clust {cl_loss.item():.4f})", flush=True)
+
+        if device.type == "cuda":
+            torch.cuda.empty_cache()
 
         # Validation WITHOUT labels passed into LesionMarginLoss (pure leak-free cosine logits!)
         model.eval()
         val_preds, val_targets = [], []
         val_loss = 0.0
         with torch.no_grad():
-            for img_512, labels, _, _ in val_loader:
+            for vstep, (img_512, labels, _, _) in enumerate(val_loader):
                 img_512 = img_512.to(device, non_blocking=True)
                 labels_dev = labels.to(device, non_blocking=True)
                 crops_16 = make_16_crops_batch(img_512)
@@ -262,6 +265,8 @@ def train_model112(
                 val_loss += v_loss.item() * labels.size(0)
                 val_preds.extend(torch.argmax(logits, dim=-1).cpu().numpy().tolist())
                 val_targets.extend(labels.numpy().tolist())
+                if (vstep + 1) % 100 == 0 or (vstep + 1) == len(val_loader):
+                    print(f"  [112 {tag} Ep {ep:02d}/{epochs:02d} | Val {vstep+1:03d}/{len(val_loader):03d}] Running Val...", flush=True)
 
         val_loss /= max(1, len(val_targets))
         scheduler.step(val_loss)
