@@ -39,6 +39,7 @@ sys.path.insert(0, str(PROJECT_ROOT))
 sys.path.insert(0, str(PROJECT_ROOT / "models" / "104.4_tri_branch_wsi_7class"))
 sys.path.insert(0, str(PROJECT_ROOT / "models" / "110_unified_cluster_classifier"))
 sys.path.insert(0, str(PROJECT_ROOT / "models" / "111_cross_attention_cluster_classifier"))
+sys.path.insert(0, str(PROJECT_ROOT / "models" / "112_maps_flagship_cross_attn"))
 
 from model104_4_architecture import Model104_4_ClassifierNet, CLASSES_7
 
@@ -81,7 +82,21 @@ def make_16_crops(img_tensor_512: torch.Tensor) -> torch.Tensor:
 def load_annotator_model(model_type: str, weights_path: Path, device: torch.device):
     ckpt = torch.load(str(weights_path), map_location=device, weights_only=False)
     outlier_gate = None
-    if model_type == "111":
+    if model_type == "112":
+        from model112_architecture import Model112_MAPSFlagshipNet
+        from model110_architecture import OutlierRadiusGate512
+        model = Model112_MAPSFlagshipNet(
+            num_classes=7,
+            prototypes_per_class=ckpt.get("prototypes_per_class", 2),
+            cluster_dim=ckpt.get("cluster_dim", 512),
+            embed_dim=512,
+            num_heads=8,
+            unfreeze_blocks=4,
+            device=device,
+        ).to(device)
+        if isinstance(ckpt, dict) and "outlier_gate" in ckpt:
+            outlier_gate = OutlierRadiusGate512.from_dict(ckpt["outlier_gate"])
+    elif model_type == "111":
         from model111_architecture import Model111_CrossAttentionUnifiedNet
         from model110_architecture import OutlierRadiusGate512
         model = Model111_CrossAttentionUnifiedNet(
@@ -133,7 +148,7 @@ def infer_batch(model, outlier_gate, model_type: str, tile_paths: list[str], dev
     batch_16 = torch.stack(crops_16_list, dim=0).to(device)
 
     with torch.amp.autocast("cuda" if device.type == "cuda" else "cpu"):
-        if model_type in ("110", "111"):
+        if model_type in ("110", "111", "112"):
             logits, z_cluster, dists, _ = model(batch_16, batch_512)
             probs_cls = F.softmax(logits.float(), dim=-1)
             B = dists.size(0)
@@ -167,7 +182,9 @@ def run_annotator(
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     z_upper = zoom_tag.upper()
     if weights_path is None:
-        if model_type == "111":
+        if model_type == "112":
+            weights_path = PROJECT_ROOT / "models" / "112_maps_flagship_cross_attn" / "weights" / f"model112_{z_upper}_best.pt"
+        elif model_type == "111":
             weights_path = PROJECT_ROOT / "models" / "111_cross_attention_cluster_classifier" / "weights" / f"model111_{z_upper}_best.pt"
         elif model_type == "110":
             weights_path = PROJECT_ROOT / "models" / "110_unified_cluster_classifier" / "weights" / f"model110_{z_upper}_best.pt"
@@ -273,7 +290,7 @@ def main():
     parser = argparse.ArgumentParser(description="Stage 2: Dynamic WSI Tile Annotator & Sorter (Flagship Model 111 Default)")
     parser.add_argument("--tiles_dir", type=str, default=str(PROJECT_ROOT / "generated_wsi_tiles"))
     parser.add_argument("--out_dir", type=str, default=str(PROJECT_ROOT / "wsi_mining_output"))
-    parser.add_argument("--model", type=str, choices=["111", "110", "104.4"], default="111")
+    parser.add_argument("--model", type=str, choices=["112", "111", "110", "104.4"], default="111")
     parser.add_argument("--zoom", type=str, choices=["40X", "20X"], default="40X")
     parser.add_argument("--weights", type=str, default=None)
     parser.add_argument("--batch_size", type=int, default=16)

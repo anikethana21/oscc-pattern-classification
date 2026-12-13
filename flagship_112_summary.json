@@ -1,0 +1,18 @@
+[
+  {
+    "stage": "Model_112_MAPS_40X",
+    "returncode": 0,
+    "duration_minutes": 153.91,
+    "accuracy": 0.9527423249396344,
+    "macro_f1": 0.8885867797828553,
+    "best_epoch": 9
+  },
+  {
+    "stage": "Model_112_MAPS_20X",
+    "returncode": 0,
+    "duration_minutes": 135.33,
+    "accuracy": 0.905564263322884,
+    "macro_f1": 0.8189543796421533,
+    "best_epoch": 11
+  }
+]
