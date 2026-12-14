@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSCC · MAPS-Flagship | Digital Pathology &amp; Risk Stratification</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- Full-bleed dark cellular histopathology backdrop -->
+  <div class="hero-backdrop" aria-hidden="true"></div>
+  <div class="hero-vignette" aria-hidden="true"></div>
+  <canvas id="bio-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Frosted Glass Header -->
+  <header class="glass-navbar">
+    <div class="nav-inner">
+      <button class="brand-lockup" data-nav="home" type="button" title="Return to Home Analyzer">
+        <span class="brand-reticle" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <circle cx="18" cy="18" r="14" stroke="url(#brandGrad)" stroke-width="1.6" stroke-dasharray="6 3"/>
+            <circle cx="18" cy="18" r="7.5" stroke="#22d3ee" stroke-width="1.5"/>
+            <circle cx="18" cy="18" r="2.6" fill="#ff3b6b"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22d3ee"/>
+                <stop offset="1" stop-color="#ff3b6b"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">OSCC</span>
+          <span class="brand-sub">MAPS-FLAGSHIP · 7-CLASS AI</span>
+        </span>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <button class="nav-link active" data-nav="home" type="button">HOME</button>
+        <button class="nav-link" data-nav="wsi" type="button">WSI SCANNER</button>
+        <button class="nav-link" data-nav="arch" type="button">ARCHITECTURE</button>
+        <button class="nav-link" data-nav="about" type="button">ABOUT</button>
+        <button class="nav-link" data-nav="contact" type="button">CONTACT</button>
+      </nav>
+
+      <div class="hardware-pill glass-pill" id="gpu-pill" title="Active PyTorch Execution Device">
+        <span class="pulse-dot"></span>
+        <span id="gpu-label">Connecting CUDA…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- ==================== VIEW 1: HOME (ANALYZER) ==================== -->
+    <section id="view-home" class="view-section active">
+      <div class="glass-card hero-card">
+        <div class="hero-kicker">
+          <span class="kicker-chip">7-CLASS HISTOPATHOLOGY</span>
+          <span class="kicker-chip kicker-accent" id="hero-model-badge">MODEL 112 · MAPS-FLAGSHIP 40X</span>
+        </div>
+
+        <h1 class="hero-title">OSCC Detection &amp; Risk Stratification</h1>
+        <p class="hero-subtitle">
+          Cross-Attention Tri-Branch Vision Transformer with TokenFiLM &amp; 512-D Hypersphere OOD Gate
+        </p>
+
+        <!-- Frosted Control Strip -->
+        <div class="control-strip">
+          <div class="select-wrap">
+            <label for="model-select">Active Neural Model</label>
+            <select id="model-select" class="glass-select"></select>
+          </div>
+          <div class="model-stats-mini" id="model-stats-mini">
+            <div class="stat-chip">
+              <span class="stat-k">Val Acc</span>
+              <span class="stat-v" id="stat-acc">95.27%</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-k">Macro-F1</span>
+              <span class="stat-v" id="stat-f1">0.8886</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-k">Optics</span>
+              <span class="stat-v" id="stat-zoom">40X</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drag & Drop Zone (Paper Fig. 11 inspired) -->
+        <div id="patch-dropzone" class="glass-dropzone" tabindex="0" role="button" aria-label="Drop histopathology image or click to browse">
+          <input id="patch-file-input" type="file" accept=".jpg,.jpeg,.png,.tif,.tiff,.svs" hidden />
+          <div class="dropzone-empty" id="dropzone-empty">
+            <div class="drop-icon-ring">
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                <path d="M24 32V12M24 12L16 20M24 12L32 20" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 30v4a4 4 0 0 0 4 4h20a4 4 0 0 0 4-4v-4" stroke="rgba(226,232,240,0.65)" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <p class="drop-primary">Drop your histopathology image here or <span class="text-cyan">click to browse</span></p>
+            <p class="drop-secondary">Supported: PNG, JPG, Pyramidal TIFF / SVS (Memory-Safe)</p>
+          </div>
+
+          <div class="dropzone-selected hidden" id="dropzone-selected">
+            <img id="staged-thumb" src="" alt="Selected histopathology tile preview" />
+            <div class="staged-meta">
+              <span class="staged-badge">READY FOR CUDA INFERENCE</span>
+              <h3 id="staged-name">tile.png</h3>
+              <p id="staged-hint">Click to swap image or press Analyze below</p>
+            </div>
+            <button type="button" class="btn-glass-ghost" id="btn-clear-staged">Change</button>
+          </div>
+        </div>
+
+        <!-- Quick Dataset Sample Strip -->
+        <div class="sample-tray-wrap" id="sample-tray-wrap">
+          <div class="tray-header">
+            <span>Quick Demo Tiles <small>(E:\OSCC_Dataset)</small></span>
+            <span class="tray-filter" id="sample-count-label">Loading library…</span>
+          </div>
+          <div class="sample-pills" id="sample-pills"></div>
+        </div>
+
+        <!-- CTA Button -->
+        <div class="cta-row">
+          <button id="btn-analyze" class="btn-cyber-cta" type="button">
+            <span class="cta-shine"></span>
+            <span class="cta-label">ANALYZE IMAGE</span>
+            <span class="cta-arrow">→</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ===== PROJECT-THEMED NEURAL SCAN LOADER ===== -->
+      <div id="scan-theater" class="glass-card scan-theater hidden" aria-live="polite">
+        <div class="scan-theater-grid">
+          <!-- Microscope Laser Viewport -->
+          <div class="scope-stage glass-subtile">
+            <div class="scope-frame">
+              <img id="loader-scan-img" src="" alt="Scanning pathology tile" />
+              <div class="scope-grid-overlay"></div>
+              <div class="laser-beam"></div>
+              <div class="reticle corner tl"></div>
+              <div class="reticle corner tr"></div>
+              <div class="reticle corner bl"></div>
+              <div class="reticle corner br"></div>
+              <div class="scope-hud">
+                <span>SCAN · ROI 512×512</span>
+                <span id="hud-coords">16× CROP TOKENS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animated Tri-Branch + 512-D Hypersphere Neural Flow -->
+          <div class="neural-stage">
+            <div class="neural-header">
+              <span class="loader-badge">CUDA TENSOR CORE PIPELINE ACTIVE</span>
+              <h2 id="loader-stage-title">Executing Cross-Attention Fusion…</h2>
+              <p id="loader-stage-sub">Aligning frozen Phikon foundation context with localized oral chromatin morphology</p>
+            </div>
+
+            <div class="neural-svg-wrap">
+              <svg viewBox="0 0 540 210" class="neural-flow-svg" role="img" aria-label="Tri-Branch Neural Inference Animation">
+                <defs>
+                  <linearGradient id="flowCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.2"/>
+                    <stop offset="50%" stop-color="#22d3ee" stop-opacity="1"/>
+                    <stop offset="100%" stop-color="#a855f7" stop-opacity="0.9"/>
+                  </linearGradient>
+                  <linearGradient id="flowRose" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#ff3b6b" stop-opacity="0.25"/>
+                    <stop offset="50%" stop-color="#ff3b6b" stop-opacity="1"/>
+                    <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.95"/>
+                  </linearGradient>
+                  <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+                    <feGaussianBlur stdDeviation="4" result="blur"/>
+                    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                  </filter>
+                </defs>
+
+                <!-- Paths from 3 branches to Cross-Attention Core -->
+                <path id="path-a" d="M 136 42 C 205 42, 200 105, 258 105" stroke="url(#flowCyan)" stroke-width="2.2" fill="none" stroke-dasharray="7 5" class="flow-dash"/>
+                <path id="path-b" d="M 136 105 L 258 105" stroke="url(#flowRose)" stroke-width="2.6" fill="none" stroke-dasharray="7 5" class="flow-dash"/>
+                <path id="path-c" d="M 136 168 C 205 168, 200 105, 258 105" stroke="url(#flowCyan)" stroke-width="2.2" fill="none" stroke-dasharray="7 5" class="flow-dash"/>
+                <!-- Path from Core to 512-D Hypersphere -->
+                <path id="path-out" d="M 342 105 L 420 105" stroke="url(#flowRose)" stroke-width="2.6" fill="none" stroke-dasharray="6 4" class="flow-dash"/>
+
+                <!-- Branch Nodes -->
+                <g transform="translate(18, 22)">
+                  <rect width="118" height="40" rx="10" fill="rgba(15,23,42,0.8)" stroke="#22d3ee" stroke-opacity="0.65"/>
+                  <text x="59" y="18" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700">PHIKON-A</text>
+                  <text x="59" y="32" text-anchor="middle" fill="#22d3ee" font-size="8.5">Frozen ViT Anchor</text>
+                </g>
+                <g transform="translate(18, 85)">
+                  <rect width="118" height="40" rx="10" fill="rgba(15,23,42,0.8)" stroke="#ff3b6b" stroke-opacity="0.8"/>
+                  <text x="59" y="18" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">PHIKON-B</text>
+                  <text x="59" y="32" text-anchor="middle" fill="#ff7ca0" font-size="8.5">Oral Fine-Tuned</text>
+                </g>
+                <g transform="translate(18, 148)">
+                  <rect width="118" height="40" rx="10" fill="rgba(15,23,42,0.8)" stroke="#38bdf8" stroke-opacity="0.65"/>
+                  <text x="59" y="18" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700">TILE-CNN</text>
+                  <text x="59" y="32" text-anchor="middle" fill="#38bdf8" font-size="8.5">Nuclear Texture</text>
+                </g>
+
+                <!-- Cross-Attention + TokenFiLM Core -->
+                <g transform="translate(300, 105)" filter="url(#glowSoft)">
+                  <circle r="40" fill="rgba(16,24,44,0.9)" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.7"/>
+                  <circle r="31" fill="none" stroke="#ff3b6b" stroke-width="1.6" stroke-dasharray="14 8" class="spin-slow"/>
+                  <text y="-3" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="700">X-ATTN</text>
+                  <text y="11" text-anchor="middle" fill="#22d3ee" font-size="8.5">+ FiLM</text>
+                </g>
+
+                <!-- 512-D Hypersphere Orbital Ring -->
+                <g transform="translate(468, 105)">
+                  <circle r="48" fill="rgba(12,18,34,0.85)" stroke="rgba(148,163,184,0.35)" stroke-width="1"/>
+                  <ellipse rx="42" ry="18" fill="none" stroke="#22d3ee" stroke-width="1.3" stroke-opacity="0.85" class="orbit-a"/>
+                  <ellipse rx="42" ry="18" fill="none" stroke="#ff3b6b" stroke-width="1.3" stroke-opacity="0.85" class="orbit-b"/>
+                  <circle r="10" fill="#22d3ee" fill-opacity="0.25" stroke="#22d3ee" stroke-width="1.5"/>
+                  <text y="3" text-anchor="middle" fill="#f8fafc" font-size="9.5" font-weight="700">512-D</text>
+                  <text y="62" text-anchor="middle" fill="#cbd5e1" font-size="8.5">S⁵¹¹ Hypersphere</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="pipeline-steps">
+              <div class="p-step active" data-step="0"><span>01</span> 16× 224² Crops</div>
+              <div class="p-step" data-step="1"><span>02</span> Bi-Dir Cross-Attn</div>
+              <div class="p-step" data-step="2"><span>03</span> TokenFiLM Pool</div>
+              <div class="p-step" data-step="3"><span>04</span> Outlier Gate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== STAGGERED GLASS RESULTS BENTO ===== -->
+      <div id="results-section" class="results-section hidden">
+        <div class="results-banner glass-card" id="res-banner">
+          <div class="banner-left">
+            <div class="banner-eyebrow">
+              <span class="risk-pill" id="res-risk-tier">RISK STRATIFICATION</span>
+              <span class="time-pill" id="res-runtime">0 ms · CUDA</span>
+              <span class="time-pill" id="res-dim">512 × 512 px</span>
+            </div>
+            <h2 id="res-label" class="res-main-title">Cohesive Invasive Pattern</h2>
+            <p id="res-note" class="res-note"></p>
+          </div>
+
+          <div class="banner-gauge">
+            <svg viewBox="0 0 120 120" class="conf-gauge">
+              <circle cx="60" cy="60" r="50" class="gauge-track"/>
+              <circle cx="60" cy="60" r="50" class="gauge-arc" id="res-gauge-arc"/>
+            </svg>
+            <div class="gauge-center">
+              <span id="res-conf-num">0%</span>
+              <small>CONFIDENCE</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-grid">
+          <!-- Tile 1: Spatial Patch Preview + 4x4 Attention Heatmap -->
+          <div class="glass-card result-tile">
+            <div class="tile-head">
+              <div>
+                <h3>Histology &amp; Spatial Attention</h3>
+                <p class="tile-sub" id="spatial-subtitle">4×4 TokenFiLM Cross-Attention Saliency</p>
+              </div>
+              <div class="heatmap-controls" id="heatmap-controls">
+                <label class="toggle-chip">
+                  <input type="checkbox" id="toggle-saliency" checked />
+                  <span>Attention Grid</span>
+                </label>
+              </div>
+            </div>
+            <div class="result-img-wrap">
+              <img id="res-preview-img" src="" alt="Analyzed Histopathology Tile" />
+              <div id="saliency-grid" class="saliency-grid" aria-hidden="true"></div>
+            </div>
+            <div id="branch-bars-wrap" class="branch-bars hidden"></div>
+          </div>
+
+          <!-- Tile 2: 512-D Hypersphere & OOD Gate -->
+          <div class="glass-card result-tile">
+            <div class="tile-head">
+              <div>
+                <h3>512-D Hypersphere &amp; OOD Gate</h3>
+                <p class="tile-sub">ArcFace Margin + Multi-Prototype Cosine Radius</p>
+              </div>
+              <span class="ood-status-chip" id="ood-badge">ACTIVE</span>
+            </div>
+
+            <div class="ood-meter-card glass-subtile" id="ood-panel">
+              <div class="ood-row">
+                <div>
+                  <span class="ood-lbl">Closest Manifold Prototype</span>
+                  <strong id="ood-closest-cls">—</strong>
+                </div>
+                <div class="text-right">
+                  <span class="ood-lbl">Cosine Radius Ratio</span>
+                  <strong id="ood-dist-text">—</strong>
+                </div>
+              </div>
+              <div class="ood-bar-track">
+                <div class="ood-bar-fill" id="ood-bar-fill"></div>
+                <div class="ood-thresh-marker" title="Learned 2.5-Sigma Cluster Boundary"></div>
+              </div>
+              <p class="ood-caption" id="ood-caption"></p>
+            </div>
+
+            <!-- Action Export Bar -->
+            <div class="tile-actions">
+              <button type="button" class="btn-glass-sm" id="btn-export-json">Export Diagnostic JSON</button>
+              <button type="button" class="btn-glass-sm" id="btn-send-to-wsi">Open in WSI Grid Scanner →</button>
+            </div>
+          </div>
+
+          <!-- Tile 3: Full 7-Class Probability Distribution -->
+          <div class="glass-card result-tile result-tile-wide">
+            <div class="tile-head">
+              <div>
+                <h3>Complete Class Probability Distribution</h3>
+                <p class="tile-sub">Fused ArcFace Cosine + Multi-Prototype Manifold Posterior</p>
+              </div>
+              <span class="tile-sub" id="res-model-used">Model 112 (40X)</span>
+            </div>
+            <div id="prob-bars-list" class="prob-bars-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: WSI GRID SCANNER ==================== -->
+    <section id="view-wsi" class="view-section hidden">
+      <div class="glass-card wsi-control-card">
+        <div class="hero-kicker">
+          <span class="kicker-chip">GIGAPIXEL-SAFE TILING</span>
+          <span class="kicker-chip kicker-accent">PYRAMIDAL TIFF / SVS / LARGE PATCHES</span>
+        </div>
+        <h2 class="section-title">Dynamic Whole-Slide Grid Scanner</h2>
+        <p class="section-sub">
+          Automatically partitions whole-slide fields into uniform micro-patches, filters empty glass, and maps regional invasive patterns in batched CUDA passes.
+        </p>
+
+        <div class="wsi-controls-row">
+          <div class="select-wrap">
+            <label for="wsi-model-select">Scanner Model</label>
+            <select id="wsi-model-select" class="glass-select"></select>
+          </div>
+          <div class="select-wrap">
+            <label for="wsi-grid-select">Grid Resolution</label>
+            <select id="wsi-grid-select" class="glass-select">
+              <option value="3">3 × 3 (9 Regions)</option>
+              <option value="4" selected>4 × 4 (16 Regions)</option>
+              <option value="6">6 × 6 (36 Regions)</option>
+              <option value="8">8 × 8 (64 Regions)</option>
+            </select>
+          </div>
+          <label class="toggle-chip glass-check">
+            <input type="checkbox" id="wsi-skip-blank" checked />
+            <span>Skip Empty Glass Tiles</span>
+          </label>
+        </div>
+
+        <div id="wsi-dropzone" class="glass-dropzone glass-dropzone-sm" tabindex="0" role="button">
+          <input id="wsi-file-input" type="file" accept=".jpg,.jpeg,.png,.tif,.tiff,.svs" hidden />
+          <p class="drop-primary" id="wsi-drop-label">Drop a large WSI slide / TIFF here or <span class="text-cyan">browse file</span> (or reuse staged image)</p>
+        </div>
+
+        <div class="cta-row">
+          <button id="btn-wsi-scan" class="btn-cyber-cta" type="button">
+            <span class="cta-shine"></span>
+            <span class="cta-label">RUN WSI GRID SCAN</span>
+            <span class="cta-arrow">→</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- WSI Loading State -->
+      <div id="wsi-loader" class="glass-card wsi-loader hidden">
+        <div class="wsi-pulse-ring"></div>
+        <h3>Scanning Slide Regions on RTX 4070…</h3>
+        <p>Extracting tissue patches, running batched Cross-Attention inference &amp; constructing risk heatmap</p>
+      </div>
+
+      <!-- WSI Results Canvas -->
+      <div id="wsi-results" class="wsi-results hidden">
+        <div class="glass-card wsi-verdict-banner">
+          <div>
+            <span class="risk-pill" id="wsi-verdict-pill">SLIDE RISK SUMMARY</span>
+            <h3 id="wsi-verdict-title">—</h3>
+          </div>
+          <div class="wsi-kpis" id="wsi-kpis"></div>
+        </div>
+
+        <div class="wsi-split-grid">
+          <div class="glass-card result-tile">
+            <div class="tile-head">
+              <div>
+                <h3>Interactive WSI Classification Map</h3>
+                <p class="tile-sub">Click any grid region to inspect patch probabilities</p>
+              </div>
+              <label class="toggle-chip">
+                <input type="checkbox" id="wsi-overlay-toggle" checked />
+                <span>Show Class Overlay</span>
+              </label>
+            </div>
+            <div class="wsi-canvas-stage" id="wsi-canvas-stage">
+              <img id="wsi-preview-img" src="" alt="Whole Slide Overview" />
+              <div id="wsi-grid-overlay" class="wsi-grid-overlay"></div>
+            </div>
+          </div>
+
+          <div class="glass-card result-tile">
+            <div class="tile-head">
+              <div>
+                <h3>Region Inspector &amp; Breakdown</h3>
+                <p class="tile-sub">Slide class proportions + selected tile diagnostics</p>
+              </div>
+            </div>
+            <div id="wsi-summary-bars" class="prob-bars-list"></div>
+            <div class="selected-tile-box glass-subtile" id="wsi-tile-inspector">
+              <p class="muted">Click a tile on the slide map to view its top-3 class predictions &amp; hypersphere distance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: ARCHITECTURE ==================== -->
+    <section id="view-arch" class="view-section hidden">
+      <div class="glass-card">
+        <div class="hero-kicker">
+          <span class="kicker-chip">MODEL 112 · MAPS-FLAGSHIP</span>
+          <span class="kicker-chip kicker-accent">BIDIRECTIONAL CROSS-ATTENTION + FILM</span>
+        </div>
+        <h2 class="section-title">Neural Architecture &amp; Benchmark Evolution</h2>
+        <p class="section-sub">
+          From single-branch baselines to dual-scale 40X/20X Multi-Prototype Riemannian Metric Learning &amp; LesionMargin ArcFace geometry.
+        </p>
+
+        <div class="arch-pipeline-cards">
+          <div class="glass-subtile arch-stage-card">
+            <span class="stage-num">01</span>
+            <h4>Tri-Branch Encoding</h4>
+            <p>16 localized 224×224 crops traverse Frozen Phikon-A &amp; Oral Fine-Tuned Phikon-B ViT-Base backbones, paired with a 512×512 TileCNN chromatin extractor.</p>
+          </div>
+          <div class="glass-subtile arch-stage-card">
+            <span class="stage-num">02</span>
+            <h4>Bidirectional Cross-Attention</h4>
+            <p>TileCNN tokens cross-attend with oral Phikon-B (<code>xattn_local_oral</code>) and then anchor against frozen Phikon-A (<code>xattn_anchor_scale</code>) via 8-head attention.</p>
+          </div>
+          <div class="glass-subtile arch-stage-card">
+            <span class="stage-num">03</span>
+            <h4>TokenFiLM &amp; Pool</h4>
+            <p>Feature-wise Linear Modulation dynamically rescales each spatial token via global context <code>tokens * (gamma + 1) + beta</code> before learned attention pooling.</p>
+          </div>
+          <div class="glass-subtile arch-stage-card">
+            <span class="stage-num">04</span>
+            <h4>512-D Hypersphere + OOD</h4>
+            <p>L2-normalized embeddings enter ArcFace <code>LesionMarginLoss</code> (<code>s=30, m=0.50</code>) and 14 sub-class prototypes with <code>OutlierRadiusGate512</code> anomaly detection.</p>
+          </div>
+        </div>
+
+        <h3 class="sub-heading">Verified Model Lineage &amp; Validation Scorecard</h3>
+        <div class="table-scroll">
+          <table class="glass-table" id="arch-table">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Optical Zoom</th>
+                <th>Classes</th>
+                <th>Val Accuracy</th>
+                <th>Macro-F1</th>
+                <th>Key Architectural Innovation</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: ABOUT ==================== -->
+    <section id="view-about" class="view-section hidden">
+      <div class="glass-card">
+        <div class="hero-kicker">
+          <span class="kicker-chip">CLINICAL HISTOPATHOLOGY</span>
+          <span class="kicker-chip kicker-accent">7-CLASS OSCC CONTINUUM</span>
+        </div>
+        <h2 class="section-title">About the OSCC Pattern Stratification Platform</h2>
+        <p class="section-sub">
+          Designed for automated risk stratification across H&amp;E whole-slide images — distinguishing aggressive single-cell dispersive fronts from cohesive islands, pre-malignant dysplasia, normal epithelium, and optical slide artifacts.
+        </p>
+
+        <div id="taxonomy-cards" class="taxonomy-grid"></div>
+
+        <h3 class="sub-heading team-heading">Project Team &amp; Faculty Guides</h3>
+        <div class="credits-grid">
+          <div class="glass-subtile credit-card">
+            <span class="credit-role">RESEARCH &amp; ENGINEERING TEAM</span>
+            <ul class="credit-list">
+              <li><span class="credit-avatar">AG</span><span>Akshay G B</span></li>
+              <li><span class="credit-avatar">AS</span><span>Amrutha S G</span></li>
+              <li><span class="credit-avatar">AR</span><span>Anikethana Reddy J L</span></li>
+              <li><span class="credit-avatar">DB</span><span>Durgesh B</span></li>
+            </ul>
+          </div>
+          <div class="glass-subtile credit-card credit-guides">
+            <span class="credit-role">FACULTY GUIDES</span>
+            <ul class="credit-list">
+              <li><span class="credit-avatar guide">PD</span><span>Prof. Divya B S</span></li>
+              <li><span class="credit-avatar guide">PR</span><span>Prof. Roopa</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: CONTACT ==================== -->
+    <section id="view-contact" class="view-section hidden">
+      <div class="glass-card contact-card">
+        <div class="hero-kicker">
+          <span class="kicker-chip">PROJECT CREDITS &amp; WORKSPACE</span>
+          <span class="kicker-chip kicker-accent">OFFLINE CUDA DEPLOYMENT</span>
+        </div>
+        <h2 class="section-title">Team, Faculty Guidance &amp; System Info</h2>
+        <p class="section-sub">
+          Developed by the OSCC Histopathology AI project team under faculty mentorship, running locally on dedicated GPU hardware (<code>HF_HUB_OFFLINE=1</code> / <code>TRANSFORMERS_OFFLINE=1</code>).
+        </p>
+
+        <div class="contact-grid">
+          <div class="glass-subtile contact-box">
+            <h4>Student Investigators</h4>
+            <div class="tag-cloud">
+              <span class="person-pill">Akshay G B</span>
+              <span class="person-pill">Amrutha S G</span>
+              <span class="person-pill">Anikethana Reddy J L</span>
+              <span class="person-pill">Durgesh B</span>
+            </div>
+            <p class="muted">Architecture design, dataset curation, cross-attention modeling &amp; WSI evaluation.</p>
+          </div>
+          <div class="glass-subtile contact-box">
+            <h4>Faculty Mentors</h4>
+            <div class="tag-cloud">
+              <span class="person-pill guide">Prof. Divya B S</span>
+              <span class="person-pill guide">Prof. Roopa</span>
+            </div>
+            <p class="muted">Research supervision, methodology guidance &amp; experimental validation.</p>
+          </div>
+          <div class="glass-subtile contact-box">
+            <h4>Flagship System &amp; Workspace</h4>
+            <p><code>Model 112 (40X · 95.27%)</code> &amp; <code>20X (90.56%)</code></p>
+            <p class="muted"><code>D:\Project\apps\glass_oscc_web</code> · Powered by PyTorch 2.14 + Starlette ASGI + Owkin Phikon ViT-Base.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
