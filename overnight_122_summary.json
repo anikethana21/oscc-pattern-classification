@@ -1,0 +1,27 @@
+{
+  "started_at": "2026-12-15 23:07:42",
+  "stages": [
+    {
+      "stage": "Model_122_40X",
+      "returncode": 0,
+      "duration_minutes": 99.75,
+      "val_accuracy": 0.9427191166321601,
+      "val_macro_f1": 0.8784608032269603,
+      "test_accuracy": 0.9262068965517242,
+      "test_macro_f1": 0.8440774902883578,
+      "best_epoch": 4
+    },
+    {
+      "stage": "Model_122_20X",
+      "returncode": 0,
+      "duration_minutes": 85.86,
+      "val_accuracy": 0.9106583072100314,
+      "val_macro_f1": 0.8122876550539281,
+      "test_accuracy": 0.8879310344827587,
+      "test_macro_f1": 0.7778139037443876,
+      "best_epoch": 4
+    }
+  ],
+  "docx_status": "ok",
+  "finished_at": "2026-12-16 02:13:22"
+}

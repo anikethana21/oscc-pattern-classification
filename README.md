@@ -39,7 +39,15 @@ Spanning multiple design generations (from baseline ResNets to multi-scale Visio
 | **Model 104.4** | **20x** | **7-Class Gated Tri-Branch + Focal Loss ($\gamma=2$)** | **7 Classes** | **97.19%** | **0.9747** | Legacy `dataset_20x_master` Screener (`91.93%` / `0.8191` on `2,552` raw set) |
 | **Model 109.4** | **20x** | **Multi-Prototype Metric Net + Outlier Gate** | **5 Biological** | **97.33%** | **0.9750** | Metric Clustering Champion (10 Centroids) |
 | **Model 110** | **20x / 40x** | **Gated Tri-Branch + 512-D Hypersphere + Warmup Pruning** | **7 Classes** | 91.42% / 94.03% | 0.8012 / 0.8580 | Unified Classification + Clustering Baseline |
-| **Model 111** | **40x / 20x** | **Bidirectional Cross-Attention + 512-D Hypersphere + Outlier Gate** | **7 Classes** | **95.10% / 92.28%** | **0.8882 / 0.8238** | 🏆 **NEW FLAGSHIP CHAMPION** (`E:\OSCC_Dataset` 27k Multi-Collector Benchmark) |
+| **Model 111** | **40x / 20x** | **Bidirectional Cross-Attention + 512-D Hypersphere + Outlier Gate** | **7 Classes** | 95.10% / 92.28% | 0.8882 / 0.8238 | Cross-Attention + Token Pool (`E:\OSCC_Dataset` 20% Val Benchmark) |
+| **Model 112 (MAPS-Flagship)** | **40x / 20x** | **Cross-Attention + TokenFiLM + ArcFace + 512-D Hypersphere** | **7 Classes** | **95.27%** / 90.56% | **0.8886** / 0.8190 | **40X MAPS-Flagship Champion** (`E:\OSCC_Dataset` 80/20 Val Benchmark) |
+| **Model 122 (MAPS-Flagship 3-Split)** | **40x / 20x** | **Cross-Attention + TokenFiLM + ArcFace + 512-D (80/10/10)** | **7 Classes** | **92.62% / 88.79% (Locked Test)** | **0.8441 / 0.7778 (Locked Test)** | **Leak-Free Locked Test Champion** (`1,450` 40X & `1,276` 20X Test Tiles) |
+
+> **Methodology & Evaluation Notes:**
+> - **80/10/10 Locked Test (`Model 122`):** `Model 122` preserves the exact 80% Train splits and partitions the 20% holdout 50/50 into 10% Validation (for checkpoint selection, LR scheduling, and `OutlierRadiusGate512` fitting) and 10% Locked Test evaluated strictly once with both `70:30` ArcFace+Prototype probability fusion and ArcFace-only logits.
+> - **Tile vs Slide Grouping:** All `27,251` tiles in `E:\OSCC_Dataset` are MD5-deduplicated (`0` identical image overlap). Splitting is stratified at tile level due to minority-class scarcity (`79` raw `20X dispersive` tiles), resulting in minor slide-stem overlap (`11/621` stems at `40X`, `72/1,057` stems at `20X`); strict patient/slide-grouped `StratifiedGroupKFold` is targeted as additional rare-class WSIs are annotated.
+> - **Cross-Attention Stage 2 (`crops_16_pair`):** `xattn_anchor_scale` actively trains every batch by anchoring oral-tuned `Phikon-B` + `TileCNN` tokens against frozen `Phikon-A`; the optional `crops_16_pair` argument supports paired co-registered `20X<->40X` inputs when available.
+> - **Environment & Ethics:** Exact dependency versions are pinned in [`requirements_locked.txt`](requirements_locked.txt). De-identified OSCC histopathology slides and investigator annotations (`Akshay G B`, `Amrutha S G`, `Anikethana Reddy J L`, `Durgesh B`, guided by `Prof. Divya B S` & `Prof. Roopa`) are used strictly for academic decision-support research under institutional protocols.
 
 ---
 
@@ -68,10 +76,14 @@ oscc-pattern-classification/
 │   ├── 104.4_tri_branch_wsi_7class/  # Model 104.4: Gated Tri-Branch Screener
 │   ├── 109.4_metric_clustering_5class/ # Model 109.4: 5-Class Metric Clustering Net
 │   ├── 110_unified_cluster_classifier/ # Model 110: Unified Gated Tri-Branch + 512-D Hypersphere
-│   └── 111_cross_attention_cluster_classifier/ # 🏆 Model 111 Flagship: Cross-Attention + 512-D Hypersphere + OOD Gate
+│   ├── 111_cross_attention_cluster_classifier/ # Model 111: Cross-Attention + 512-D Hypersphere + OOD Gate
+│   ├── 112_maps_flagship_cross_attn/ # Model 112 MAPS-Flagship: Cross-Attention + TokenFiLM + ArcFace
+│   └── 122_maps_flagship_3split/     # 🏆 Model 122 Locked Test Flagship (80/10/10 Train/Val/Test)
 │
 ├── apps/                             # Interactive Demonstration & Clinical Applications
-│   └── streamlit_wsi_demo/           # Streamlit Web UI: Gigapixel WSI Streaming & Dynamic Heatmap
+│   ├── glass_oscc_web/               # Frosted-Glass Clinical Web UI (Starlette + CUDA + WSI Grid Scanner)
+│   ├── wsi_curator/                  # Human-in-the-Loop Directory IQ Active Learning Curator
+│   └── streamlit_wsi_demo/           # Streamlit Web UI (app2.py): Multi-Model Inference & WSI Streaming
 │       ├── demo_app_104_4.py         # Main interactive web application
 │       ├── generate_architecture_diagram.py # Vector architecture rendering script
 │       └── model104_4_architecture_diagram.png # Dark-mode architecture diagram

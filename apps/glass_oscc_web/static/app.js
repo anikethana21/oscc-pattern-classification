@@ -602,7 +602,7 @@
     tbody.innerHTML = "";
     state.models.forEach((m) => {
       const tr = document.createElement("tr");
-      if (m.id === "112") tr.className = "row-flagship";
+      if (m.id === "122" || m.id === "112") tr.className = "row-flagship";
       tr.innerHTML = `
         <td><strong>${m.name}</strong></td>
         <td>${m.zoom}</td>

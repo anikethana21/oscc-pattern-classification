@@ -1,0 +1,231 @@
+{
+  "model": "Model 122 MAPS-Flagship 3-Split (40X: Cross-Attn + FiLM + LesionMargin + 512-D)",
+  "zoom_tag": "40X",
+  "split_scheme": "80% Train / 10% Val / 10% Locked Test",
+  "split_counts": {
+    "train_pool": 11594,
+    "val": 1449,
+    "test_locked": 1450
+  },
+  "num_classes": 7,
+  "classes": [
+    "cohesive",
+    "dysplasia",
+    "noncohesive",
+    "dispersive",
+    "normal",
+    "no_feature",
+    "blank"
+  ],
+  "cluster_dim": 512,
+  "prototypes_per_class": 2,
+  "best_epoch": 4,
+  "accuracy": 0.9262068965517242,
+  "macro_f1": 0.8440774902883578,
+  "test_accuracy": 0.9262068965517242,
+  "test_macro_f1": 0.8440774902883578,
+  "test_arcface_only_accuracy": 0.9262068965517242,
+  "test_arcface_only_macro_f1": 0.8440774902883578,
+  "test_outlier_flagged_pct": 0.6206896551724138,
+  "test_classification_report": {
+    "cohesive": {
+      "precision": 0.9361702127659575,
+      "recall": 0.9085545722713865,
+      "f1-score": 0.9221556886227545,
+      "support": 339.0
+    },
+    "dysplasia": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.9090909090909091,
+      "support": 30.0
+    },
+    "noncohesive": {
+      "precision": 0.6144578313253012,
+      "recall": 0.8793103448275862,
+      "f1-score": 0.723404255319149,
+      "support": 58.0
+    },
+    "dispersive": {
+      "precision": 0.6923076923076923,
+      "recall": 0.75,
+      "f1-score": 0.72,
+      "support": 24.0
+    },
+    "normal": {
+      "precision": 0.5492957746478874,
+      "recall": 1.0,
+      "f1-score": 0.7090909090909091,
+      "support": 39.0
+    },
+    "no_feature": {
+      "precision": 0.978448275862069,
+      "recall": 0.9007936507936508,
+      "f1-score": 0.9380165289256198,
+      "support": 504.0
+    },
+    "blank": {
+      "precision": 0.9911504424778761,
+      "recall": 0.9824561403508771,
+      "f1-score": 0.986784140969163,
+      "support": 456.0
+    },
+    "accuracy": 0.9262068965517242,
+    "macro avg": {
+      "precision": 0.8231186041981119,
+      "recall": 0.8934925773681192,
+      "f1-score": 0.8440774902883578,
+      "support": 1450.0
+    },
+    "weighted avg": {
+      "precision": 0.9421660061900506,
+      "recall": 0.9262068965517242,
+      "f1-score": 0.9306961357512743,
+      "support": 1450.0
+    }
+  },
+  "val_accuracy": 0.9427191166321601,
+  "val_macro_f1": 0.8784608032269603,
+  "val_outlier_flagged_pct": 0.3450655624568668,
+  "val_classification_report": {
+    "cohesive": {
+      "precision": 0.9512195121951219,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.9369369369369369,
+      "support": 338.0
+    },
+    "dysplasia": {
+      "precision": 0.967741935483871,
+      "recall": 0.967741935483871,
+      "f1-score": 0.967741935483871,
+      "support": 31.0
+    },
+    "noncohesive": {
+      "precision": 0.6363636363636364,
+      "recall": 0.8596491228070176,
+      "f1-score": 0.7313432835820896,
+      "support": 57.0
+    },
+    "dispersive": {
+      "precision": 0.7407407407407407,
+      "recall": 0.8,
+      "f1-score": 0.7692307692307693,
+      "support": 25.0
+    },
+    "normal": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 40.0
+    },
+    "no_feature": {
+      "precision": 0.9831578947368421,
+      "recall": 0.9284294234592445,
+      "f1-score": 0.9550102249488752,
+      "support": 503.0
+    },
+    "blank": {
+      "precision": 0.9933481152993349,
+      "recall": 0.9846153846153847,
+      "f1-score": 0.9889624724061811,
+      "support": 455.0
+    },
+    "accuracy": 0.9427191166321601,
+    "macro avg": {
+      "precision": 0.848462643069459,
+      "recall": 0.9233589699203486,
+      "f1-score": 0.8784608032269603,
+      "support": 1449.0
+    },
+    "weighted avg": {
+      "precision": 0.9520165086912992,
+      "recall": 0.9427191166321601,
+      "f1-score": 0.9454451961171356,
+      "support": 1449.0
+    }
+  },
+  "outlier_gate_radii": {
+    "cohesive": 0.9695655554533005,
+    "dysplasia": 0.7876569032669067,
+    "noncohesive": 1.3520606458187103,
+    "dispersive": 1.420147866010666,
+    "normal": 0.12623801361769438,
+    "no_feature": 0.9292097762227058,
+    "blank": 0.405959315598011
+  },
+  "duration_minutes": 99.41282969315847,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 4.257175088736538,
+      "val_loss": 2.427542359438989,
+      "val_acc": 0.8902691511387164,
+      "val_f1": 0.7947320218092043,
+      "outliers_pruned": 0,
+      "duration_min": 12.412447424729665
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.744721293364374,
+      "val_loss": 2.1300347351550726,
+      "val_acc": 0.9371980676328503,
+      "val_f1": 0.8582412264146532,
+      "outliers_pruned": 0,
+      "duration_min": 11.295432953039805
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.467956276065783,
+      "val_loss": 2.2800168745101446,
+      "val_acc": 0.9296066252587992,
+      "val_f1": 0.8244811317910852,
+      "outliers_pruned": 266,
+      "duration_min": 11.638226783275604
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.351226575534456,
+      "val_loss": 2.036899987955271,
+      "val_acc": 0.9427191166321601,
+      "val_f1": 0.8784608032269603,
+      "outliers_pruned": 322,
+      "duration_min": 11.631915668646494
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.1732138341741793,
+      "val_loss": 2.089060057764468,
+      "val_acc": 0.9371980676328503,
+      "val_f1": 0.8647399752733719,
+      "outliers_pruned": 293,
+      "duration_min": 11.629027819633484
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.0861297812679525,
+      "val_loss": 2.228633005508807,
+      "val_acc": 0.9385783298826778,
+      "val_f1": 0.8417032898875128,
+      "outliers_pruned": 263,
+      "duration_min": 11.650917216142018
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.132647245824762,
+      "val_loss": 2.096591810426521,
+      "val_acc": 0.9434092477570738,
+      "val_f1": 0.8708517755522583,
+      "outliers_pruned": 283,
+      "duration_min": 11.625043872992197
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.9025519923884926,
+      "val_loss": 2.149935668135117,
+      "val_acc": 0.9523809523809523,
+      "val_f1": 0.8709125412082269,
+      "outliers_pruned": 302,
+      "duration_min": 11.609196666876475
+    }
+  ]
+}

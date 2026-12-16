@@ -1,0 +1,1277 @@
+file_path,true_class,pred_class,arcface_pred_class,confidence,closest_cluster_class,hypersphere_dist,class_radius_Rc,is_outlier
+E:\OSCC_Dataset\20X\no_feature\akshay__2048px_x12576_y12288.png,no_feature,no_feature,no_feature,0.987875,no_feature,0.023848,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\akshay__1108_1148_90_RMA_7 OSCC(RAMAIAH)_x58592_y20224.png,cohesive,cohesive,cohesive,0.988308,cohesive,0.102897,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\akshay__2048px_x12288_y23168.png,cohesive,cohesive,cohesive,0.962687,cohesive,0.361297,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x45056_y65536.png,cohesive,cohesive,cohesive,0.98931,cohesive,0.082922,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\akshay__2048px_x20480_y28672.png,cohesive,cohesive,cohesive,0.989122,cohesive,0.085334,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\akshay__2048px_x24864_y12288.png,no_feature,no_feature,no_feature,0.983817,no_feature,0.104725,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\akshay__2048px_x33056_y20480.png,no_feature,no_feature,no_feature,0.968896,no_feature,0.267517,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\akshay__2048px_x12512_y16384.png,no_feature,no_feature,no_feature,0.977834,no_feature,0.181101,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\akshay__2048px_x40960_y24576.png,cohesive,no_feature,no_feature,0.976156,no_feature,0.198802,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\akshay__2048px_x12512_y40960.png,no_feature,no_feature,no_feature,0.987258,no_feature,0.038658,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x69632_y86016.png,cohesive,no_feature,no_feature,0.934672,no_feature,0.451427,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\akshay__1108_1148_90_RMA_7 OSCC(RAMAIAH)_x16384_y16384.png,cohesive,cohesive,cohesive,0.988047,cohesive,0.109654,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\akshay__1108_1148_90_RMA_7 OSCC(RAMAIAH)_x12288_y8192.png,cohesive,cohesive,cohesive,0.98181,cohesive,0.209304,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\akshay__2048px_x20480_y8192.png,cohesive,cohesive,cohesive,0.988871,cohesive,0.093503,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\akshay__2048px_x92800_y23136.png,cohesive,cohesive,cohesive,0.987667,cohesive,0.122279,1.425181,False
+E:\OSCC_Dataset\20X\blank\ed_team__dkew (41).png,blank,blank,blank,0.991133,blank,0.033924,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dksws (13).png,blank,blank,blank,0.991147,blank,0.032598,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dksws (37).png,blank,blank,blank,0.990686,blank,0.039053,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dksws (50).png,blank,blank,blank,0.991128,blank,0.034773,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dksws (66).png,blank,blank,blank,0.991114,blank,0.033203,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dksws (70).png,blank,blank,blank,0.990662,blank,0.038492,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dtuj (107).png,blank,blank,blank,0.99067,blank,0.038056,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dtuj (111).png,blank,blank,blank,0.991134,blank,0.031231,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dtuj (14).png,blank,blank,blank,0.991137,blank,0.026997,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dtuj (153).png,blank,blank,blank,0.991133,blank,0.028784,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dtuj (18).png,blank,blank,blank,0.991132,blank,0.029723,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dtuj (45).png,blank,blank,blank,0.991142,blank,0.026545,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (1).png,blank,blank,blank,0.991133,blank,0.032646,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (103).png,blank,blank,blank,0.991137,blank,0.034409,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (108).png,blank,blank,blank,0.991126,blank,0.030696,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (129).png,blank,blank,blank,0.991166,blank,0.027489,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (13).png,blank,blank,blank,0.991136,blank,0.027291,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (17).png,blank,blank,blank,0.991141,blank,0.030647,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (24).png,blank,blank,blank,0.991116,blank,0.035216,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (32).png,blank,no_feature,no_feature,0.987861,no_feature,0.025226,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (46).png,blank,blank,blank,0.991131,blank,0.032527,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (65).png,blank,blank,blank,0.991146,blank,0.024555,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (85).png,blank,blank,blank,0.991136,blank,0.034038,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (87).png,blank,blank,blank,0.991142,blank,0.029598,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (90).png,blank,blank,blank,0.991127,blank,0.030599,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__e4yr (99).png,blank,blank,blank,0.990669,blank,0.049514,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (114).png,blank,blank,blank,0.991129,blank,0.036719,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (115).png,blank,blank,blank,0.991156,blank,0.033061,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (116).png,blank,blank,blank,0.991156,blank,0.034575,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (132).png,blank,blank,blank,0.991143,blank,0.031267,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (167).png,blank,blank,blank,0.991125,blank,0.036397,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (179).png,blank,blank,blank,0.991129,blank,0.038292,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (186).png,blank,blank,blank,0.991138,blank,0.031753,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (188).png,blank,blank,blank,0.991128,blank,0.030659,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (191).png,blank,blank,blank,0.991162,blank,0.032088,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (192).png,blank,blank,blank,0.991149,blank,0.0329,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (198).png,blank,blank,blank,0.991152,blank,0.033773,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (207).png,blank,blank,blank,0.991157,blank,0.029109,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (40).png,blank,blank,blank,0.99068,blank,0.039412,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (43).png,blank,blank,blank,0.990648,blank,0.047441,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (48).png,blank,blank,blank,0.991141,blank,0.026085,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (81).png,blank,blank,blank,0.990677,blank,0.040797,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ef (82).png,blank,blank,blank,0.990668,blank,0.040896,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__egeh (20).png,blank,blank,blank,0.991132,blank,0.028794,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__egeh (33).png,blank,blank,blank,0.991127,blank,0.029407,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (11).png,blank,blank,blank,0.990681,blank,0.039728,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (12).png,blank,blank,blank,0.991136,blank,0.034952,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (134).png,blank,blank,blank,0.991147,blank,0.024218,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (136).png,blank,blank,blank,0.991137,blank,0.027975,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (142).png,blank,blank,blank,0.990676,blank,0.04155,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (144).png,blank,no_feature,no_feature,0.987879,no_feature,0.024628,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (170).png,blank,blank,blank,0.99113,blank,0.030483,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (183).png,blank,blank,blank,0.991142,blank,0.029207,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (189).png,blank,blank,blank,0.991127,blank,0.036256,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (221).png,blank,blank,blank,0.991137,blank,0.032354,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (227).png,blank,blank,blank,0.991121,blank,0.036034,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (229).png,blank,blank,blank,0.991146,blank,0.028555,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (239).png,blank,blank,blank,0.991131,blank,0.031064,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (304).png,blank,blank,blank,0.991152,blank,0.02598,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (33).png,blank,blank,blank,0.991131,blank,0.031143,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (34).png,blank,blank,blank,0.991142,blank,0.026331,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (345).png,blank,blank,blank,0.991141,blank,0.032673,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (361).png,blank,blank,blank,0.991152,blank,0.024921,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (384).png,blank,blank,blank,0.988933,blank,0.088724,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (400).png,blank,blank,blank,0.991162,blank,0.025235,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (402).png,blank,blank,blank,0.991162,blank,0.02484,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (403).png,blank,blank,blank,0.991158,blank,0.025007,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (406).png,blank,blank,blank,0.991162,blank,0.029677,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (407).png,blank,blank,blank,0.991147,blank,0.02624,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (411).png,blank,blank,blank,0.991167,blank,0.024828,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (412).png,blank,blank,blank,0.991157,blank,0.024671,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (417).png,blank,blank,blank,0.991152,blank,0.028534,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (54).png,blank,blank,blank,0.991147,blank,0.030779,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (56).png,blank,blank,blank,0.991151,blank,0.033642,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (96).png,blank,blank,blank,0.991147,blank,0.024324,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__esfg (97).png,blank,blank,blank,0.991131,blank,0.031453,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ewf (73).png,blank,blank,blank,0.989668,blank,0.066743,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ewf (75).png,blank,blank,blank,0.990652,blank,0.045267,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ewf (96).png,blank,blank,blank,0.991151,blank,0.0273,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ewf (98).png,blank,blank,blank,0.991142,blank,0.028105,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jkj (8).png,blank,blank,blank,0.991128,blank,0.035871,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (110).png,blank,blank,blank,0.990676,blank,0.040698,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (125).png,blank,blank,blank,0.991127,blank,0.030485,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (131).png,blank,no_feature,no_feature,0.987846,no_feature,0.032809,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (140).png,blank,blank,blank,0.991121,blank,0.030905,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (142).png,blank,blank,blank,0.990666,blank,0.042748,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (143).png,blank,blank,blank,0.991122,blank,0.036149,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (16).png,blank,blank,blank,0.991134,blank,0.036422,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (170).png,blank,blank,blank,0.990688,blank,0.038688,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (29).png,blank,blank,blank,0.991137,blank,0.029358,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (3).png,blank,blank,blank,0.991132,blank,0.027374,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (30).png,blank,blank,blank,0.991137,blank,0.029382,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (43).png,blank,blank,blank,0.991127,blank,0.031147,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (51).png,blank,no_feature,no_feature,0.985537,no_feature,0.073945,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (81).png,blank,blank,blank,0.991141,blank,0.034623,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (95).png,blank,blank,blank,0.99066,blank,0.048258,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__rt6y (97).png,blank,blank,blank,0.990686,blank,0.042083,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sadd (118).png,blank,blank,blank,0.991125,blank,0.035406,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sadd (121).png,blank,blank,blank,0.991149,blank,0.034742,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sadd (126).png,blank,blank,blank,0.991153,blank,0.031742,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sadd (37).png,blank,blank,blank,0.990661,blank,0.038278,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sadd (72).png,blank,blank,blank,0.991152,blank,0.0267,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sadd (81).png,blank,blank,blank,0.991151,blank,0.027969,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sadd (86).png,blank,blank,blank,0.991137,blank,0.030187,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sadd (9).png,blank,blank,blank,0.990658,blank,0.047381,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (100).png,blank,blank,blank,0.991136,blank,0.028924,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (124).png,blank,blank,blank,0.991136,blank,0.028198,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (134).png,blank,blank,blank,0.991152,blank,0.029787,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (15).png,blank,blank,blank,0.991138,blank,0.0294,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (153).png,blank,blank,blank,0.991158,blank,0.026218,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (17).png,blank,blank,blank,0.990685,blank,0.040076,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (206).png,blank,blank,blank,0.991137,blank,0.027718,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (210).png,blank,blank,blank,0.991142,blank,0.029138,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (214).png,blank,blank,blank,0.989655,blank,0.07075,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (24).png,blank,blank,blank,0.991137,blank,0.028891,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (242).png,blank,blank,blank,0.991137,blank,0.029023,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (247).png,blank,blank,blank,0.991147,blank,0.026893,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (251).png,blank,blank,blank,0.991136,blank,0.029877,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (257).png,blank,blank,blank,0.991148,blank,0.035944,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (266).png,blank,blank,blank,0.991146,blank,0.02463,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (267).png,blank,blank,blank,0.991132,blank,0.037042,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (27).png,blank,blank,blank,0.991142,blank,0.03117,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (270).png,blank,blank,blank,0.990309,blank,0.058282,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (283).png,blank,blank,blank,0.99066,blank,0.039842,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (3).png,blank,blank,blank,0.991158,blank,0.026953,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (300).png,blank,blank,blank,0.990676,blank,0.039247,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (304).png,blank,blank,blank,0.991142,blank,0.035082,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (38).png,blank,blank,blank,0.991151,blank,0.028668,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (5).png,blank,blank,blank,0.991148,blank,0.027907,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (51).png,blank,blank,blank,0.991133,blank,0.030197,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (56).png,blank,blank,blank,0.991141,blank,0.033721,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (7).png,blank,blank,blank,0.991147,blank,0.026252,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sgfe (82).png,blank,blank,blank,0.991132,blank,0.028802,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (105).png,blank,blank,blank,0.990682,blank,0.048713,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (16).png,blank,blank,blank,0.991133,blank,0.027068,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (175).png,blank,blank,blank,0.991131,blank,0.028081,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (191).png,blank,blank,blank,0.991132,blank,0.035778,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (197).png,blank,blank,blank,0.9903,blank,0.052092,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (203).png,blank,blank,blank,0.990293,blank,0.050533,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (230).png,blank,blank,blank,0.991166,blank,0.023981,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (231).png,blank,blank,blank,0.991161,blank,0.023916,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (24).png,blank,blank,blank,0.991136,blank,0.030901,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (59).png,blank,blank,blank,0.991146,blank,0.02917,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (71).png,blank,blank,blank,0.991138,blank,0.028362,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (8).png,blank,blank,blank,0.991153,blank,0.025034,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (82).png,blank,blank,blank,0.991131,blank,0.032935,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__srhm (91).png,blank,blank,blank,0.991162,blank,0.030939,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__svsv (10).png,blank,blank,blank,0.99115,blank,0.032598,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__svsv (102).png,blank,blank,blank,0.991137,blank,0.028707,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__svsv (16).png,blank,blank,blank,0.991137,blank,0.029048,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__svsv (18).png,blank,blank,blank,0.991132,blank,0.030936,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__svsv (30).png,blank,blank,blank,0.99067,blank,0.046141,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__svsv (49).png,blank,no_feature,no_feature,0.977788,no_feature,0.192555,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__svsv (81).png,blank,blank,blank,0.990669,blank,0.039704,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c7.png,blank,blank,blank,0.991129,blank,0.030901,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r11_c0.png,blank,blank,blank,0.991152,blank,0.022887,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r11_c2.png,blank,blank,blank,0.991152,blank,0.022102,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r11_c28.png,blank,blank,blank,0.990673,blank,0.04212,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r11_c7.png,blank,blank,blank,0.992168,blank,0.02176,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r12_c0.png,blank,blank,blank,0.990665,blank,0.039766,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r12_c12.png,blank,blank,blank,0.991124,blank,0.035578,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r12_c17.png,blank,blank,blank,0.991116,blank,0.032964,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r12_c4.png,blank,blank,blank,0.991133,blank,0.031275,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c8.png,blank,blank,blank,0.991135,blank,0.034695,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r2_c6 (2).png,blank,blank,blank,0.991142,blank,0.032241,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r3_c7.png,blank,blank,blank,0.991141,blank,0.034592,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c0.png,blank,blank,blank,0.991133,blank,0.031307,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c4.png,blank,blank,blank,0.991123,blank,0.027913,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c8.png,blank,blank,blank,0.991128,blank,0.031261,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c1.png,blank,blank,blank,0.991127,blank,0.035838,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c12.png,blank,blank,blank,0.991131,blank,0.033012,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c31.png,blank,blank,blank,0.992169,blank,0.02207,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c16.png,blank,blank,blank,0.991119,blank,0.037458,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r8_c1.png,blank,blank,blank,0.990669,blank,0.047383,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r8_c3.png,blank,blank,blank,0.991119,blank,0.038045,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r9_c4.png,blank,blank,blank,0.991132,blank,0.036549,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wedf (119).png,blank,blank,blank,0.991148,blank,0.032911,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wedf (135).png,blank,blank,blank,0.990643,blank,0.042835,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wedf (136).png,blank,blank,blank,0.991148,blank,0.031018,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wedf (19).png,blank,blank,blank,0.991125,blank,0.035529,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wedf (34).png,blank,blank,blank,0.991138,blank,0.032882,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wedf (6).png,blank,blank,blank,0.991134,blank,0.034383,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__weg (111).png,blank,blank,blank,0.991151,blank,0.02766,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__weg (112).png,blank,blank,blank,0.991158,blank,0.024919,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__weg (5).png,blank,blank,blank,0.991128,blank,0.033494,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wgdg (1).png,blank,blank,blank,0.991152,blank,0.033945,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wgdg (43).png,blank,blank,blank,0.991157,blank,0.032484,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (117).png,blank,blank,blank,0.991147,blank,0.027785,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (121).png,blank,blank,blank,0.991141,blank,0.032547,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (129).png,blank,blank,blank,0.991143,blank,0.030201,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (142).png,blank,blank,blank,0.991153,blank,0.023633,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (26).png,blank,blank,blank,0.991134,blank,0.032396,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (40).png,blank,blank,blank,0.991157,blank,0.025773,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (52).png,blank,blank,blank,0.991153,blank,0.031701,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (67).png,blank,blank,blank,0.991132,blank,0.029811,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (7).png,blank,blank,blank,0.991156,blank,0.029977,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (76).png,blank,no_feature,no_feature,0.987866,no_feature,0.02477,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (79).png,blank,blank,blank,0.991157,blank,0.028563,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (8).png,blank,blank,blank,0.991156,blank,0.026662,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wtes (94).png,blank,blank,blank,0.991133,blank,0.028333,0.677242,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__asod (27).png,no_feature,no_feature,no_feature,0.989267,no_feature,0.020891,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dkew (16).png,no_feature,no_feature,no_feature,0.987883,no_feature,0.027535,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dkew (9).png,no_feature,no_feature,no_feature,0.987879,no_feature,0.024955,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dksws (12).png,no_feature,no_feature,no_feature,0.987834,no_feature,0.028928,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dksws (47).png,no_feature,normal,normal,0.98911,normal,0.11127,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dtuj (35).png,no_feature,no_feature,no_feature,0.989279,no_feature,0.02071,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dtuj (69).png,no_feature,normal,normal,0.987106,normal,0.147778,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dtuj (95).png,no_feature,normal,normal,0.98652,normal,0.155772,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__e4yr (48).png,no_feature,no_feature,no_feature,0.987874,no_feature,0.02221,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__e4yr (70).png,no_feature,no_feature,no_feature,0.987878,no_feature,0.030313,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ef (138).png,no_feature,no_feature,no_feature,0.989282,no_feature,0.020762,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ef (143).png,no_feature,no_feature,no_feature,0.989273,no_feature,0.019412,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ef (69).png,no_feature,no_feature,no_feature,0.987904,no_feature,0.023549,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ef (71).png,no_feature,no_feature,no_feature,0.987912,no_feature,0.021746,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__egeh (49).png,no_feature,normal,normal,0.977203,normal,0.258079,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (119).png,no_feature,no_feature,no_feature,0.989278,no_feature,0.020186,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (141).png,no_feature,no_feature,no_feature,0.987881,no_feature,0.023295,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (180).png,no_feature,normal,normal,0.987007,normal,0.146869,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (187).png,no_feature,no_feature,no_feature,0.987892,no_feature,0.024613,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (194).png,no_feature,no_feature,no_feature,0.987893,no_feature,0.023536,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (198).png,no_feature,no_feature,no_feature,0.984227,no_feature,0.092312,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (223).png,no_feature,normal,normal,0.988932,normal,0.115058,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (237).png,no_feature,no_feature,no_feature,0.987887,no_feature,0.022588,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (245).png,no_feature,no_feature,no_feature,0.987888,no_feature,0.022221,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (276).png,no_feature,no_feature,no_feature,0.987862,no_feature,0.032706,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (388).png,no_feature,no_feature,no_feature,0.989262,no_feature,0.020321,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__esfg (66).png,no_feature,no_feature,no_feature,0.989267,no_feature,0.019906,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ewf (2).png,no_feature,no_feature,no_feature,0.987885,no_feature,0.022662,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ewf (54).png,no_feature,no_feature,no_feature,0.987925,no_feature,0.025346,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ewf (67).png,no_feature,no_feature,no_feature,0.987908,no_feature,0.027129,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__jkj (104).png,no_feature,no_feature,no_feature,0.987865,no_feature,0.024174,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__jkj (18).png,no_feature,no_feature,no_feature,0.987871,no_feature,0.024555,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__jkj (43).png,no_feature,no_feature,no_feature,0.986748,no_feature,0.051311,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__jkj (66).png,no_feature,no_feature,no_feature,0.987857,no_feature,0.02957,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__jkj (82).png,no_feature,no_feature,no_feature,0.987863,no_feature,0.030517,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__jkj (93).png,no_feature,no_feature,no_feature,0.987874,no_feature,0.023582,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__jkj (95).png,no_feature,no_feature,no_feature,0.987882,no_feature,0.022902,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__rt6y (117).png,no_feature,no_feature,no_feature,0.985304,no_feature,0.077497,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__rt6y (64).png,no_feature,no_feature,no_feature,0.98786,no_feature,0.023133,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__rt6y (86).png,no_feature,no_feature,no_feature,0.987862,no_feature,0.029791,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__rt6y (92).png,no_feature,no_feature,no_feature,0.98786,no_feature,0.024787,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sadd (107).png,no_feature,normal,normal,0.989011,normal,0.115926,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sadd (113).png,no_feature,no_feature,no_feature,0.987853,no_feature,0.027088,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sadd (120).png,no_feature,normal,normal,0.986138,normal,0.159117,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sadd (41).png,no_feature,normal,normal,0.987094,normal,0.145959,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sadd (75).png,no_feature,normal,normal,0.989156,normal,0.114252,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sadd (77).png,no_feature,no_feature,no_feature,0.987852,no_feature,0.036156,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sadd (89).png,no_feature,blank,blank,0.991133,blank,0.035578,0.677242,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sert (16).png,no_feature,no_feature,no_feature,0.987806,no_feature,0.034295,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sgfe (108).png,no_feature,no_feature,no_feature,0.989271,no_feature,0.019087,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sgfe (109).png,no_feature,no_feature,no_feature,0.987891,no_feature,0.023207,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sgfe (132).png,no_feature,no_feature,no_feature,0.987883,no_feature,0.021036,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sgfe (147).png,no_feature,no_feature,no_feature,0.987882,no_feature,0.022482,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sgfe (68).png,no_feature,no_feature,no_feature,0.98787,no_feature,0.028181,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sgfe (89).png,no_feature,no_feature,no_feature,0.987882,no_feature,0.023448,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__srhm (100).png,no_feature,normal,normal,0.98866,normal,0.119579,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__srhm (101).png,no_feature,normal,normal,0.988499,normal,0.123634,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__srhm (114).png,no_feature,normal,normal,0.97736,normal,0.255848,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__srhm (125).png,no_feature,no_feature,no_feature,0.98927,no_feature,0.01849,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__srhm (49).png,no_feature,no_feature,no_feature,0.987865,no_feature,0.024245,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__svsv (63).png,no_feature,normal,normal,0.988477,normal,0.124744,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r10_c10.png,no_feature,no_feature,no_feature,0.98791,no_feature,0.02329,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r10_c2.png,no_feature,no_feature,no_feature,0.987865,no_feature,0.025923,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r10_c22.png,no_feature,no_feature,no_feature,0.987905,no_feature,0.022146,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r11_c11.png,no_feature,no_feature,no_feature,0.987888,no_feature,0.027184,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r11_c12.png,no_feature,no_feature,no_feature,0.987895,no_feature,0.028632,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r11_c20.png,no_feature,no_feature,no_feature,0.987866,no_feature,0.031478,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r11_c24.png,no_feature,no_feature,no_feature,0.987903,no_feature,0.021768,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r11_c8.png,no_feature,no_feature,no_feature,0.987891,no_feature,0.022606,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r12_c21.png,no_feature,no_feature,no_feature,0.987882,no_feature,0.022777,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r12_c23.png,no_feature,no_feature,no_feature,0.987867,no_feature,0.026455,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c24.png,no_feature,no_feature,no_feature,0.987846,no_feature,0.02578,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c14.png,no_feature,no_feature,no_feature,0.987899,no_feature,0.024038,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c18.png,no_feature,no_feature,no_feature,0.987259,no_feature,0.040234,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c27.png,no_feature,no_feature,no_feature,0.989269,no_feature,0.020245,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c8.png,no_feature,no_feature,no_feature,0.989256,no_feature,0.020756,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c10.png,no_feature,no_feature,no_feature,0.989263,no_feature,0.019924,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c2.png,no_feature,no_feature,no_feature,0.987923,no_feature,0.024763,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c22.png,no_feature,no_feature,no_feature,0.987885,no_feature,0.033887,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c24.png,no_feature,no_feature,no_feature,0.987882,no_feature,0.022498,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c5.png,no_feature,no_feature,no_feature,0.987894,no_feature,0.023486,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c9.png,no_feature,no_feature,no_feature,0.987865,no_feature,0.023394,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r5_c17.png,no_feature,no_feature,no_feature,0.982206,no_feature,0.133713,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r5_c2.png,no_feature,no_feature,no_feature,0.98929,no_feature,0.021675,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r6_c1.png,no_feature,no_feature,no_feature,0.989265,no_feature,0.020868,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r7_c4.png,no_feature,no_feature,no_feature,0.989262,no_feature,0.020049,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r8_c2.png,no_feature,dysplasia,dysplasia,0.980056,dysplasia,0.234795,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r9_c11.png,no_feature,no_feature,no_feature,0.987878,no_feature,0.021907,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r9_c18.png,no_feature,normal,normal,0.989135,normal,0.11479,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r9_c30.png,no_feature,no_feature,no_feature,0.987902,no_feature,0.026044,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wedf (134).png,no_feature,no_feature,no_feature,0.987868,no_feature,0.027405,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wedf (37).png,no_feature,no_feature,no_feature,0.987877,no_feature,0.024174,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wedf (59).png,no_feature,no_feature,no_feature,0.987867,no_feature,0.025377,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wedf (71).png,no_feature,no_feature,no_feature,0.989263,no_feature,0.020458,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wedf (75).png,no_feature,no_feature,no_feature,0.987878,no_feature,0.021755,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wedf (76).png,no_feature,no_feature,no_feature,0.987885,no_feature,0.0259,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__weg (101).png,no_feature,no_feature,no_feature,0.987874,no_feature,0.023966,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__weg (102).png,no_feature,no_feature,no_feature,0.987891,no_feature,0.02311,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__weg (32).png,no_feature,no_feature,no_feature,0.987875,no_feature,0.030762,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__weg (43).png,no_feature,no_feature,no_feature,0.987906,no_feature,0.026913,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__weg (74).png,no_feature,no_feature,no_feature,0.98789,no_feature,0.026372,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wtes (45).png,no_feature,no_feature,no_feature,0.989244,no_feature,0.02056,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wtes (71).png,no_feature,no_feature,no_feature,0.989264,no_feature,0.020577,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wtes (82).png,no_feature,no_feature,no_feature,0.987879,no_feature,0.023721,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wtes (85).png,no_feature,no_feature,no_feature,0.989289,no_feature,0.02054,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wtes (99).png,no_feature,no_feature,no_feature,0.986635,no_feature,0.05654,1.053912,False
+E:\OSCC_Dataset\20X\normal\ed_team__dkew (29).png,normal,normal,normal,0.989241,normal,0.111902,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__dkew (35).png,normal,no_feature,no_feature,0.942121,no_feature,0.41376,1.053912,False
+E:\OSCC_Dataset\20X\normal\ed_team__dtuj (47).png,normal,normal,normal,0.989113,normal,0.114529,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__dtuj (48).png,normal,normal,normal,0.989017,normal,0.116823,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__e4yr (31).png,normal,normal,normal,0.989077,normal,0.116297,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__ef (76).png,normal,dysplasia,dysplasia,0.979698,dysplasia,0.241971,1.057504,False
+E:\OSCC_Dataset\20X\normal\ed_team__egeh (48).png,normal,normal,normal,0.989002,normal,0.116598,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__esfg (139).png,normal,normal,normal,0.989219,normal,0.113601,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__jkj (41).png,normal,normal,normal,0.988894,normal,0.119429,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__sadd (53).png,normal,normal,normal,0.98921,normal,0.114523,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__sadd (54).png,normal,normal,normal,0.989247,normal,0.111895,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__sgfe (201).png,normal,normal,normal,0.98905,normal,0.115433,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__svsv (58).png,normal,normal,normal,0.989251,normal,0.112346,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__svsv (67).png,normal,normal,normal,0.989149,normal,0.114099,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__tile_20x_r1_c2.png,normal,normal,normal,0.989046,normal,0.118872,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__tile_20x_r3_c2.png,normal,normal,normal,0.989201,normal,0.112023,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__tile_20x_r4_c9.png,normal,normal,normal,0.988874,normal,0.120662,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__tile_20x_r5_c8.png,normal,normal,normal,0.989072,normal,0.115823,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__tile_20x_r7_c8.png,normal,normal,normal,0.980261,normal,0.242234,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__tile_20x_r8_c20.png,normal,normal,normal,0.989229,normal,0.112238,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__tile_20x_r8_c21.png,normal,normal,normal,0.989212,normal,0.113146,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__wedf (115).png,normal,dysplasia,dysplasia,0.852085,dysplasia,0.69829,1.057504,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x57344_y151968.png,noncohesive,noncohesive,noncohesive,0.987682,noncohesive,0.143016,1.287601,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x81920_y126976.png,no_feature,no_feature,no_feature,0.987872,no_feature,0.030552,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x90112_y45056.png,cohesive,noncohesive,noncohesive,0.978927,noncohesive,0.249043,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x49152_y36864.png,cohesive,cohesive,cohesive,0.989665,cohesive,0.074525,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x90112_y20480.png,cohesive,cohesive,cohesive,0.989924,cohesive,0.06672,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x40960_y28672.png,no_feature,no_feature,no_feature,0.987896,no_feature,0.029437,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x49152_y32768.png,no_feature,no_feature,no_feature,0.987222,no_feature,0.041853,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x65536_y28672.png,no_feature,no_feature,no_feature,0.987891,no_feature,0.027387,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x16384_y32768.png,no_feature,no_feature,no_feature,0.987884,no_feature,0.03184,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x24576_y20480.png,no_feature,no_feature,no_feature,0.987898,no_feature,0.032112,1.053912,False
+E:\OSCC_Dataset\20X\blank\durgesh__2048px_x38912_y57344.png,blank,blank,blank,0.990729,blank,0.047461,0.677242,False
+E:\OSCC_Dataset\20X\blank\durgesh__2048px_x10240_y28672.png,blank,blank,blank,0.991162,blank,0.031955,0.677242,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x12288_y70048.png,noncohesive,noncohesive,noncohesive,0.988002,noncohesive,0.136477,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x36864_y36864.png,noncohesive,dispersive,dispersive,0.99049,dispersive,0.110128,1.465795,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x49152_y61440.png,cohesive,cohesive,cohesive,0.989881,cohesive,0.071198,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x81920_y114688.png,cohesive,noncohesive,noncohesive,0.987155,noncohesive,0.145469,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x53248_y184736.png,cohesive,cohesive,cohesive,0.989638,cohesive,0.074693,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x40960_y176544.png,cohesive,cohesive,cohesive,0.795189,cohesive,0.713658,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x98304_y180640.png,no_feature,no_feature,no_feature,0.9879,no_feature,0.025012,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x69632_y172448.png,no_feature,no_feature,no_feature,0.987874,no_feature,0.024592,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x61440_y12288.png,cohesive,cohesive,cohesive,0.836155,cohesive,0.72252,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x12288_y49152.png,cohesive,cohesive,cohesive,0.990155,cohesive,0.063658,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x81920_y28672.png,cohesive,cohesive,cohesive,0.989922,cohesive,0.070275,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x57344_y90528.png,no_feature,no_feature,no_feature,0.987915,no_feature,0.021943,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x61440_y45056.png,cohesive,cohesive,cohesive,0.989536,cohesive,0.073877,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x53248_y77824.png,cohesive,cohesive,cohesive,0.988784,cohesive,0.092879,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x81920_y16384.png,no_feature,no_feature,no_feature,0.989279,no_feature,0.019143,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x20480_y8192.png,no_feature,no_feature,no_feature,0.989285,no_feature,0.020091,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x53248_y122880.png,no_feature,no_feature,no_feature,0.989285,no_feature,0.020962,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x73728_y114688.png,no_feature,no_feature,no_feature,0.96278,no_feature,0.308652,1.053912,False
+E:\OSCC_Dataset\20X\dispersive\durgesh__2048px_x65536_y53248.png,dispersive,dispersive,dispersive,0.992127,dispersive,0.061086,1.465795,False
+E:\OSCC_Dataset\20X\blank\durgesh__2048px_x6656_y14336.png,blank,blank,blank,0.991167,blank,0.03463,0.677242,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x40960_y32768.png,noncohesive,cohesive,cohesive,0.99006,cohesive,0.063283,1.425181,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x65536_y20480.png,noncohesive,noncohesive,noncohesive,0.86142,noncohesive,0.745754,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x86016_y8192.png,noncohesive,cohesive,cohesive,0.989614,cohesive,0.076635,1.425181,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x49152_y40960.png,noncohesive,noncohesive,noncohesive,0.987056,noncohesive,0.149282,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x24576_y40960.png,cohesive,cohesive,cohesive,0.989911,cohesive,0.068393,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x86016_y24576.png,cohesive,cohesive,cohesive,0.989402,cohesive,0.07768,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x77824_y57344.png,no_feature,no_feature,no_feature,0.987906,no_feature,0.029504,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x77824_y49152.png,no_feature,no_feature,no_feature,0.987898,no_feature,0.030511,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x81920_y147872.png,no_feature,no_feature,no_feature,0.987912,no_feature,0.024604,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x45056_y45056.png,cohesive,cohesive,cohesive,0.989402,cohesive,0.079414,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x57344_y106912.png,no_feature,no_feature,no_feature,0.987926,no_feature,0.022331,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x102400_y78240.png,no_feature,no_feature,no_feature,0.987903,no_feature,0.021741,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x40960_y82336.png,no_feature,no_feature,no_feature,0.987872,no_feature,0.029,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x69632_y16384.png,no_feature,no_feature,no_feature,0.987906,no_feature,0.024536,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x53248_y155648.png,no_feature,no_feature,no_feature,0.989288,no_feature,0.01932,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x69632_y135168.png,no_feature,no_feature,no_feature,0.98927,no_feature,0.018619,1.053912,False
+E:\OSCC_Dataset\20X\dispersive\durgesh__2048px_x53248_y32768.png,dispersive,dispersive,dispersive,0.992094,dispersive,0.065889,1.465795,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x53248_y61440.png,noncohesive,cohesive,cohesive,0.989057,cohesive,0.089284,1.425181,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x90112_y57344.png,noncohesive,noncohesive,noncohesive,0.987859,noncohesive,0.139643,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x16384_y65952.png,noncohesive,noncohesive,noncohesive,0.988069,noncohesive,0.13593,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x69632_y40960.png,noncohesive,noncohesive,noncohesive,0.987951,noncohesive,0.131057,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x20480_y49152.png,cohesive,cohesive,cohesive,0.98989,cohesive,0.070216,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x98304_y24576.png,cohesive,noncohesive,noncohesive,0.916203,noncohesive,0.517891,1.287601,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x65536_y32768.png,no_feature,no_feature,no_feature,0.987895,no_feature,0.022381,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x20480_y53248.png,cohesive,cohesive,cohesive,0.990147,cohesive,0.061874,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x86016_y135584.png,no_feature,no_feature,no_feature,0.987919,no_feature,0.022352,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x86016_y74144.png,no_feature,no_feature,no_feature,0.987914,no_feature,0.022923,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x57344_y12288.png,cohesive,cohesive,cohesive,0.989535,cohesive,0.074881,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x73728_y8192.png,no_feature,no_feature,no_feature,0.987902,no_feature,0.020713,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x98304_y36864.png,no_feature,cohesive,cohesive,0.988801,cohesive,0.093651,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x61440_y135168.png,no_feature,no_feature,no_feature,0.989282,no_feature,0.020141,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x81920_y143360.png,no_feature,no_feature,no_feature,0.989279,no_feature,0.020253,1.053912,False
+E:\OSCC_Dataset\20X\dispersive\durgesh__2048px_x40960_y70048.png,dispersive,dispersive,dispersive,0.923533,dispersive,0.593267,1.465795,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x65536_y49152.png,noncohesive,dispersive,dispersive,0.992126,dispersive,0.060251,1.465795,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x32768_y65536.png,cohesive,cohesive,cohesive,0.99015,cohesive,0.065706,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x24576_y53248.png,cohesive,cohesive,cohesive,0.990184,cohesive,0.065104,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x32768_y36864.png,cohesive,cohesive,cohesive,0.989649,cohesive,0.075354,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x28672_y28672.png,cohesive,cohesive,cohesive,0.989665,cohesive,0.074317,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x53248_y147872.png,cohesive,noncohesive,noncohesive,0.974334,noncohesive,0.276406,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x32768_y70048.png,cohesive,noncohesive,noncohesive,0.980941,noncohesive,0.22425,1.287601,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x61440_y57344.png,no_feature,no_feature,no_feature,0.987915,no_feature,0.0267,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x73728_y184736.png,no_feature,no_feature,no_feature,0.987914,no_feature,0.02592,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x73728_y160160.png,no_feature,no_feature,no_feature,0.987896,no_feature,0.027682,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x20480_y41376.png,cohesive,cohesive,cohesive,0.989907,cohesive,0.071355,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x8192_y29088.png,cohesive,cohesive,cohesive,0.98979,cohesive,0.06949,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x65536_y36864.png,cohesive,cohesive,cohesive,0.989601,cohesive,0.074842,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x77824_y32768.png,cohesive,cohesive,cohesive,0.989348,cohesive,0.079471,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x73728_y131488.png,no_feature,no_feature,no_feature,0.987924,no_feature,0.022957,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x16384_y98720.png,no_feature,no_feature,no_feature,0.987884,no_feature,0.026195,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x65536_y82336.png,no_feature,no_feature,no_feature,0.987907,no_feature,0.025093,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x90112_y78240.png,no_feature,no_feature,no_feature,0.987909,no_feature,0.022376,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x40960_y24576.png,no_feature,no_feature,no_feature,0.987924,no_feature,0.027366,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x110592_y36864.png,no_feature,no_feature,no_feature,0.989283,no_feature,0.019353,1.053912,False
+E:\OSCC_Dataset\20X\dispersive\durgesh__2048px_x49152_y24576.png,dispersive,dispersive,dispersive,0.991846,dispersive,0.067852,1.465795,False
+E:\OSCC_Dataset\20X\blank\durgesh__2048px_x40960_y57344.png,blank,blank,blank,0.990728,blank,0.045622,0.677242,False
+E:\OSCC_Dataset\20X\dispersive\durgesh__2048px_x53248_y36864.png,dispersive,dispersive,dispersive,0.991864,dispersive,0.066646,1.465795,False
+E:\OSCC_Dataset\20X\dispersive\durgesh__2048px_x69632_y57344.png,dispersive,dispersive,dispersive,0.991878,dispersive,0.067415,1.465795,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x69632_y45056.png,noncohesive,noncohesive,noncohesive,0.987919,noncohesive,0.140833,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x24576_y16384.png,cohesive,cohesive,cohesive,0.989881,cohesive,0.067583,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x16384_y151968.png,cohesive,cohesive,cohesive,0.989376,cohesive,0.07951,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x28672_y119200.png,cohesive,cohesive,cohesive,0.990433,cohesive,0.056788,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x94208_y197024.png,no_feature,no_feature,no_feature,0.989281,no_feature,0.021188,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x20480_y49568.png,cohesive,cohesive,cohesive,0.990197,cohesive,0.061837,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x94208_y123296.png,no_feature,no_feature,no_feature,0.987915,no_feature,0.021064,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x69632_y111008.png,no_feature,no_feature,no_feature,0.987906,no_feature,0.023534,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x28672_y90528.png,no_feature,no_feature,no_feature,0.989275,no_feature,0.020951,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x69632_y82336.png,no_feature,no_feature,no_feature,0.9879,no_feature,0.025636,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x69632_y28672.png,no_feature,no_feature,no_feature,0.989278,no_feature,0.020227,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x36864_y24576.png,no_feature,no_feature,no_feature,0.987918,no_feature,0.027059,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x36864_y12288.png,cohesive,cohesive,cohesive,0.989911,cohesive,0.072057,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x45568_y98304.png,cohesive,cohesive,cohesive,0.989124,cohesive,0.088613,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x25024_y45056.png,cohesive,cohesive,cohesive,0.988659,cohesive,0.097771,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x69632_y8192.png,no_feature,no_feature,no_feature,0.989283,no_feature,0.01958,1.053912,False
+E:\OSCC_Dataset\20X\blank\durgesh__2048px_x98304_y43008.png,blank,blank,blank,0.990723,blank,0.047848,0.677242,False
+E:\OSCC_Dataset\20X\dispersive\durgesh__2048px_x12288_y8192.png,dispersive,noncohesive,noncohesive,0.985091,noncohesive,0.187852,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x20480_y45056.png,cohesive,cohesive,cohesive,0.989914,cohesive,0.071536,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x90112_y36864.png,cohesive,cohesive,cohesive,0.98889,cohesive,0.093873,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x90112_y118784.png,no_feature,no_feature,no_feature,0.98927,no_feature,0.020233,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x86016_y209312.png,no_feature,no_feature,no_feature,0.987911,no_feature,0.024392,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x36864_y33184.png,cohesive,cohesive,cohesive,0.989623,cohesive,0.074193,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x65536_y24576.png,cohesive,cohesive,cohesive,0.989643,cohesive,0.076414,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x90112_y127392.png,no_feature,no_feature,no_feature,0.987892,no_feature,0.022097,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x94208_y74144.png,no_feature,no_feature,no_feature,0.987903,no_feature,0.022429,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x69632_y122880.png,cohesive,cohesive,cohesive,0.988389,cohesive,0.101627,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x77824_y61440.png,cohesive,cohesive,cohesive,0.990463,cohesive,0.056184,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x32768_y20480.png,no_feature,no_feature,no_feature,0.987889,no_feature,0.033486,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x20480_y45056.png,no_feature,cohesive,cohesive,0.987543,cohesive,0.122462,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x61440_y155648.png,no_feature,no_feature,no_feature,0.989284,no_feature,0.018465,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x73728_y139264.png,no_feature,no_feature,no_feature,0.987916,no_feature,0.022151,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x28672_y135168.png,no_feature,no_feature,no_feature,0.989286,no_feature,0.017222,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x77824_y221600.png,no_feature,no_feature,no_feature,0.987904,no_feature,0.023627,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x69632_y213408.png,no_feature,no_feature,no_feature,0.987916,no_feature,0.022119,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x32768_y156064.png,no_feature,cohesive,cohesive,0.978019,cohesive,0.248662,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x45056_y53664.png,cohesive,cohesive,cohesive,0.9899,cohesive,0.067,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x24576_y49152.png,cohesive,cohesive,cohesive,0.988874,cohesive,0.091435,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x28672_y24576.png,cohesive,cohesive,cohesive,0.989542,cohesive,0.078925,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x69632_y36864.png,cohesive,cohesive,cohesive,0.989136,cohesive,0.085339,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x102400_y127392.png,no_feature,no_feature,no_feature,0.987926,no_feature,0.020973,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x32768_y94624.png,no_feature,no_feature,no_feature,0.987918,no_feature,0.022928,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x49152_y82336.png,no_feature,no_feature,no_feature,0.987877,no_feature,0.026049,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x90112_y12288.png,cohesive,cohesive,cohesive,0.990409,cohesive,0.055083,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x77824_y8192.png,cohesive,cohesive,cohesive,0.990085,cohesive,0.059522,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x69632_y49152.png,cohesive,cohesive,cohesive,0.988733,cohesive,0.097785,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x98304_y49152.png,cohesive,cohesive,cohesive,0.990496,cohesive,0.057783,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x73728_y20480.png,no_feature,no_feature,no_feature,0.987906,no_feature,0.022866,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x102400_y40960.png,no_feature,no_feature,no_feature,0.989283,no_feature,0.019912,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x32768_y155648.png,no_feature,no_feature,no_feature,0.989281,no_feature,0.018778,1.053912,False
+E:\OSCC_Dataset\20X\dispersive\durgesh__2048px_x8192_y49152.png,dispersive,dispersive,dispersive,0.969229,dispersive,0.381792,1.465795,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x20480_y28672.png,noncohesive,noncohesive,noncohesive,0.987079,noncohesive,0.148543,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x32768_y73728.png,cohesive,cohesive,cohesive,0.989822,cohesive,0.067272,1.425181,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x24576_y40960.png,noncohesive,dispersive,dispersive,0.990273,dispersive,0.114946,1.465795,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x32768_y45056.png,cohesive,cohesive,cohesive,0.989877,cohesive,0.068157,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x40960_y24576.png,cohesive,cohesive,cohesive,0.990183,cohesive,0.065189,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x86016_y36864.png,cohesive,cohesive,cohesive,0.989611,cohesive,0.075233,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x69632_y40960.png,no_feature,no_feature,no_feature,0.987893,no_feature,0.026951,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x94208_y184736.png,no_feature,no_feature,no_feature,0.987897,no_feature,0.024321,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x32768_y160160.png,no_feature,no_feature,no_feature,0.987229,no_feature,0.045226,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x77824_y201120.png,no_feature,no_feature,no_feature,0.989282,no_feature,0.019972,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x94208_y160160.png,no_feature,no_feature,no_feature,0.987903,no_feature,0.022094,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x36864_y65952.png,cohesive,cohesive,cohesive,0.988607,cohesive,0.093642,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x8192_y57344.png,cohesive,cohesive,cohesive,0.990458,cohesive,0.056227,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x57344_y45056.png,cohesive,cohesive,cohesive,0.987924,cohesive,0.108428,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x90112_y139680.png,no_feature,no_feature,no_feature,0.987921,no_feature,0.023001,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x94208_y127392.png,no_feature,no_feature,no_feature,0.989283,no_feature,0.020911,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x49152_y119200.png,no_feature,no_feature,no_feature,0.987894,no_feature,0.031751,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x69632_y90528.png,no_feature,no_feature,no_feature,0.987906,no_feature,0.022814,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x16384_y86432.png,no_feature,no_feature,no_feature,0.987907,no_feature,0.023524,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x94208_y65536.png,cohesive,cohesive,cohesive,0.989803,cohesive,0.066947,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x16384_y8192.png,cohesive,cohesive,cohesive,0.989863,cohesive,0.067225,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x16384_y16384.png,no_feature,no_feature,no_feature,0.987927,no_feature,0.024497,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x32768_y16384.png,no_feature,no_feature,no_feature,0.987907,no_feature,0.028268,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x16384_y4096.png,no_feature,no_feature,no_feature,0.989265,no_feature,0.021174,1.053912,False
+E:\OSCC_Dataset\20X\noncohesive\durgesh__2048px_x61440_y20480.png,noncohesive,noncohesive,noncohesive,0.987723,noncohesive,0.144731,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x32768_y28672.png,cohesive,cohesive,cohesive,0.989639,cohesive,0.077696,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x86016_y32768.png,cohesive,cohesive,cohesive,0.989628,cohesive,0.073515,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x49152_y164256.png,cohesive,cohesive,cohesive,0.989882,cohesive,0.069503,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x98304_y122880.png,no_feature,no_feature,no_feature,0.987891,no_feature,0.021956,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x86016_y188832.png,no_feature,no_feature,no_feature,0.987911,no_feature,0.021407,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x102400_y151968.png,no_feature,no_feature,no_feature,0.987919,no_feature,0.022094,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x36864_y61856.png,cohesive,cohesive,cohesive,0.982667,cohesive,0.185812,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x40960_y57760.png,cohesive,cohesive,cohesive,0.990167,cohesive,0.059583,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x53248_y28672.png,cohesive,cohesive,cohesive,0.988979,cohesive,0.089389,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x94208_y28672.png,cohesive,cohesive,cohesive,0.989944,cohesive,0.072442,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x40960_y24576.png,cohesive,cohesive,cohesive,0.989657,cohesive,0.07407,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x106496_y139680.png,no_feature,no_feature,no_feature,0.989283,no_feature,0.018106,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x65536_y115104.png,no_feature,no_feature,no_feature,0.987908,no_feature,0.024183,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x57344_y16384.png,cohesive,no_feature,no_feature,0.983717,no_feature,0.104817,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x114688_y36864.png,cohesive,noncohesive,noncohesive,0.951211,noncohesive,0.434025,1.287601,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x118784_y16384.png,no_feature,no_feature,no_feature,0.987894,no_feature,0.021022,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x98304_y28672.png,no_feature,no_feature,no_feature,0.989273,no_feature,0.018889,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x32768_y131072.png,no_feature,no_feature,no_feature,0.989281,no_feature,0.018699,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x61440_y143360.png,no_feature,no_feature,no_feature,0.989284,no_feature,0.020324,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x20480_y118784.png,no_feature,no_feature,no_feature,0.989283,no_feature,0.017558,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x24576_y106496.png,no_feature,no_feature,no_feature,0.989288,no_feature,0.019792,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x24576_y90112.png,no_feature,no_feature,no_feature,0.989284,no_feature,0.019701,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x36864_y77824.png,no_feature,no_feature,no_feature,0.98927,no_feature,0.019762,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x32768_y73728.png,no_feature,no_feature,no_feature,0.989274,no_feature,0.020014,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x16384_y65536.png,no_feature,no_feature,no_feature,0.989277,no_feature,0.018936,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x32768_y65536.png,no_feature,no_feature,no_feature,0.987891,no_feature,0.02116,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x36864_y81920.png,no_feature,no_feature,no_feature,0.989285,no_feature,0.019741,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x40960_y77824.png,no_feature,no_feature,no_feature,0.987894,no_feature,0.02118,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x40960_y61440.png,no_feature,no_feature,no_feature,0.989273,no_feature,0.019638,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x114688_y69632.png,no_feature,no_feature,no_feature,0.989291,no_feature,0.020508,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x12288_y49152.png,no_feature,no_feature,no_feature,0.989275,no_feature,0.019313,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x49152_y53248.png,no_feature,no_feature,no_feature,0.989266,no_feature,0.021776,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x25088_y65536.png,no_feature,no_feature,no_feature,0.987896,no_feature,0.02485,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x114688_y65536.png,no_feature,no_feature,no_feature,0.987917,no_feature,0.021669,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x37376_y98304.png,no_feature,no_feature,no_feature,0.987877,no_feature,0.025592,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x12800_y69632.png,no_feature,no_feature,no_feature,0.987883,no_feature,0.022205,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x77824_y28672.png,no_feature,no_feature,no_feature,0.987893,no_feature,0.034007,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x16896_y57344.png,no_feature,no_feature,no_feature,0.987892,no_feature,0.022688,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x20992_y32768.png,no_feature,no_feature,no_feature,0.987906,no_feature,0.026686,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x25088_y24576.png,no_feature,no_feature,no_feature,0.989277,no_feature,0.02162,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x25088_y28672.png,no_feature,no_feature,no_feature,0.987907,no_feature,0.021929,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c6007.png,blank,blank,blank,0.991144,blank,0.033965,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c2055.png,blank,blank,blank,0.991129,blank,0.037953,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c0053.png,blank,blank,blank,0.991157,blank,0.033721,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c9075.png,blank,blank,blank,0.990678,blank,0.039201,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c3069.png,blank,blank,blank,0.991138,blank,0.035393,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c01.png,blank,blank,blank,0.991161,blank,0.028266,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c958.png,blank,no_feature,no_feature,0.987873,no_feature,0.029625,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c251.png,blank,no_feature,no_feature,0.98786,no_feature,0.029713,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c89.png,blank,blank,blank,0.991147,blank,0.028534,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c120202.png,blank,blank,blank,0.991144,blank,0.036311,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c102513.png,blank,blank,blank,0.991144,blank,0.037514,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c108161.png,blank,no_feature,no_feature,0.987885,no_feature,0.023351,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c77858.png,blank,blank,blank,0.991154,blank,0.033668,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r2_c02917.png,blank,blank,blank,0.991149,blank,0.037276,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c6047.png,blank,blank,blank,0.991134,blank,0.034875,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c1 (1).png,blank,blank,blank,0.990658,blank,0.040219,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c6067.png,blank,blank,blank,0.991162,blank,0.031036,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c6162.png,blank,no_feature,no_feature,0.987874,no_feature,0.028586,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c3144.png,blank,blank,blank,0.991138,blank,0.035614,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c1167.png,blank,blank,blank,0.99114,blank,0.037444,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c0063.png,blank,blank,blank,0.991153,blank,0.0352,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c18003.png,blank,blank,blank,0.991148,blank,0.033617,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c1020.png,blank,blank,blank,0.991157,blank,0.035479,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r8_c17178173.png,blank,no_feature,no_feature,0.976442,no_feature,0.209461,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r8_c10171166.png,blank,blank,blank,0.991157,blank,0.035349,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c7148143.png,blank,blank,blank,0.991128,blank,0.034426,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c5146141.png,blank,blank,blank,0.991134,blank,0.036228,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c16157152.png,blank,blank,blank,0.966979,blank,0.3714,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c10131126.png,blank,blank,blank,0.991119,blank,0.038722,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c0121116.png,blank,blank,blank,0.991133,blank,0.038648,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c7108103.png,blank,blank,blank,0.991134,blank,0.035349,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r3_c768063.png,blank,blank,blank,0.991134,blank,0.035122,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c930025.png,blank,blank,blank,0.991138,blank,0.032267,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c021016.png,blank,blank,blank,0.991128,blank,0.035803,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c4065.png,blank,blank,blank,0.991148,blank,0.036044,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c11174174174.png,blank,blank,blank,0.991124,blank,0.03485,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c7197197197.png,blank,blank,blank,0.991146,blank,0.031231,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r13_c21373373373.png,blank,blank,blank,0.991162,blank,0.03047,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c50611.png,blank,no_feature,no_feature,0.987879,no_feature,0.025888,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c60711.png,blank,no_feature,no_feature,0.987873,no_feature,0.024301,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r2_c144511.png,blank,blank,blank,0.990664,blank,0.044216,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r9_c213811.png,blank,blank,blank,0.990659,blank,0.042784,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r15_c423011.png,blank,blank,blank,0.991154,blank,0.033239,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r14_c1322411.png,blank,blank,blank,0.99113,blank,0.036745,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c911511.png,blank,blank,blank,0.990664,blank,0.044387,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r14_c221311.png,blank,no_feature,no_feature,0.987873,no_feature,0.02405,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r8_c512611.png,blank,no_feature,no_feature,0.989258,no_feature,0.020318,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r11_c6132.png,blank,blank,blank,0.991161,blank,0.026024,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r9_c0132.png,blank,blank,blank,0.991156,blank,0.031516,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c12902929.png,blank,blank,blank,0.991133,blank,0.035725,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c194704747.png,blank,blank,blank,0.991124,blank,0.035576,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c212202222.png,blank,blank,blank,0.99113,blank,0.036093,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c15151151151.png,blank,blank,blank,0.991137,blank,0.031237,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c13203203203.png,blank,blank,blank,0.991124,blank,0.034228,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r9_c26270270270.png,blank,blank,blank,0.991158,blank,0.032184,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r10_c23294294294.png,blank,blank,blank,0.990668,blank,0.042142,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r13_c19371371371.png,blank,blank,blank,0.991162,blank,0.030096,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c1110110110.png,blank,blank,blank,0.990668,blank,0.04211,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r3_c08208282.png,blank,blank,blank,0.991143,blank,0.034357,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c19145.png,blank,blank,blank,0.991127,blank,0.029,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c9145.png,blank,blank,blank,0.991136,blank,0.03426,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c8145.png,blank,blank,blank,0.991128,blank,0.033975,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c1145.png,blank,no_feature,no_feature,0.987884,no_feature,0.0269,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c4132.png,blank,no_feature,no_feature,0.987866,no_feature,0.021501,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c4132.png,blank,no_feature,no_feature,0.987877,no_feature,0.026136,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c0132.png,blank,blank,blank,0.991133,blank,0.036455,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c5132.png,blank,blank,blank,0.991128,blank,0.035512,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r10_c9132.png,blank,blank,blank,0.990652,blank,0.039991,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r2_c1132.png,blank,blank,blank,0.991137,blank,0.032215,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r11_c19__1.png,blank,blank,blank,0.990651,blank,0.0492,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r11_c18.png,blank,blank,blank,0.991133,blank,0.034215,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r10_c3__1.png,blank,blank,blank,0.989973,blank,0.06382,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r10_c20.png,blank,blank,blank,0.991122,blank,0.035421,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r10_c2__1.png,blank,blank,blank,0.989969,blank,0.062609,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r10_c1__1.png,blank,blank,blank,0.990661,blank,0.043414,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c4__1.png,blank,blank,blank,0.991156,blank,0.026782,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c21__1.png,blank,blank,blank,0.992164,blank,0.021603,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c5gh.png,blank,blank,blank,0.991143,blank,0.029759,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c0gh.png,blank,blank,blank,0.991139,blank,0.029463,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r2_c11gh.png,blank,blank,blank,0.989439,blank,0.075184,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c7gh.png,blank,blank,blank,0.991134,blank,0.035778,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c2gh.png,blank,blank,blank,0.991138,blank,0.028497,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c1145.png,blank,blank,blank,0.991136,blank,0.028175,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c20.png,blank,blank,blank,0.991143,blank,0.025214,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r19_c21.png,blank,blank,blank,0.991157,blank,0.024854,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r19_c20.png,blank,blank,blank,0.991137,blank,0.032337,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r19_c19.png,blank,blank,blank,0.990641,blank,0.047449,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r18_c6.png,blank,blank,blank,0.990661,blank,0.039893,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r18_c20.png,blank,no_feature,no_feature,0.987841,no_feature,0.028299,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r18_c2.png,blank,blank,blank,0.988218,blank,0.104208,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r17_c3.png,blank,blank,blank,0.98373,blank,0.179803,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r16_c1.png,blank,blank,blank,0.987955,blank,0.110222,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r15_c15.png,blank,no_feature,no_feature,0.987868,no_feature,0.021656,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r14_c19.png,blank,blank,blank,0.990285,blank,0.056379,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r13_c8.png,blank,blank,blank,0.991142,blank,0.026595,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c2434343.png,blank,blank,blank,0.991167,blank,0.032598,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c5464646.png,blank,blank,blank,0.991153,blank,0.033598,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c0 (1).png,blank,blank,blank,0.991138,blank,0.034059,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r8_c8__1.png,blank,blank,blank,0.98276,blank,0.20058,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c8__1.png,blank,blank,blank,0.991128,blank,0.037076,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c1__1.png,blank,blank,blank,0.991132,blank,0.035751,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c21.png,blank,blank,blank,0.991152,blank,0.024169,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r6_c20.png,blank,blank,blank,0.991133,blank,0.025372,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c7__1.png,blank,blank,blank,0.991136,blank,0.036602,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c4__1.png,blank,blank,blank,0.991137,blank,0.035641,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c3__1.png,blank,blank,blank,0.991137,blank,0.029307,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c20.png,blank,blank,blank,0.991136,blank,0.02925,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c17.png,blank,blank,blank,0.991127,blank,0.026523,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c3er.png,blank,blank,blank,0.991157,blank,0.03741,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c11__1.png,blank,blank,blank,0.991127,blank,0.035341,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r3_c8__1.png,blank,blank,blank,0.991127,blank,0.038004,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c16125125125.png,blank,blank,blank,0.991133,blank,0.037765,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r10_c22293293293.png,blank,blank,blank,0.990687,blank,0.040659,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c242502525.png,blank,blank,blank,0.990673,blank,0.0403,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c60700707.png,blank,blank,blank,0.991143,blank,0.034454,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r11_c21319319319.png,blank,blank,blank,0.991133,blank,0.035641,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r13_c22374374374.png,blank,blank,blank,0.991167,blank,0.029951,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c131411.png,blank,blank,blank,0.99114,blank,0.036608,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r10_c015111.png,blank,blank,blank,0.991139,blank,0.037262,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c4164.png,blank,blank,blank,0.990673,blank,0.04282,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r2_c18108.png,blank,blank,blank,0.990673,blank,0.038622,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r8_c0161156.png,blank,blank,blank,0.991157,blank,0.033209,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c17158153.png,blank,no_feature,no_feature,0.986749,no_feature,0.049345,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c1718013.png,blank,blank,blank,0.991143,blank,0.031862,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c9060.png,blank,blank,blank,0.991139,blank,0.038022,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r5_c1__1.png,blank,blank,blank,0.991143,blank,0.0288,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r2_c21.png,blank,blank,blank,0.992169,blank,0.021959,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c15.png,blank,blank,blank,0.991138,blank,0.030678,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r18_c12.png,blank,blank,blank,0.991132,blank,0.031391,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r17_c11.png,blank,blank,blank,0.990666,blank,0.038508,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r16_c21.png,blank,blank,blank,0.991143,blank,0.02359,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r13_c9.png,blank,blank,blank,0.991128,blank,0.035319,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r11_c5__1.png,blank,blank,blank,0.989421,blank,0.073793,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r11_c3__1.png,blank,blank,blank,0.988676,blank,0.096192,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c15__1.png,blank,blank,blank,0.991142,blank,0.028551,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c9gh.png,blank,blank,blank,0.991156,blank,0.033546,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c1132.png,blank,blank,blank,0.991127,blank,0.031813,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r8_c2__1.png,blank,blank,blank,0.991136,blank,0.035421,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r7_c5.png,blank,blank,blank,0.991117,blank,0.034288,0.677242,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c1047.png,no_feature,no_feature,no_feature,0.982557,no_feature,0.119764,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c417.png,no_feature,no_feature,no_feature,0.987229,no_feature,0.047609,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r5_c465.png,no_feature,no_feature,no_feature,0.989258,no_feature,0.020309,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r0_c45.png,no_feature,no_feature,no_feature,0.987884,no_feature,0.023564,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r5_c667.png,no_feature,blank,blank,0.991172,blank,0.027913,0.677242,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c6373737.png,no_feature,no_feature,no_feature,0.989286,no_feature,0.020825,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c53422.png,no_feature,no_feature,no_feature,0.987248,no_feature,0.046255,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c621.png,no_feature,no_feature,no_feature,0.989249,no_feature,0.019792,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c1255.png,no_feature,dysplasia,dysplasia,0.980143,dysplasia,0.207547,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c2__1.png,no_feature,no_feature,no_feature,0.989249,no_feature,0.020982,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c4.png,no_feature,no_feature,no_feature,0.989267,no_feature,0.020103,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c1__1.png,no_feature,no_feature,no_feature,0.987879,no_feature,0.02144,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c3.png,no_feature,no_feature,no_feature,0.987876,no_feature,0.024294,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c3 (1).png,no_feature,no_feature,no_feature,0.987904,no_feature,0.023148,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c5 (1).png,no_feature,no_feature,no_feature,0.989248,no_feature,0.019162,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r6_c3124119.png,no_feature,no_feature,no_feature,0.989272,no_feature,0.019372,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r6_c18139134.png,no_feature,no_feature,no_feature,0.987887,no_feature,0.035356,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r6_c16137132.png,no_feature,no_feature,no_feature,0.987914,no_feature,0.023348,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c687082.png,no_feature,no_feature,no_feature,0.989263,no_feature,0.019473,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c162057.png,no_feature,dysplasia,dysplasia,0.934937,dysplasia,0.454318,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c950045.png,no_feature,blank,blank,0.991124,blank,0.035325,0.677242,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r5_c4055.png,no_feature,no_feature,no_feature,0.987894,no_feature,0.029621,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c4025.png,no_feature,no_feature,no_feature,0.987916,no_feature,0.020814,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c4035.png,no_feature,no_feature,no_feature,0.987895,no_feature,0.035826,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c3034.png,no_feature,no_feature,no_feature,0.987905,no_feature,0.025916,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r0_c7008.png,no_feature,no_feature,no_feature,0.987815,no_feature,0.036212,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c9036.png,no_feature,no_feature,no_feature,0.987893,no_feature,0.022495,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c8061.png,no_feature,no_feature,no_feature,0.98927,no_feature,0.019289,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c7060.png,no_feature,no_feature,no_feature,0.989282,no_feature,0.019255,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c6033.png,no_feature,no_feature,no_feature,0.987886,no_feature,0.02705,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r13_c720311.png,no_feature,no_feature,no_feature,0.987887,no_feature,0.026563,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c8097.png,no_feature,no_feature,no_feature,0.987848,no_feature,0.03493,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c6099.png,no_feature,no_feature,no_feature,0.987876,no_feature,0.025608,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c6141.png,no_feature,no_feature,no_feature,0.989282,no_feature,0.018917,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r6_c6036.png,no_feature,no_feature,no_feature,0.987888,no_feature,0.020925,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c15069.png,no_feature,no_feature,no_feature,0.987887,no_feature,0.025668,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c11073.png,no_feature,no_feature,no_feature,0.98787,no_feature,0.025162,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c9096.png,no_feature,no_feature,no_feature,0.987886,no_feature,0.025306,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c14112.png,no_feature,no_feature,no_feature,0.987873,no_feature,0.023079,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r7_c8013.png,no_feature,no_feature,no_feature,0.98925,no_feature,0.019822,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r9_c10254254254.png,no_feature,no_feature,no_feature,0.987927,no_feature,0.021959,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r11_c18316316316.png,no_feature,no_feature,no_feature,0.987875,no_feature,0.022577,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r8_c12229229229.png,no_feature,no_feature,no_feature,0.987911,no_feature,0.020309,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r9_c6250250250.png,no_feature,no_feature,no_feature,0.987926,no_feature,0.026913,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r8_c13230230230.png,no_feature,no_feature,no_feature,0.987918,no_feature,0.02228,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r8_c15232232232.png,no_feature,no_feature,no_feature,0.987901,no_feature,0.02179,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c34911.png,no_feature,no_feature,no_feature,0.989273,no_feature,0.019242,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c65211.png,no_feature,no_feature,no_feature,0.989268,no_feature,0.020076,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c46511.png,no_feature,no_feature,no_feature,0.9879,no_feature,0.023399,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r10_c415511.png,no_feature,no_feature,no_feature,0.98791,no_feature,0.024159,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c53611.png,no_feature,no_feature,no_feature,0.989275,no_feature,0.02099,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c97011.png,no_feature,no_feature,no_feature,0.987902,no_feature,0.02343,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r12_c1119211.png,no_feature,dysplasia,dysplasia,0.988109,dysplasia,0.106983,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r9_c313911.png,no_feature,no_feature,no_feature,0.989267,no_feature,0.019653,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r13_c520111.png,no_feature,no_feature,no_feature,0.989267,no_feature,0.021858,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c2132.png,no_feature,no_feature,no_feature,0.985743,no_feature,0.069763,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r9_c8132.png,no_feature,no_feature,no_feature,0.983204,no_feature,0.111386,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c63403434.png,no_feature,no_feature,no_feature,0.987881,no_feature,0.021809,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c109209292.png,no_feature,no_feature,no_feature,0.987903,no_feature,0.024485,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c23132132132.png,no_feature,no_feature,no_feature,0.98792,no_feature,0.022599,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r5_c24160160160.png,no_feature,no_feature,no_feature,0.989274,no_feature,0.020802,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r5_c23159159159.png,no_feature,no_feature,no_feature,0.989282,no_feature,0.020274,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r6_c16179179179.png,no_feature,no_feature,no_feature,0.989278,no_feature,0.018033,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c7116116116.png,no_feature,no_feature,no_feature,0.98791,no_feature,0.022432,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c68808888.png,no_feature,dysplasia,dysplasia,0.836471,dysplasia,0.655394,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r7_c10200200200.png,no_feature,no_feature,no_feature,0.989279,no_feature,0.01868,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c13__1.png,no_feature,no_feature,no_feature,0.989258,no_feature,0.019409,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c5jh.png,no_feature,dysplasia,dysplasia,0.964359,dysplasia,0.361363,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c6wer.png,no_feature,no_feature,no_feature,0.989254,no_feature,0.02038,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c9gh.png,no_feature,no_feature,no_feature,0.987885,no_feature,0.022947,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c7gh.png,no_feature,no_feature,no_feature,0.989269,no_feature,0.018374,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c10gh.png,no_feature,no_feature,no_feature,0.983525,no_feature,0.105106,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c3gh.png,no_feature,no_feature,no_feature,0.987217,no_feature,0.048379,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c2145.png,no_feature,no_feature,no_feature,0.984438,no_feature,0.092636,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c19145.png,no_feature,no_feature,no_feature,0.950824,no_feature,0.367305,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r7_c6132.png,no_feature,no_feature,no_feature,0.987894,no_feature,0.02506,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r8_c2132.png,no_feature,no_feature,no_feature,0.987883,no_feature,0.021362,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r6_c9.png,no_feature,no_feature,no_feature,0.987879,no_feature,0.025221,1.053912,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r2_c86306363.png,dysplasia,dysplasia,dysplasia,0.989023,dysplasia,0.092459,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r11_c3301301301.png,dysplasia,dysplasia,dysplasia,0.989064,dysplasia,0.092772,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r4_c1293088.png,dysplasia,dysplasia,dysplasia,0.989121,dysplasia,0.091619,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r1_c4018.png,dysplasia,dysplasia,dysplasia,0.988974,dysplasia,0.099646,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r0_c9010.png,dysplasia,dysplasia,dysplasia,0.987089,dysplasia,0.125151,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r2_c328.png,dysplasia,dysplasia,dysplasia,0.915835,dysplasia,0.515068,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r0_c780808.png,dysplasia,dysplasia,dysplasia,0.988769,dysplasia,0.099224,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r1_c3141414.png,dysplasia,dysplasia,dysplasia,0.989019,dysplasia,0.101224,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r12_c8.png,dysplasia,dysplasia,dysplasia,0.988974,dysplasia,0.093995,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r12_c10.png,dysplasia,dysplasia,dysplasia,0.986497,dysplasia,0.132605,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r6_c13.png,dysplasia,normal,normal,0.989027,normal,0.117892,1.12601,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r6_c12.png,dysplasia,dysplasia,dysplasia,0.983539,dysplasia,0.186835,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r3_c6.png,dysplasia,normal,normal,0.939203,normal,0.492459,1.12601,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r2_c4d.png,dysplasia,dysplasia,dysplasia,0.709791,no_feature,0.83206,1.053912,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r16_c7.png,dysplasia,dysplasia,dysplasia,0.819783,dysplasia,0.780055,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r16_c5.png,dysplasia,normal,normal,0.913178,normal,0.565275,1.12601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0001_p0.9708_x65536_y16384.png,noncohesive,noncohesive,noncohesive,0.988093,noncohesive,0.137224,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0002_p0.9704_x71680_y22528.png,noncohesive,noncohesive,noncohesive,0.987952,noncohesive,0.13452,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0003_p0.9703_x69632_y20480.png,noncohesive,noncohesive,noncohesive,0.988086,noncohesive,0.135177,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0005_p0.8118_x92160_y107520.png,noncohesive,noncohesive,noncohesive,0.988133,noncohesive,0.135798,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0014_p0.8084_x86016_y113664.png,noncohesive,noncohesive,noncohesive,0.988129,noncohesive,0.137922,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0018_p0.7723_x76800_y125952.png,noncohesive,noncohesive,noncohesive,0.98722,noncohesive,0.148916,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0037_p0.9638_x100352_y14336.png,noncohesive,noncohesive,noncohesive,0.987983,noncohesive,0.137485,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0038_p0.9542_x57344_y36864.png,noncohesive,noncohesive,noncohesive,0.988065,noncohesive,0.13983,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0053_p0.9554_x83968_y24576.png,noncohesive,noncohesive,noncohesive,0.974443,noncohesive,0.28265,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0059_p0.9421_x38912_y18432.png,noncohesive,noncohesive,noncohesive,0.988211,noncohesive,0.137708,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0068_p0.9288_x65536_y53248.png,noncohesive,noncohesive,noncohesive,0.988056,noncohesive,0.138558,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0076_p0.9098_x43008_y18432.png,noncohesive,noncohesive,noncohesive,0.987926,noncohesive,0.139277,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0084_p0.9046_x22528_y40960.png,noncohesive,noncohesive,noncohesive,0.988169,noncohesive,0.136352,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0088_p0.9304_x55296_y10240.png,noncohesive,noncohesive,noncohesive,0.984795,noncohesive,0.176842,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0094_p0.8924_x40960_y30720.png,noncohesive,noncohesive,noncohesive,0.987907,noncohesive,0.141398,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0096_p0.8846_x20480_y40960.png,noncohesive,noncohesive,noncohesive,0.988326,noncohesive,0.134063,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0108_p0.8669_x73728_y55296.png,noncohesive,noncohesive,noncohesive,0.988082,noncohesive,0.138942,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0109_p0.7776_x61440_y9216.png,noncohesive,noncohesive,noncohesive,0.987902,noncohesive,0.139654,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0130_p0.8835_x86016_y110592.png,noncohesive,noncohesive,noncohesive,0.987637,noncohesive,0.141529,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0135_p0.8445_x107520_y107520.png,noncohesive,noncohesive,noncohesive,0.987932,noncohesive,0.138726,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0144_p0.7316_x28672_y45056.png,noncohesive,noncohesive,noncohesive,0.988029,noncohesive,0.13952,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0144_p0.7864_x55296_y12288.png,noncohesive,noncohesive,noncohesive,0.988043,noncohesive,0.135871,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0149_p0.7585_x110592_y95232.png,noncohesive,noncohesive,noncohesive,0.987744,noncohesive,0.139244,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0152_p0.7079_x28672_y43008.png,noncohesive,noncohesive,noncohesive,0.988195,noncohesive,0.13621,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0157_p0.6859_x98304_y107520.png,noncohesive,noncohesive,noncohesive,0.987965,noncohesive,0.138108,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0158_p0.6685_x95232_y107520.png,noncohesive,noncohesive,noncohesive,0.988147,noncohesive,0.13691,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0163_p0.6419_x55296_y45056.png,noncohesive,noncohesive,noncohesive,0.98821,noncohesive,0.137702,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0171_p0.5118_x113664_y104448.png,noncohesive,noncohesive,noncohesive,0.987767,noncohesive,0.139609,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0174_p0.5772_x34816_y20480.png,noncohesive,noncohesive,noncohesive,0.988073,noncohesive,0.138263,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0177_p0.5703_x36864_y34816.png,noncohesive,noncohesive,noncohesive,0.988183,noncohesive,0.136586,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0183_p0.5483_x38912_y12288.png,noncohesive,noncohesive,noncohesive,0.988207,noncohesive,0.136915,1.287601,False
+E:\OSCC_Dataset\20X\noncohesive\curated__0192_p0.4895_x73728_y34816.png,noncohesive,noncohesive,noncohesive,0.98823,noncohesive,0.137765,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0004_p0.9641_x113664_y95232.png,cohesive,cohesive,cohesive,0.990386,cohesive,0.05725,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0007_p0.9698_x67584_y18432.png,cohesive,noncohesive,noncohesive,0.987934,noncohesive,0.13883,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0008_p0.9634_x101376_y113664.png,cohesive,noncohesive,noncohesive,0.981104,noncohesive,0.222601,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0008_p0.9697_x65536_y14336.png,cohesive,noncohesive,noncohesive,0.988079,noncohesive,0.134921,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0011_p0.9630_x104448_y116736.png,cohesive,cohesive,cohesive,0.990175,cohesive,0.061738,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0015_p0.9644_x24576_y24576.png,cohesive,cohesive,cohesive,0.990183,cohesive,0.063396,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0016_p0.9643_x86016_y12288.png,cohesive,cohesive,cohesive,0.990137,cohesive,0.061082,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0020_p0.9638_x90112_y12288.png,cohesive,cohesive,cohesive,0.990107,cohesive,0.059725,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0021_p0.9637_x47104_y12288.png,cohesive,cohesive,cohesive,0.990139,cohesive,0.060636,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0023_p0.9608_x73728_y119808.png,cohesive,cohesive,cohesive,0.990143,cohesive,0.061926,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0023_p0.9668_x67584_y16384.png,cohesive,noncohesive,noncohesive,0.988096,noncohesive,0.136507,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0030_p0.9600_x113664_y119808.png,cohesive,cohesive,cohesive,0.990082,cohesive,0.059548,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0030_p0.9653_x59392_y14336.png,cohesive,noncohesive,noncohesive,0.988063,noncohesive,0.137667,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0037_p0.9615_x32768_y20480.png,cohesive,cohesive,cohesive,0.990119,cohesive,0.061666,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0055_p0.9555_x110592_y110592.png,cohesive,cohesive,cohesive,0.966474,cohesive,0.325682,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0081_p0.9460_x113664_y116736.png,cohesive,cohesive,cohesive,0.980383,cohesive,0.208739,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0082_p0.9456_x107520_y110592.png,cohesive,noncohesive,noncohesive,0.987419,noncohesive,0.14334,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0083_p0.9454_x119808_y122880.png,cohesive,cohesive,cohesive,0.983807,cohesive,0.169967,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0086_p0.9058_x86016_y20480.png,cohesive,cohesive,cohesive,0.989083,cohesive,0.081785,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0088_p0.8978_x73728_y8192.png,cohesive,cohesive,cohesive,0.990061,cohesive,0.063574,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0090_p0.9426_x92160_y98304.png,cohesive,cohesive,cohesive,0.989799,cohesive,0.066482,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0101_p0.9148_x77824_y8192.png,cohesive,noncohesive,noncohesive,0.955693,noncohesive,0.387881,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0101_p0.9346_x89088_y107520.png,cohesive,noncohesive,noncohesive,0.987047,noncohesive,0.150325,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0112_p0.8944_x90112_y18432.png,cohesive,noncohesive,noncohesive,0.974384,noncohesive,0.281326,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0118_p0.9177_x79872_y135168.png,cohesive,noncohesive,noncohesive,0.979274,noncohesive,0.24017,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0120_p0.7028_x86016_y14336.png,cohesive,cohesive,cohesive,0.990107,cohesive,0.058842,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0126_p0.8424_x100352_y10240.png,cohesive,noncohesive,noncohesive,0.966692,noncohesive,0.332228,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0143_p0.7886_x83968_y16384.png,cohesive,noncohesive,noncohesive,0.859877,noncohesive,0.63172,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\curated__0153_p0.6839_x79872_y22528.png,cohesive,cohesive,cohesive,0.98701,cohesive,0.122531,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\curated__0165_p0.5923_x101376_y101376.png,cohesive,noncohesive,noncohesive,0.987238,noncohesive,0.145419,1.287601,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x57344_y176544.png,cohesive,cohesive,cohesive,0.989905,cohesive,0.070212,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x57344_y45056.png,no_feature,no_feature,no_feature,0.987888,no_feature,0.027744,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__1158_H-313_24_OSCC(Bareilly)_x45056_y73728.png,no_feature,no_feature,no_feature,0.987925,no_feature,0.021771,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x77824_y205216.png,no_feature,no_feature,no_feature,0.987911,no_feature,0.023086,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x8192_y24992.png,cohesive,cohesive,cohesive,0.989801,cohesive,0.07039,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x36864_y20480.png,cohesive,cohesive,cohesive,0.989654,cohesive,0.077428,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x16384_y102816.png,no_feature,no_feature,no_feature,0.98722,no_feature,0.040863,1.053912,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x40960_y8192.png,cohesive,cohesive,cohesive,0.989635,cohesive,0.072769,1.425181,False
+E:\OSCC_Dataset\20X\cohesive\durgesh__2048px_x53248_y49152.png,cohesive,cohesive,cohesive,0.983994,cohesive,0.182102,1.425181,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x8192_y20480.png,no_feature,no_feature,no_feature,0.987895,no_feature,0.022866,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x49152_y12288.png,no_feature,no_feature,no_feature,0.989276,no_feature,0.020621,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x77824_y16384.png,no_feature,no_feature,no_feature,0.989287,no_feature,0.020653,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\durgesh__2048px_x45056_y155648.png,no_feature,no_feature,no_feature,0.989284,no_feature,0.020109,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__asf (1).png,blank,blank,blank,0.991136,blank,0.037254,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asf (104).png,blank,blank,blank,0.991127,blank,0.036077,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asf (119).png,blank,blank,blank,0.988911,blank,0.09065,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asf (141).png,blank,blank,blank,0.991153,blank,0.02844,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asf (163).png,blank,blank,blank,0.991132,blank,0.033325,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asf (17).png,blank,blank,blank,0.991141,blank,0.03419,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asf (187).png,blank,no_feature,no_feature,0.976212,no_feature,0.212464,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__asf (191).png,blank,blank,blank,0.990676,blank,0.048738,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asf (4).png,blank,blank,blank,0.991136,blank,0.03633,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (104).png,blank,blank,blank,0.991133,blank,0.032862,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (105).png,blank,blank,blank,0.990679,blank,0.039929,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (122).png,blank,blank,blank,0.990702,blank,0.04307,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (126).png,blank,blank,blank,0.991132,blank,0.030556,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (129).png,blank,blank,blank,0.991148,blank,0.032965,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (133).png,blank,blank,blank,0.990668,blank,0.038882,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (19).png,blank,blank,blank,0.991137,blank,0.033542,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (38).png,blank,blank,blank,0.991146,blank,0.03405,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (39).png,blank,blank,blank,0.991147,blank,0.033269,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (51).png,blank,blank,blank,0.991141,blank,0.028333,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (61).png,blank,blank,blank,0.991158,blank,0.036448,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__asv (97).png,blank,blank,blank,0.991123,blank,0.034652,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__DB bb (104).png,blank,blank,blank,0.991162,blank,0.030509,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__DB bb (107).png,blank,blank,blank,0.991161,blank,0.029453,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__DB bb (30).png,blank,blank,blank,0.991155,blank,0.032262,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__DB bb (58).png,blank,blank,blank,0.991136,blank,0.031933,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__DB bb (65).png,blank,blank,blank,0.991128,blank,0.031398,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__DB bb (69).png,blank,blank,blank,0.991151,blank,0.032611,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__DB bb (8).png,blank,blank,blank,0.991156,blank,0.031212,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (103).png,blank,blank,blank,0.989373,blank,0.076579,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (124).png,blank,blank,blank,0.991131,blank,0.035124,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (138).png,blank,blank,blank,0.990671,blank,0.038519,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (139).png,blank,blank,blank,0.99,blank,0.064844,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (150).png,blank,blank,blank,0.990655,blank,0.041471,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (152).png,blank,blank,blank,0.991133,blank,0.036347,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (159).png,blank,blank,blank,0.991142,blank,0.025879,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (17).png,blank,blank,blank,0.991142,blank,0.037295,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (2).png,blank,blank,blank,0.991152,blank,0.027374,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (30).png,blank,blank,blank,0.991136,blank,0.032578,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (34).png,blank,blank,blank,0.991127,blank,0.029048,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (46).png,blank,blank,blank,0.991136,blank,0.029833,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (47).png,blank,blank,blank,0.991127,blank,0.029733,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (6).png,blank,blank,blank,0.991151,blank,0.029117,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__drh (61).png,blank,blank,blank,0.991132,blank,0.030264,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (10).png",blank,blank,blank,0.991146,blank,0.027468,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (121).png",blank,blank,blank,0.991152,blank,0.022625,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (122).png",blank,blank,blank,0.991137,blank,0.024514,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (140).png",blank,blank,blank,0.991127,blank,0.031153,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (149).png",blank,blank,blank,0.991137,blank,0.030719,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (164).png",blank,blank,blank,0.991122,blank,0.030246,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (166).png",blank,blank,blank,0.991138,blank,0.029228,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (173).png",blank,blank,blank,0.991132,blank,0.029721,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (196).png",blank,blank,blank,0.99066,blank,0.045541,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (198).png",blank,blank,blank,0.991122,blank,0.035875,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (22).png",blank,blank,blank,0.991141,blank,0.027626,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (230).png",blank,blank,blank,0.992164,blank,0.022717,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (26).png",blank,blank,blank,0.991138,blank,0.026809,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (29).png",blank,blank,blank,0.991143,blank,0.026789,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (43).png",blank,blank,blank,0.991133,blank,0.027535,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (49).png",blank,blank,blank,0.991152,blank,0.023761,0.677242,False
+"E:\OSCC_Dataset\20X\blank\ed_team__hijk, (5).png",blank,blank,blank,0.991144,blank,0.025341,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (103).png,blank,blank,blank,0.991136,blank,0.030595,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (106).png,blank,blank,blank,0.991136,blank,0.035776,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (118).png,blank,blank,blank,0.990662,blank,0.0414,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (128).png,blank,blank,blank,0.991141,blank,0.03818,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (145).png,blank,blank,blank,0.991136,blank,0.028442,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (161).png,blank,blank,blank,0.989991,blank,0.061304,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (171).png,blank,blank,blank,0.991152,blank,0.026044,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (173).png,blank,blank,blank,0.991142,blank,0.026642,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (186).png,blank,blank,blank,0.991146,blank,0.026092,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (188).png,blank,blank,blank,0.990677,blank,0.046249,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (189).png,blank,blank,blank,0.991157,blank,0.032644,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (190).png,blank,blank,blank,0.991157,blank,0.033217,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (30).png,blank,blank,blank,0.991151,blank,0.032973,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (32).png,blank,blank,blank,0.991161,blank,0.032258,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (33).png,blank,blank,blank,0.991142,blank,0.029801,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (64).png,blank,blank,blank,0.991137,blank,0.030262,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (7).png,blank,blank,blank,0.991147,blank,0.034364,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (74).png,blank,blank,blank,0.991132,blank,0.030143,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (80).png,blank,blank,blank,0.991128,blank,0.031708,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__jdty (89).png,blank,blank,blank,0.991128,blank,0.031877,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__seg (24).png,blank,blank,blank,0.991132,blank,0.030614,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__seg (34).png,blank,blank,blank,0.991142,blank,0.030273,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__seg (35).png,blank,blank,blank,0.990682,blank,0.039496,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__seg (62).png,blank,blank,blank,0.990677,blank,0.046661,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__seg (69).png,blank,blank,blank,0.991142,blank,0.025306,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__seg (79).png,blank,blank,blank,0.991137,blank,0.027265,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (1).png,blank,blank,blank,0.991133,blank,0.033264,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (102).png,blank,blank,blank,0.991134,blank,0.0361,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (103).png,blank,blank,blank,0.991142,blank,0.031586,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (121).png,blank,blank,blank,0.991122,blank,0.033804,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (132).png,blank,blank,blank,0.991127,blank,0.027898,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (136).png,blank,blank,blank,0.991122,blank,0.031018,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (143).png,blank,blank,blank,0.991162,blank,0.032382,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (15).png,blank,blank,blank,0.991133,blank,0.031221,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (151).png,blank,blank,blank,0.991172,blank,0.025559,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (157).png,blank,blank,blank,0.991133,blank,0.035678,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (167).png,blank,blank,blank,0.991141,blank,0.032019,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (173).png,blank,blank,blank,0.991133,blank,0.031909,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (177).png,blank,blank,blank,0.991138,blank,0.030066,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (22).png,blank,blank,blank,0.990695,blank,0.038877,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zsvdv (63).png,blank,blank,blank,0.991133,blank,0.030591,0.677242,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__asf (110).png,no_feature,no_feature,no_feature,0.98925,no_feature,0.018873,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__asf (146).png,no_feature,no_feature,no_feature,0.987864,no_feature,0.024346,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__asf (49).png,no_feature,no_feature,no_feature,0.989254,no_feature,0.019837,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__asf (96).png,no_feature,blank,blank,0.661687,no_feature,0.828176,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__asv (67).png,no_feature,no_feature,no_feature,0.98786,no_feature,0.024003,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__asv (68).png,no_feature,normal,normal,0.830166,normal,0.757502,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__asv (86).png,no_feature,no_feature,no_feature,0.987802,no_feature,0.034584,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__DB bb (13).png,no_feature,no_feature,no_feature,0.987835,no_feature,0.030177,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__DB bb (43).png,no_feature,normal,normal,0.988469,normal,0.12492,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__DB bb (46).png,no_feature,no_feature,no_feature,0.987874,no_feature,0.024358,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__drh (171).png,no_feature,blank,blank,0.991147,blank,0.032337,0.677242,False
+"E:\OSCC_Dataset\20X\no_feature\ed_team__hijk, (114).png",no_feature,no_feature,no_feature,0.987865,no_feature,0.025955,1.053912,False
+"E:\OSCC_Dataset\20X\no_feature\ed_team__hijk, (152).png",no_feature,no_feature,no_feature,0.987891,no_feature,0.021948,1.053912,False
+"E:\OSCC_Dataset\20X\no_feature\ed_team__hijk, (162).png",no_feature,no_feature,no_feature,0.987885,no_feature,0.022845,1.053912,False
+"E:\OSCC_Dataset\20X\no_feature\ed_team__hijk, (163).png",no_feature,normal,normal,0.988592,normal,0.121278,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__jdty (53).png,no_feature,no_feature,no_feature,0.987873,no_feature,0.026668,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__jdty (67).png,no_feature,no_feature,no_feature,0.987871,no_feature,0.026926,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__seg (2).png,no_feature,no_feature,no_feature,0.987867,no_feature,0.024725,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zsvdv (105).png,no_feature,normal,normal,0.989174,normal,0.111651,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zsvdv (106).png,no_feature,normal,normal,0.988771,normal,0.119554,1.12601,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zsvdv (55).png,no_feature,no_feature,no_feature,0.987867,no_feature,0.024725,1.053912,False
+E:\OSCC_Dataset\20X\normal\ed_team__asf (63).png,normal,normal,normal,0.989054,normal,0.118253,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__asf (86).png,normal,normal,normal,0.989078,normal,0.116327,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__drh (65).png,normal,normal,normal,0.989228,normal,0.111841,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__tile_20x_r2_c1.png,normal,normal,normal,0.988955,normal,0.115631,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__tile_20x_r2_c3__1.png,normal,no_feature,no_feature,0.970547,no_feature,0.24333,1.053912,False
+E:\OSCC_Dataset\20X\normal\ed_team__tile_20x_r3_c8__1.png,normal,normal,normal,0.98919,normal,0.112585,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__arg (136).png,normal,normal,normal,0.812753,normal,0.784404,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__srh (20).png,normal,normal,normal,0.988941,normal,0.116317,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__srh (232).png,normal,normal,normal,0.989405,normal,0.109325,1.12601,False
+E:\OSCC_Dataset\20X\normal\ed_team__srh (233).png,normal,normal,normal,0.989194,normal,0.11176,1.12601,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (136).png,blank,blank,blank,0.990648,blank,0.043461,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (145).png,blank,blank,blank,0.991149,blank,0.032367,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (159).png,blank,blank,blank,0.991148,blank,0.034038,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (16).png,blank,blank,blank,0.991157,blank,0.025409,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (163).png,blank,blank,blank,0.990663,blank,0.038824,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (166).png,blank,blank,blank,0.991162,blank,0.033629,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (172).png,blank,blank,blank,0.991157,blank,0.034267,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (281).png,blank,blank,blank,0.991167,blank,0.034347,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (311).png,blank,blank,blank,0.991167,blank,0.032086,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (327).png,blank,blank,blank,0.99113,blank,0.03666,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (339).png,blank,blank,blank,0.99112,blank,0.038318,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__01a (342).png,blank,blank,blank,0.990678,blank,0.038379,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__adh (2).png,blank,blank,blank,0.991153,blank,0.028266,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dkg (11).png,blank,blank,blank,0.990678,blank,0.038298,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__dkg (38).png,blank,blank,blank,0.991143,blank,0.032851,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ket (1).png,blank,blank,blank,0.990658,blank,0.041068,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ket (14).png,blank,blank,blank,0.991139,blank,0.03636,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ket (19).png,blank,blank,blank,0.988659,blank,0.094855,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ket (67).png,blank,blank,blank,0.990653,blank,0.040495,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (15).png,blank,blank,blank,0.991138,blank,0.035447,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (22).png,blank,blank,blank,0.991139,blank,0.031189,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (247).png,blank,no_feature,no_feature,0.987868,no_feature,0.031862,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (272).png,blank,blank,blank,0.990652,blank,0.042164,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (292).png,blank,blank,blank,0.99111,blank,0.037882,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (295).png,blank,no_feature,no_feature,0.944162,no_feature,0.466978,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (297).png,blank,blank,blank,0.990643,blank,0.044749,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (364).png,blank,blank,blank,0.991143,blank,0.03574,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (366).png,blank,blank,blank,0.990673,blank,0.03863,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (420).png,blank,blank,blank,0.990668,blank,0.042421,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (422).png,blank,blank,blank,0.990673,blank,0.040208,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (424).png,blank,blank,blank,0.991123,blank,0.038012,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (44).png,blank,blank,blank,0.991118,blank,0.033553,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (51).png,blank,blank,blank,0.991123,blank,0.03521,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (521).png,blank,blank,blank,0.990643,blank,0.043114,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__kfe (523).png,blank,blank,blank,0.991128,blank,0.036269,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__mfh (128).png,blank,blank,blank,0.991144,blank,0.034695,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__mfh (135).png,blank,blank,blank,0.99113,blank,0.033737,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__mfh (44).png,blank,blank,blank,0.990668,blank,0.040011,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ndu (1).png,blank,blank,blank,0.991157,blank,0.032382,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ndu (47).png,blank,blank,blank,0.991112,blank,0.038225,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ndu (6).png,blank,blank,blank,0.991137,blank,0.02862,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sfh (117).png,blank,blank,blank,0.991157,blank,0.033135,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sfh (12).png,blank,blank,blank,0.991162,blank,0.032591,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sfh (120).png,blank,blank,blank,0.991161,blank,0.029506,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sfh (121).png,blank,blank,blank,0.991134,blank,0.033935,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sfh (97).png,blank,blank,blank,0.896095,blank,0.652613,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sjf (12).png,blank,blank,blank,0.991162,blank,0.029175,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__sjf (55).png,blank,blank,blank,0.991156,blank,0.028105,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__skf (20).png,blank,blank,blank,0.990643,blank,0.046589,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__skf (59).png,blank,blank,blank,0.990271,blank,0.055109,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__svj (56).png,blank,blank,blank,0.991162,blank,0.030434,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__svj (59).png,blank,blank,blank,0.991167,blank,0.033102,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__svj (62).png,blank,blank,blank,0.991153,blank,0.028173,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c5__2.png,blank,blank,blank,0.991128,blank,0.033564,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r0_c9 (2).png,blank,blank,blank,0.991139,blank,0.035221,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c12__2.png,blank,blank,blank,0.991157,blank,0.031183,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c6__2.png,blank,blank,blank,0.991153,blank,0.029973,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c7__2.png,blank,blank,blank,0.991149,blank,0.037076,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r1_c9__2.png,blank,blank,blank,0.991162,blank,0.030478,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r3_c12.png,blank,blank,blank,0.991149,blank,0.037154,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r3_c5__1.png,blank,blank,blank,0.991144,blank,0.034208,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c7__1.png,blank,blank,blank,0.991148,blank,0.032495,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__tile_20x_r4_c8__1.png,blank,blank,blank,0.991149,blank,0.031095,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__uk (3).png,blank,blank,blank,0.991148,blank,0.030552,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__uk (7).png,blank,blank,blank,0.991138,blank,0.034178,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__uk (77).png,blank,blank,blank,0.991133,blank,0.035268,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wpt (80).png,blank,blank,blank,0.991149,blank,0.035678,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wpt (89).png,blank,blank,blank,0.991162,blank,0.034251,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wut (19).png,blank,blank,blank,0.991172,blank,0.034563,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wut (30).png,blank,no_feature,no_feature,0.987859,no_feature,0.026686,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__wut (43).png,blank,blank,blank,0.990659,blank,0.042254,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wut (50).png,blank,blank,blank,0.991139,blank,0.033892,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__wut (53).png,blank,blank,blank,0.990276,blank,0.049154,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__za (18).png,blank,blank,blank,0.991176,blank,0.027641,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__za (19).png,blank,blank,blank,0.991144,blank,0.03548,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__za (42).png,blank,blank,blank,0.991148,blank,0.033176,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (110).png,blank,blank,blank,0.990659,blank,0.042749,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (116).png,blank,blank,blank,0.990664,blank,0.041686,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (131).png,blank,blank,blank,0.991167,blank,0.031461,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (139).png,blank,blank,blank,0.99114,blank,0.036822,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (144).png,blank,blank,blank,0.990655,blank,0.043179,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (177).png,blank,no_feature,no_feature,0.987894,no_feature,0.029219,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (179).png,blank,no_feature,no_feature,0.987876,no_feature,0.02436,1.053912,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (183).png,blank,blank,blank,0.991153,blank,0.03258,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (190).png,blank,blank,blank,0.991149,blank,0.032011,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (193).png,blank,blank,blank,0.991144,blank,0.03325,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (25).png,blank,blank,blank,0.990668,blank,0.039102,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zb (63).png,blank,blank,blank,0.991125,blank,0.038661,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ze (129).png,blank,blank,blank,0.991158,blank,0.036105,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ze (147).png,blank,blank,blank,0.991162,blank,0.031486,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ze (148).png,blank,blank,blank,0.991158,blank,0.031343,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ze (19).png,blank,blank,blank,0.991158,blank,0.030789,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ze (28).png,blank,blank,blank,0.931123,blank,0.553462,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ze (31).png,blank,blank,blank,0.991148,blank,0.032951,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ze (36).png,blank,blank,blank,0.991139,blank,0.034387,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__ze (87).png,blank,blank,blank,0.991148,blank,0.032753,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zx (1).png,blank,blank,blank,0.991153,blank,0.032334,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zx (125).png,blank,blank,blank,0.991148,blank,0.034317,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zx (141).png,blank,blank,blank,0.990683,blank,0.039623,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zx (151).png,blank,blank,blank,0.990702,blank,0.038398,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zx (21).png,blank,blank,blank,0.990648,blank,0.042952,0.677242,False
+E:\OSCC_Dataset\20X\blank\ed_team__zx (3).png,blank,no_feature,no_feature,0.987866,no_feature,0.032954,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (101).png,no_feature,no_feature,no_feature,0.989279,no_feature,0.019885,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (128).png,no_feature,no_feature,no_feature,0.989281,no_feature,0.020224,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (13).png,no_feature,no_feature,no_feature,0.987874,no_feature,0.021678,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (176).png,no_feature,no_feature,no_feature,0.989261,no_feature,0.021041,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (222).png,no_feature,no_feature,no_feature,0.986256,no_feature,0.060419,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (234).png,no_feature,no_feature,no_feature,0.987911,no_feature,0.020988,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (273).png,no_feature,no_feature,no_feature,0.98927,no_feature,0.020073,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (322).png,no_feature,no_feature,no_feature,0.987887,no_feature,0.018628,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (54).png,no_feature,no_feature,no_feature,0.989285,no_feature,0.020186,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (65).png,no_feature,no_feature,no_feature,0.989282,no_feature,0.018958,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (79).png,no_feature,no_feature,no_feature,0.987876,no_feature,0.02367,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__01a (9).png,no_feature,no_feature,no_feature,0.987875,no_feature,0.023488,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dkg (12).png,no_feature,no_feature,no_feature,0.987878,no_feature,0.02018,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dkg (29).png,no_feature,no_feature,no_feature,0.989269,no_feature,0.020865,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dkg (45).png,no_feature,no_feature,no_feature,0.989264,no_feature,0.021058,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dkg (47).png,no_feature,no_feature,no_feature,0.98927,no_feature,0.018393,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dkg (49).png,no_feature,no_feature,no_feature,0.989256,no_feature,0.018917,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__dkg (86).png,no_feature,no_feature,no_feature,0.98791,no_feature,0.021559,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ket (129).png,no_feature,no_feature,no_feature,0.989271,no_feature,0.019221,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ket (56).png,no_feature,no_feature,no_feature,0.987862,no_feature,0.024526,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (117).png,no_feature,no_feature,no_feature,0.987887,no_feature,0.023534,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (121).png,no_feature,no_feature,no_feature,0.987883,no_feature,0.025559,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (132).png,no_feature,no_feature,no_feature,0.989288,no_feature,0.020339,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (142).png,no_feature,no_feature,no_feature,0.987921,no_feature,0.024348,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (156).png,no_feature,no_feature,no_feature,0.9879,no_feature,0.022746,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (160).png,no_feature,no_feature,no_feature,0.987902,no_feature,0.021875,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (184).png,no_feature,no_feature,no_feature,0.987895,no_feature,0.022667,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (186).png,no_feature,no_feature,no_feature,0.9879,no_feature,0.023264,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (187).png,no_feature,no_feature,no_feature,0.989266,no_feature,0.020609,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (193).png,no_feature,no_feature,no_feature,0.987902,no_feature,0.023811,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (202).png,no_feature,no_feature,no_feature,0.987899,no_feature,0.024055,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (206).png,no_feature,no_feature,no_feature,0.987905,no_feature,0.025962,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (213).png,no_feature,no_feature,no_feature,0.989267,no_feature,0.021095,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (215).png,no_feature,no_feature,no_feature,0.987894,no_feature,0.024494,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (228).png,no_feature,no_feature,no_feature,0.989278,no_feature,0.019912,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (236).png,no_feature,no_feature,no_feature,0.98792,no_feature,0.024463,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (259).png,no_feature,no_feature,no_feature,0.989271,no_feature,0.020595,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (260).png,no_feature,no_feature,no_feature,0.989274,no_feature,0.019174,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (265).png,no_feature,no_feature,no_feature,0.987877,no_feature,0.02755,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (269).png,no_feature,no_feature,no_feature,0.987908,no_feature,0.021407,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (287).png,no_feature,no_feature,no_feature,0.989268,no_feature,0.019882,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (304).png,no_feature,no_feature,no_feature,0.987882,no_feature,0.021345,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (327).png,no_feature,no_feature,no_feature,0.986705,no_feature,0.058237,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (340).png,no_feature,no_feature,no_feature,0.98786,no_feature,0.023445,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (341).png,no_feature,dysplasia,dysplasia,0.973114,dysplasia,0.272238,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (344).png,no_feature,dysplasia,dysplasia,0.966577,dysplasia,0.330112,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (346).png,no_feature,dysplasia,dysplasia,0.830801,dysplasia,0.676679,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (350).png,no_feature,no_feature,no_feature,0.987876,no_feature,0.02652,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (353).png,no_feature,dysplasia,dysplasia,0.962958,dysplasia,0.352142,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (357).png,no_feature,no_feature,no_feature,0.987887,no_feature,0.025501,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (37).png,no_feature,no_feature,no_feature,0.98789,no_feature,0.027368,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (384).png,no_feature,no_feature,no_feature,0.987902,no_feature,0.0202,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (385).png,no_feature,no_feature,no_feature,0.989273,no_feature,0.020347,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (417).png,no_feature,no_feature,no_feature,0.987903,no_feature,0.022882,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (438).png,no_feature,no_feature,no_feature,0.989288,no_feature,0.020321,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (440).png,no_feature,no_feature,no_feature,0.987904,no_feature,0.021875,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (441).png,no_feature,no_feature,no_feature,0.987893,no_feature,0.022772,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (463).png,no_feature,no_feature,no_feature,0.989282,no_feature,0.020455,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (466).png,no_feature,no_feature,no_feature,0.9879,no_feature,0.021793,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (467).png,no_feature,no_feature,no_feature,0.987899,no_feature,0.023427,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (468).png,no_feature,no_feature,no_feature,0.987913,no_feature,0.024886,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (471).png,no_feature,no_feature,no_feature,0.989262,no_feature,0.019966,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (473).png,no_feature,no_feature,no_feature,0.987895,no_feature,0.020508,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (53).png,no_feature,no_feature,no_feature,0.987876,no_feature,0.025079,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (530).png,no_feature,no_feature,no_feature,0.98726,no_feature,0.042262,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__kfe (92).png,no_feature,no_feature,no_feature,0.987888,no_feature,0.026455,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__mfh (113).png,no_feature,no_feature,no_feature,0.987903,no_feature,0.021667,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__mfh (117).png,no_feature,dysplasia,dysplasia,0.987294,dysplasia,0.119398,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__mfh (123).png,no_feature,no_feature,no_feature,0.987907,no_feature,0.024919,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__mfh (53).png,no_feature,no_feature,no_feature,0.987878,no_feature,0.020147,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__mfh (86).png,no_feature,dysplasia,dysplasia,0.989033,dysplasia,0.092546,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__mfh (90).png,no_feature,no_feature,no_feature,0.989263,no_feature,0.019641,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ndu (27).png,no_feature,no_feature,no_feature,0.987888,no_feature,0.026165,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sfh (101).png,no_feature,dysplasia,dysplasia,0.988956,dysplasia,0.097965,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sfh (107).png,no_feature,no_feature,no_feature,0.987879,no_feature,0.026385,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sfh (135).png,no_feature,no_feature,no_feature,0.987863,no_feature,0.023269,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sfh (146).png,no_feature,dysplasia,dysplasia,0.987695,dysplasia,0.11249,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sfh (31).png,no_feature,dysplasia,dysplasia,0.988604,dysplasia,0.099993,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sfh (64).png,no_feature,no_feature,no_feature,0.987873,no_feature,0.037156,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sfh (81).png,no_feature,no_feature,no_feature,0.987857,no_feature,0.033716,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sfh (84).png,no_feature,no_feature,no_feature,0.989275,no_feature,0.019583,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sfh (87).png,no_feature,no_feature,no_feature,0.989256,no_feature,0.021905,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sjf (13).png,no_feature,no_feature,no_feature,0.987868,no_feature,0.022535,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sjf (15).png,no_feature,dysplasia,dysplasia,0.845636,dysplasia,0.708567,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__sjf (16).png,no_feature,dysplasia,dysplasia,0.970896,dysplasia,0.299173,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__skf (17).png,no_feature,no_feature,no_feature,0.987887,no_feature,0.021177,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__skf (23).png,no_feature,no_feature,no_feature,0.98787,no_feature,0.026451,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__skf (38).png,no_feature,dysplasia,dysplasia,0.987369,dysplasia,0.120688,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__svj (17).png,no_feature,no_feature,no_feature,0.98789,no_feature,0.021785,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__svj (24).png,no_feature,no_feature,no_feature,0.989272,no_feature,0.019224,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__svj (42).png,no_feature,dysplasia,dysplasia,0.917026,dysplasia,0.504459,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r0_c2 (2).png,no_feature,no_feature,no_feature,0.987864,no_feature,0.024751,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r0_c4__1.png,no_feature,no_feature,no_feature,0.987859,no_feature,0.033558,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r0_c6 (2).png,no_feature,no_feature,no_feature,0.98787,no_feature,0.025545,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c6 (2).png,no_feature,no_feature,no_feature,0.986281,no_feature,0.061541,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r1_c8 (2).png,no_feature,no_feature,no_feature,0.987884,no_feature,0.026261,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c1 (2).png,no_feature,no_feature,no_feature,0.989283,no_feature,0.020707,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c2 (3).png,no_feature,no_feature,no_feature,0.987885,no_feature,0.03168,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c2 (4).png,no_feature,no_feature,no_feature,0.986234,no_feature,0.065512,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c2 (5).png,no_feature,no_feature,no_feature,0.987878,no_feature,0.028007,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c7 (2).png,no_feature,no_feature,no_feature,0.989283,no_feature,0.019335,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c7 (4).png,no_feature,no_feature,no_feature,0.987898,no_feature,0.022371,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r2_c9__1.png,no_feature,no_feature,no_feature,0.986226,no_feature,0.061682,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c0.png,no_feature,no_feature,no_feature,0.98786,no_feature,0.024154,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c10 (3).png,no_feature,no_feature,no_feature,0.987901,no_feature,0.022237,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r3_c5 (3).png,no_feature,dispersive,dispersive,0.812399,dispersive,0.758507,1.465795,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__tile_20x_r4_c5__1.png,no_feature,no_feature,no_feature,0.984676,no_feature,0.089825,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__uk (101).png,no_feature,no_feature,no_feature,0.984423,no_feature,0.091258,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__uk (13).png,no_feature,no_feature,no_feature,0.989258,no_feature,0.021138,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__uk (17).png,no_feature,no_feature,no_feature,0.989249,no_feature,0.019804,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__uk (43).png,no_feature,no_feature,no_feature,0.987893,no_feature,0.022646,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__uk (64).png,no_feature,no_feature,no_feature,0.967194,no_feature,0.273308,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wpt (11).png,no_feature,no_feature,no_feature,0.987858,no_feature,0.024618,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wpt (13).png,no_feature,no_feature,no_feature,0.987851,no_feature,0.026188,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wpt (34).png,no_feature,no_feature,no_feature,0.98927,no_feature,0.017319,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wpt (5).png,no_feature,no_feature,no_feature,0.987817,no_feature,0.037764,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wpt (54).png,no_feature,no_feature,no_feature,0.989264,no_feature,0.021342,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wpt (6).png,no_feature,no_feature,no_feature,0.987822,no_feature,0.037702,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wpt (66).png,no_feature,no_feature,no_feature,0.987914,no_feature,0.021504,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wpt (76).png,no_feature,no_feature,no_feature,0.987925,no_feature,0.02144,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wpt (84).png,no_feature,no_feature,no_feature,0.987907,no_feature,0.022224,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wut (44).png,no_feature,no_feature,no_feature,0.987863,no_feature,0.022973,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__wut (62).png,no_feature,no_feature,no_feature,0.989261,no_feature,0.019329,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__za (24).png,no_feature,no_feature,no_feature,0.987891,no_feature,0.022205,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__za (33).png,no_feature,no_feature,no_feature,0.989278,no_feature,0.020168,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zb (153).png,no_feature,no_feature,no_feature,0.989253,no_feature,0.019507,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zb (157).png,no_feature,no_feature,no_feature,0.987862,no_feature,0.024355,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zb (33).png,no_feature,blank,blank,0.991149,blank,0.031463,0.677242,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zb (9).png,no_feature,dysplasia,dysplasia,0.982472,dysplasia,0.197019,1.057504,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (12).png,no_feature,no_feature,no_feature,0.987241,no_feature,0.041666,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (127).png,no_feature,no_feature,no_feature,0.986712,no_feature,0.050298,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (13).png,no_feature,no_feature,no_feature,0.924486,no_feature,0.499696,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (26).png,no_feature,no_feature,no_feature,0.987895,no_feature,0.027287,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (46).png,no_feature,no_feature,no_feature,0.987884,no_feature,0.0217,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (52).png,no_feature,no_feature,no_feature,0.987874,no_feature,0.023228,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (61).png,no_feature,no_feature,no_feature,0.987905,no_feature,0.024492,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (62).png,no_feature,no_feature,no_feature,0.987901,no_feature,0.024575,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (69).png,no_feature,no_feature,no_feature,0.987893,no_feature,0.02157,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (77).png,no_feature,no_feature,no_feature,0.987885,no_feature,0.022675,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (82).png,no_feature,no_feature,no_feature,0.987893,no_feature,0.020415,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__ze (92).png,no_feature,no_feature,no_feature,0.948802,no_feature,0.38971,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (104).png,no_feature,no_feature,no_feature,0.987916,no_feature,0.021755,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (107).png,no_feature,no_feature,no_feature,0.987916,no_feature,0.022226,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (109).png,no_feature,no_feature,no_feature,0.987899,no_feature,0.022,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (114).png,no_feature,no_feature,no_feature,0.98929,no_feature,0.020297,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (133).png,no_feature,no_feature,no_feature,0.989286,no_feature,0.019969,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (43).png,no_feature,no_feature,no_feature,0.987893,no_feature,0.022923,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (49).png,no_feature,no_feature,no_feature,0.987868,no_feature,0.028584,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (6).png,no_feature,no_feature,no_feature,0.987863,no_feature,0.022677,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (66).png,no_feature,no_feature,no_feature,0.987875,no_feature,0.022743,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (69).png,no_feature,no_feature,no_feature,0.989269,no_feature,0.01923,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (74).png,no_feature,no_feature,no_feature,0.989291,no_feature,0.021423,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (75).png,no_feature,no_feature,no_feature,0.989285,no_feature,0.021423,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zx (77).png,no_feature,no_feature,no_feature,0.989285,no_feature,0.020438,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zy (11).png,no_feature,no_feature,no_feature,0.987872,no_feature,0.024921,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zy (15).png,no_feature,no_feature,no_feature,0.987877,no_feature,0.031229,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zy (16).png,no_feature,no_feature,no_feature,0.987222,no_feature,0.039933,1.053912,False
+E:\OSCC_Dataset\20X\no_feature\ed_team__zy (9).png,no_feature,no_feature,no_feature,0.989251,no_feature,0.020336,1.053912,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__01a (209).png,dysplasia,dysplasia,dysplasia,0.989135,dysplasia,0.093568,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__01a (38).png,dysplasia,dysplasia,dysplasia,0.989129,dysplasia,0.094246,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__adh (23).png,dysplasia,dysplasia,dysplasia,0.988667,dysplasia,0.106136,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__kfe (104).png,dysplasia,dysplasia,dysplasia,0.989093,dysplasia,0.092572,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__kfe (375).png,dysplasia,dysplasia,dysplasia,0.988703,dysplasia,0.099512,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__kfe (382).png,dysplasia,dysplasia,dysplasia,0.989137,dysplasia,0.092169,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__sfh (136).png,dysplasia,dysplasia,dysplasia,0.988261,dysplasia,0.104315,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__svj (52).png,dysplasia,dysplasia,dysplasia,0.989004,dysplasia,0.092835,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r0_c1.png,dysplasia,dysplasia,dysplasia,0.987657,dysplasia,0.116048,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r0_c15.png,dysplasia,dysplasia,dysplasia,0.988348,dysplasia,0.103708,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r1_c11.png,dysplasia,dysplasia,dysplasia,0.988395,dysplasia,0.103119,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r1_c2.png,dysplasia,dysplasia,dysplasia,0.988975,dysplasia,0.093168,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r2_c1.png,dysplasia,dysplasia,dysplasia,0.988931,dysplasia,0.095151,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r3_c1 (2).png,dysplasia,dysplasia,dysplasia,0.983719,dysplasia,0.17651,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r4_c3.png,dysplasia,dysplasia,dysplasia,0.987293,dysplasia,0.125166,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r5_c1 (2).png,dysplasia,dysplasia,dysplasia,0.988984,dysplasia,0.095598,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__tile_20x_r5_c3.png,dysplasia,dysplasia,dysplasia,0.989319,dysplasia,0.090428,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__uk (88).png,dysplasia,dysplasia,dysplasia,0.988938,dysplasia,0.093958,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__wpt (22).png,dysplasia,dysplasia,dysplasia,0.989049,dysplasia,0.092166,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__wpt (23).png,dysplasia,dysplasia,dysplasia,0.989011,dysplasia,0.092031,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__wpt (24).png,dysplasia,dysplasia,dysplasia,0.989108,dysplasia,0.092016,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__wpt (27).png,dysplasia,dysplasia,dysplasia,0.989076,dysplasia,0.095658,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__zb (165).png,dysplasia,dysplasia,dysplasia,0.98912,dysplasia,0.092696,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__zb (30).png,dysplasia,dysplasia,dysplasia,0.98894,dysplasia,0.094783,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__zb (69).png,dysplasia,dysplasia,dysplasia,0.98933,dysplasia,0.091237,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__zx (16).png,dysplasia,dysplasia,dysplasia,0.983752,dysplasia,0.171949,1.057504,False
+E:\OSCC_Dataset\20X\dysplasia\ed_team__zx (29).png,dysplasia,dysplasia,dysplasia,0.989347,dysplasia,0.090565,1.057504,False

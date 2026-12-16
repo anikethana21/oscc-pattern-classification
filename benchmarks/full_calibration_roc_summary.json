@@ -1,0 +1,218 @@
+[
+  {
+    "model_tag": "model111_40X",
+    "split": "val",
+    "num_samples": 2899,
+    "csv_path": "data_manifests/predictions/full_logits_probs/model111_40X_val_full_logits_probs.csv",
+    "classifier_only": {
+      "accuracy": 0.951018,
+      "macro_f1": 0.888184,
+      "macro_specificity": 0.992009,
+      "roc_auc_macro_ovr": 0.992693,
+      "roc_auc_weighted_ovr": 0.995749,
+      "pr_auc_macro": 0.940164,
+      "ece_15bin": 0.097932,
+      "brier_score": 0.091571
+    },
+    "fused_70_30": {
+      "accuracy": 0.954812,
+      "macro_f1": 0.895087,
+      "macro_specificity": 0.992402,
+      "roc_auc_macro_ovr": 0.994232,
+      "roc_auc_weighted_ovr": 0.997055,
+      "pr_auc_macro": 0.945794,
+      "ece_15bin": 0.094426,
+      "brier_score": 0.079534
+    },
+    "elapsed_seconds": 328.58
+  },
+  {
+    "model_tag": "model111_20X",
+    "split": "val",
+    "num_samples": 2552,
+    "csv_path": "data_manifests/predictions/full_logits_probs/model111_20X_val_full_logits_probs.csv",
+    "classifier_only": {
+      "accuracy": 0.922806,
+      "macro_f1": 0.823764,
+      "macro_specificity": 0.986533,
+      "roc_auc_macro_ovr": 0.990766,
+      "roc_auc_weighted_ovr": 0.987099,
+      "pr_auc_macro": 0.895179,
+      "ece_15bin": 0.10027,
+      "brier_score": 0.14813
+    },
+    "fused_70_30": {
+      "accuracy": 0.926332,
+      "macro_f1": 0.836378,
+      "macro_specificity": 0.9867,
+      "roc_auc_macro_ovr": 0.991407,
+      "roc_auc_weighted_ovr": 0.990142,
+      "pr_auc_macro": 0.898869,
+      "ece_15bin": 0.090843,
+      "brier_score": 0.133426
+    },
+    "elapsed_seconds": 292.96
+  },
+  {
+    "model_tag": "model112_40X",
+    "split": "val",
+    "num_samples": 2899,
+    "csv_path": "data_manifests/predictions/full_logits_probs/model112_40X_val_full_logits_probs.csv",
+    "classifier_only": {
+      "accuracy": 0.952742,
+      "macro_f1": 0.888587,
+      "macro_specificity": 0.991874,
+      "roc_auc_macro_ovr": 0.977709,
+      "roc_auc_weighted_ovr": 0.989756,
+      "pr_auc_macro": 0.887987,
+      "ece_15bin": 0.046558,
+      "brier_score": 0.093391
+    },
+    "fused_70_30": {
+      "accuracy": 0.952742,
+      "macro_f1": 0.888587,
+      "macro_specificity": 0.991874,
+      "roc_auc_macro_ovr": 0.986595,
+      "roc_auc_weighted_ovr": 0.993787,
+      "pr_auc_macro": 0.930671,
+      "ece_15bin": 0.033514,
+      "brier_score": 0.089815
+    },
+    "elapsed_seconds": 327.74
+  },
+  {
+    "model_tag": "model112_20X",
+    "split": "val",
+    "num_samples": 2552,
+    "csv_path": "data_manifests/predictions/full_logits_probs/model112_20X_val_full_logits_probs.csv",
+    "classifier_only": {
+      "accuracy": 0.905564,
+      "macro_f1": 0.818954,
+      "macro_specificity": 0.982488,
+      "roc_auc_macro_ovr": 0.919887,
+      "roc_auc_weighted_ovr": 0.961911,
+      "pr_auc_macro": 0.765648,
+      "ece_15bin": 0.094102,
+      "brier_score": 0.187549
+    },
+    "fused_70_30": {
+      "accuracy": 0.905564,
+      "macro_f1": 0.818954,
+      "macro_specificity": 0.982488,
+      "roc_auc_macro_ovr": 0.973223,
+      "roc_auc_weighted_ovr": 0.974374,
+      "pr_auc_macro": 0.856972,
+      "ece_15bin": 0.068325,
+      "brier_score": 0.177524
+    },
+    "elapsed_seconds": 286.41
+  },
+  {
+    "model_tag": "model122_40X",
+    "split": "val",
+    "num_samples": 1449,
+    "csv_path": "data_manifests/predictions/full_logits_probs/model122_40X_val_full_logits_probs.csv",
+    "classifier_only": {
+      "accuracy": 0.942719,
+      "macro_f1": 0.878461,
+      "macro_specificity": 0.990599,
+      "roc_auc_macro_ovr": 0.970124,
+      "roc_auc_weighted_ovr": 0.978403,
+      "pr_auc_macro": 0.837857,
+      "ece_15bin": 0.056924,
+      "brier_score": 0.113888
+    },
+    "fused_70_30": {
+      "accuracy": 0.942719,
+      "macro_f1": 0.878461,
+      "macro_specificity": 0.990599,
+      "roc_auc_macro_ovr": 0.98914,
+      "roc_auc_weighted_ovr": 0.98918,
+      "pr_auc_macro": 0.906719,
+      "ece_15bin": 0.046704,
+      "brier_score": 0.111312
+    },
+    "elapsed_seconds": 246.27
+  },
+  {
+    "model_tag": "model122_40X",
+    "split": "test",
+    "num_samples": 1450,
+    "csv_path": "data_manifests/predictions/full_logits_probs/model122_40X_test_full_logits_probs.csv",
+    "classifier_only": {
+      "accuracy": 0.926207,
+      "macro_f1": 0.844077,
+      "macro_specificity": 0.987889,
+      "roc_auc_macro_ovr": 0.946839,
+      "roc_auc_weighted_ovr": 0.964598,
+      "pr_auc_macro": 0.800006,
+      "ece_15bin": 0.073757,
+      "brier_score": 0.146844
+    },
+    "fused_70_30": {
+      "accuracy": 0.926207,
+      "macro_f1": 0.844077,
+      "macro_specificity": 0.987889,
+      "roc_auc_macro_ovr": 0.980107,
+      "roc_auc_weighted_ovr": 0.984745,
+      "pr_auc_macro": 0.866723,
+      "ece_15bin": 0.062693,
+      "brier_score": 0.142811
+    },
+    "elapsed_seconds": 199.02
+  },
+  {
+    "model_tag": "model122_20X",
+    "split": "val",
+    "num_samples": 1276,
+    "csv_path": "data_manifests/predictions/full_logits_probs/model122_20X_val_full_logits_probs.csv",
+    "classifier_only": {
+      "accuracy": 0.910658,
+      "macro_f1": 0.812288,
+      "macro_specificity": 0.984167,
+      "roc_auc_macro_ovr": 0.941914,
+      "roc_auc_weighted_ovr": 0.961521,
+      "pr_auc_macro": 0.766868,
+      "ece_15bin": 0.089071,
+      "brier_score": 0.177744
+    },
+    "fused_70_30": {
+      "accuracy": 0.910658,
+      "macro_f1": 0.812288,
+      "macro_specificity": 0.984167,
+      "roc_auc_macro_ovr": 0.983958,
+      "roc_auc_weighted_ovr": 0.975932,
+      "pr_auc_macro": 0.868421,
+      "ece_15bin": 0.076452,
+      "brier_score": 0.171461
+    },
+    "elapsed_seconds": 155.93
+  },
+  {
+    "model_tag": "model122_20X",
+    "split": "test",
+    "num_samples": 1276,
+    "csv_path": "data_manifests/predictions/full_logits_probs/model122_20X_test_full_logits_probs.csv",
+    "classifier_only": {
+      "accuracy": 0.887931,
+      "macro_f1": 0.777814,
+      "macro_specificity": 0.979335,
+      "roc_auc_macro_ovr": 0.938316,
+      "roc_auc_weighted_ovr": 0.945671,
+      "pr_auc_macro": 0.699707,
+      "ece_15bin": 0.110783,
+      "brier_score": 0.220765
+    },
+    "fused_70_30": {
+      "accuracy": 0.887931,
+      "macro_f1": 0.777814,
+      "macro_specificity": 0.979335,
+      "roc_auc_macro_ovr": 0.975273,
+      "roc_auc_weighted_ovr": 0.966003,
+      "pr_auc_macro": 0.799275,
+      "ece_15bin": 0.097666,
+      "brier_score": 0.213623
+    },
+    "elapsed_seconds": 159.71
+  }
+]

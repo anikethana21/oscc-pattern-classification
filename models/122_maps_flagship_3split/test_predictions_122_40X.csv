@@ -1,0 +1,1451 @@
+file_path,true_class,pred_class,arcface_pred_class,confidence,closest_cluster_class,hypersphere_dist,class_radius_Rc,is_outlier
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x90752_y10848.png,cohesive,cohesive,cohesive,0.989423,cohesive,0.069581,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x96896_y21088.png,cohesive,cohesive,cohesive,0.990897,cohesive,0.029617,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x8192_y63488.png,cohesive,cohesive,cohesive,0.990804,cohesive,0.03097,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x94848_y14944.png,cohesive,cohesive,cohesive,0.987427,cohesive,0.111729,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x30720_y88064.png,cohesive,cohesive,cohesive,0.990872,cohesive,0.02816,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x18432_y75776.png,cohesive,cohesive,cohesive,0.990866,cohesive,0.022384,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x18432_y32768.png,cohesive,cohesive,cohesive,0.990875,cohesive,0.022967,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x49152_y57344.png,cohesive,cohesive,cohesive,0.990279,cohesive,0.043875,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x30720_y57344.png,cohesive,cohesive,cohesive,0.990812,cohesive,0.029189,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x34816_y47104.png,cohesive,cohesive,cohesive,0.990299,cohesive,0.039151,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x61440_y20480.png,cohesive,cohesive,cohesive,0.990879,cohesive,0.022688,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x22528_y36864.png,cohesive,cohesive,cohesive,0.99086,cohesive,0.022897,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1108_1148_90_RMA_7 OSCC(RAMAIAH)_x16384_y10240.png,cohesive,cohesive,cohesive,0.990835,cohesive,0.034343,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1108_1148_90_RMA_7 OSCC(RAMAIAH)_x46304_y22272.png,cohesive,cohesive,cohesive,0.990876,cohesive,0.027909,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1108_1148_90_RMA_7 OSCC(RAMAIAH)_x56544_y18176.png,cohesive,cohesive,cohesive,0.990875,cohesive,0.026268,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1108_1148_90_RMA_7 OSCC(RAMAIAH)_x60640_y18176.png,cohesive,cohesive,cohesive,0.990875,cohesive,0.029191,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1108_1148_90_RMA_7 OSCC(RAMAIAH)_x52448_y16128.png,cohesive,cohesive,cohesive,0.990853,cohesive,0.029843,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x22528_y30720.png,cohesive,cohesive,cohesive,0.990877,cohesive,0.026419,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x38912_y16384.png,cohesive,cohesive,cohesive,0.990884,cohesive,0.027727,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x16384_y26624.png,cohesive,cohesive,cohesive,0.990867,cohesive,0.030179,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x36864_y24576.png,cohesive,cohesive,cohesive,0.990889,cohesive,0.03294,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x45056_y12288.png,cohesive,cohesive,cohesive,0.990879,cohesive,0.032516,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x80512_y27232.png,cohesive,cohesive,cohesive,0.990855,cohesive,0.031759,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x32768_y96256.png,cohesive,cohesive,cohesive,0.990281,cohesive,0.045807,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x36864_y73728.png,cohesive,cohesive,cohesive,0.99087,cohesive,0.022696,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x45056_y59392.png,cohesive,cohesive,cohesive,0.990864,cohesive,0.022583,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x47104_y57344.png,cohesive,cohesive,cohesive,0.99078,cohesive,0.034461,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x4096_y57344.png,cohesive,cohesive,cohesive,0.990867,cohesive,0.022651,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x65536_y49152.png,cohesive,cohesive,cohesive,0.990856,cohesive,0.023346,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x28672_y55296.png,cohesive,cohesive,cohesive,0.991902,cohesive,0.022408,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1231_H-411_24_OSCC_(Bareilly)_x20480_y32768.png,cohesive,cohesive,cohesive,0.99087,cohesive,0.02313,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1108_1148_90_RMA_7 OSCC(RAMAIAH)_x24576_y12288.png,cohesive,cohesive,cohesive,0.990853,cohesive,0.027969,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__1108_1148_90_RMA_7 OSCC(RAMAIAH)_x52448_y20224.png,cohesive,cohesive,cohesive,0.990866,cohesive,0.028242,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x18432_y32768.png,cohesive,cohesive,cohesive,0.990898,cohesive,0.026435,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x38912_y24576.png,cohesive,cohesive,cohesive,0.99089,cohesive,0.028651,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x28672_y12288.png,cohesive,cohesive,cohesive,0.990889,cohesive,0.025994,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x74368_y23136.png,cohesive,cohesive,cohesive,0.989985,cohesive,0.058357,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x94848_y25184.png,cohesive,cohesive,cohesive,0.99088,cohesive,0.034003,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\akshay__2048px_x98944_y19040.png,cohesive,cohesive,cohesive,0.990883,cohesive,0.029915,0.969566,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (1).png,blank,blank,blank,0.992654,blank,0.022482,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (104).png,blank,blank,blank,0.991737,blank,0.032197,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (114).png,blank,blank,blank,0.991719,blank,0.025268,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (126).png,blank,blank,blank,0.991721,blank,0.03033,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (132).png,blank,blank,blank,0.99172,blank,0.02617,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (14).png,blank,blank,blank,0.991716,blank,0.026152,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (159).png,blank,blank,blank,0.991728,blank,0.026426,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (163).png,blank,blank,blank,0.991315,blank,0.039108,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (192).png,blank,blank,blank,0.942055,blank,0.490158,0.405959,True
+E:\OSCC_Dataset\40X\blank\ed_team__awf (199).png,blank,blank,blank,0.991737,blank,0.031093,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (224).png,blank,blank,blank,0.991728,blank,0.025315,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (252).png,blank,blank,blank,0.991732,blank,0.029548,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (254).png,blank,blank,blank,0.991728,blank,0.027654,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (342).png,blank,blank,blank,0.991728,blank,0.032649,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (344).png,blank,blank,blank,0.991729,blank,0.024886,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (356).png,blank,blank,blank,0.991722,blank,0.024477,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (361).png,blank,blank,blank,0.991734,blank,0.028204,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (375).png,blank,blank,blank,0.991728,blank,0.026691,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (378).png,blank,blank,blank,0.991734,blank,0.029398,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (406).png,blank,blank,blank,0.991739,blank,0.029409,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (412).png,blank,blank,blank,0.991722,blank,0.027892,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (418).png,blank,blank,blank,0.991737,blank,0.033048,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (431).png,blank,blank,blank,0.990918,blank,0.050614,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (444).png,blank,blank,blank,0.991728,blank,0.026408,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (473).png,blank,blank,blank,0.991722,blank,0.035497,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (493).png,blank,blank,blank,0.986373,blank,0.157177,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (497).png,blank,blank,blank,0.991693,blank,0.022514,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (498).png,blank,blank,blank,0.991716,blank,0.026392,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (501).png,blank,blank,blank,0.991315,blank,0.041266,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (507).png,blank,blank,blank,0.991724,blank,0.026556,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (53).png,blank,blank,blank,0.991702,blank,0.02362,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (54).png,blank,blank,blank,0.991715,blank,0.023172,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (543).png,blank,blank,blank,0.99173,blank,0.02849,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (545).png,blank,blank,blank,0.991718,blank,0.027368,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (553).png,blank,blank,blank,0.991752,blank,0.035537,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (556).png,blank,blank,blank,0.991731,blank,0.030889,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (562).png,blank,blank,blank,0.991734,blank,0.030295,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (569).png,blank,blank,blank,0.991729,blank,0.026642,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (570).png,blank,blank,blank,0.99066,blank,0.059328,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (580).png,blank,blank,blank,0.991681,blank,0.027526,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (62).png,blank,blank,blank,0.991727,blank,0.0268,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (67).png,blank,blank,blank,0.991723,blank,0.029524,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (7).png,blank,blank,blank,0.991708,blank,0.025445,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (82).png,blank,blank,blank,0.991731,blank,0.028453,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awf (95).png,blank,blank,blank,0.99172,blank,0.027063,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (104).png,blank,blank,blank,0.991709,blank,0.024314,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (115).png,blank,blank,blank,0.99171,blank,0.023564,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (12).png,blank,blank,blank,0.991723,blank,0.025856,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (124).png,blank,blank,blank,0.991717,blank,0.030474,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (130).png,blank,blank,blank,0.991725,blank,0.025777,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (133).png,blank,blank,blank,0.991681,blank,0.028755,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (139).png,blank,blank,blank,0.991723,blank,0.02554,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (140).png,blank,blank,blank,0.99171,blank,0.024346,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (15).png,blank,blank,blank,0.991719,blank,0.02322,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (162).png,blank,blank,blank,0.991723,blank,0.025473,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (170).png,blank,blank,blank,0.991727,blank,0.032616,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (195).png,blank,blank,blank,0.991715,blank,0.037789,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (204).png,blank,blank,blank,0.990647,blank,0.063931,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (208).png,blank,blank,blank,0.991727,blank,0.026887,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (210).png,blank,blank,blank,0.991732,blank,0.029066,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (226).png,blank,blank,blank,0.991285,blank,0.042032,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (257).png,blank,blank,blank,0.991724,blank,0.036186,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (266).png,blank,blank,blank,0.991727,blank,0.032942,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (270).png,blank,blank,blank,0.99171,blank,0.023256,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (278).png,blank,blank,blank,0.991724,blank,0.027032,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (280).png,blank,blank,blank,0.990643,blank,0.059262,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (285).png,blank,blank,blank,0.991727,blank,0.035901,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (287).png,blank,blank,blank,0.991718,blank,0.034492,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (32).png,blank,blank,blank,0.991726,blank,0.024835,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (337).png,blank,blank,blank,0.991706,blank,0.033852,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (338).png,blank,blank,blank,0.991715,blank,0.034616,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (341).png,blank,blank,blank,0.99172,blank,0.035053,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (343).png,blank,blank,blank,0.991297,blank,0.040618,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (344).png,blank,blank,blank,0.991705,blank,0.030997,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (353).png,blank,blank,blank,0.992661,blank,0.022614,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (359).png,blank,blank,blank,0.991724,blank,0.025084,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (368).png,blank,blank,blank,0.991702,blank,0.029887,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (372).png,blank,blank,blank,0.991716,blank,0.038435,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (373).png,blank,blank,blank,0.991727,blank,0.030936,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (377).png,blank,blank,blank,0.991727,blank,0.027239,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (388).png,blank,blank,blank,0.991714,blank,0.023336,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (405).png,blank,blank,blank,0.99173,blank,0.03092,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (41).png,blank,blank,blank,0.991714,blank,0.023524,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (417).png,blank,blank,blank,0.991713,blank,0.030589,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (442).png,blank,blank,blank,0.991725,blank,0.029665,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (454).png,blank,blank,blank,0.991712,blank,0.030028,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (468).png,blank,blank,blank,0.991714,blank,0.025048,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (47).png,blank,blank,blank,0.991727,blank,0.026606,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (472).png,blank,blank,blank,0.953639,blank,0.434333,0.405959,True
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (487).png,blank,blank,blank,0.991727,blank,0.029665,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (493).png,blank,blank,blank,0.99266,blank,0.02244,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (534).png,blank,blank,blank,0.991306,blank,0.038441,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (540).png,blank,blank,blank,0.991727,blank,0.03469,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (544).png,blank,blank,blank,0.991716,blank,0.027466,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (574).png,blank,blank,blank,0.991723,blank,0.026906,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (575).png,blank,blank,blank,0.991721,blank,0.029226,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (58).png,blank,blank,blank,0.991724,blank,0.024485,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (588).png,blank,blank,blank,0.991716,blank,0.029093,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (593).png,blank,blank,blank,0.991309,blank,0.040217,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (624).png,blank,blank,blank,0.991314,blank,0.039288,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (631).png,blank,blank,blank,0.99171,blank,0.023685,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (639).png,blank,blank,blank,0.991732,blank,0.025682,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (647).png,blank,blank,blank,0.991306,blank,0.042158,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (67).png,blank,blank,blank,0.99171,blank,0.023387,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (674).png,blank,blank,blank,0.991723,blank,0.033681,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (676).png,blank,blank,blank,0.991737,blank,0.034721,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (689).png,blank,blank,blank,0.991691,blank,0.026469,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (692).png,blank,blank,blank,0.991698,blank,0.025636,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (707).png,blank,blank,blank,0.991721,blank,0.029152,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (79).png,blank,blank,blank,0.991718,blank,0.023483,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (9).png,blank,blank,blank,0.991727,blank,0.026853,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (90).png,blank,blank,blank,0.991707,blank,0.023978,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__awfj (91).png,blank,blank,blank,0.991703,blank,0.024309,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (111).png,blank,blank,blank,0.992661,blank,0.021962,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (114).png,blank,blank,blank,0.992655,blank,0.021994,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (116).png,blank,blank,blank,0.992665,blank,0.0221,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (120).png,blank,blank,blank,0.992659,blank,0.021776,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (124).png,blank,blank,blank,0.991711,blank,0.021603,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (132).png,blank,blank,blank,0.991715,blank,0.022767,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (153).png,blank,blank,blank,0.991714,blank,0.023251,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (164).png,blank,blank,blank,0.991713,blank,0.024878,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (170).png,blank,blank,blank,0.991677,blank,0.028813,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (176).png,blank,blank,blank,0.991717,blank,0.023187,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (179).png,blank,blank,blank,0.992652,blank,0.021476,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (200).png,blank,blank,blank,0.991718,blank,0.023297,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (205).png,blank,blank,blank,0.991712,blank,0.023771,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (206).png,blank,blank,blank,0.991673,blank,0.028124,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (224).png,blank,blank,blank,0.991718,blank,0.023708,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (243).png,blank,blank,blank,0.991717,blank,0.022827,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (252).png,blank,blank,blank,0.991716,blank,0.022811,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (259).png,blank,blank,blank,0.992649,blank,0.022525,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (266).png,blank,blank,blank,0.992661,blank,0.021793,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (295).png,blank,blank,blank,0.991711,blank,0.023547,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (312).png,blank,blank,blank,0.992659,blank,0.022054,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (324).png,blank,blank,blank,0.992661,blank,0.021656,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (33).png,blank,blank,blank,0.991707,blank,0.021897,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (338).png,blank,blank,blank,0.991711,blank,0.02245,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (342).png,blank,blank,blank,0.992666,blank,0.021973,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (360).png,blank,blank,blank,0.991711,blank,0.022397,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (361).png,blank,blank,blank,0.991711,blank,0.023338,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (363).png,blank,blank,blank,0.992669,blank,0.022685,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (374).png,blank,blank,blank,0.991708,blank,0.023806,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (378).png,blank,blank,blank,0.991721,blank,0.02268,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (386).png,blank,blank,blank,0.991677,blank,0.030238,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (387).png,blank,blank,blank,0.991723,blank,0.028788,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (4).png,blank,blank,blank,0.992654,blank,0.022256,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (407).png,blank,blank,blank,0.992663,blank,0.02224,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (417).png,blank,blank,blank,0.991723,blank,0.025962,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (418).png,blank,blank,blank,0.991709,blank,0.022519,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (42).png,blank,blank,blank,0.991707,blank,0.023891,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (423).png,blank,blank,blank,0.991707,blank,0.023701,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (425).png,blank,blank,blank,0.991722,blank,0.029584,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (456).png,blank,blank,blank,0.991711,blank,0.023233,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (489).png,blank,blank,blank,0.991724,blank,0.029494,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (507).png,blank,blank,blank,0.991732,blank,0.030814,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (525).png,blank,blank,blank,0.99173,blank,0.033688,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (542).png,blank,blank,blank,0.991724,blank,0.025601,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (546).png,blank,blank,blank,0.991714,blank,0.02926,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (596).png,blank,blank,blank,0.991719,blank,0.026014,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (603).png,blank,blank,blank,0.991725,blank,0.023716,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (62).png,blank,blank,blank,0.991676,blank,0.024075,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (632).png,blank,blank,blank,0.991714,blank,0.028276,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (650).png,blank,blank,blank,0.991726,blank,0.03192,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (662).png,blank,blank,blank,0.991287,blank,0.04298,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (67).png,blank,blank,blank,0.991713,blank,0.023816,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (684).png,blank,blank,blank,0.991704,blank,0.026158,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (688).png,blank,blank,blank,0.991708,blank,0.03325,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (689).png,blank,blank,blank,0.991704,blank,0.032435,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (69).png,blank,blank,blank,0.991718,blank,0.022691,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (690).png,blank,blank,blank,0.9917,blank,0.02832,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (71).png,blank,blank,blank,0.991708,blank,0.022672,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (719).png,blank,blank,blank,0.991718,blank,0.026372,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (721).png,blank,blank,blank,0.991732,blank,0.030891,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (722).png,blank,blank,blank,0.991723,blank,0.029552,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (723).png,blank,blank,blank,0.991694,blank,0.026331,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (725).png,blank,blank,blank,0.991714,blank,0.025259,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (744).png,blank,blank,blank,0.991723,blank,0.026049,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (745).png,blank,blank,blank,0.991727,blank,0.027149,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (75).png,blank,blank,blank,0.992659,blank,0.022801,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (76).png,blank,blank,blank,0.991711,blank,0.021981,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (768).png,blank,blank,blank,0.991721,blank,0.027941,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (773).png,blank,blank,blank,0.991732,blank,0.031105,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (806).png,blank,blank,blank,0.991729,blank,0.029502,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (811).png,blank,blank,blank,0.991713,blank,0.025911,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (812).png,blank,blank,blank,0.991723,blank,0.026224,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (816).png,blank,blank,blank,0.991727,blank,0.025419,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (817).png,blank,blank,blank,0.991721,blank,0.027359,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (824).png,blank,blank,blank,0.991296,blank,0.043619,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (838).png,blank,blank,blank,0.991721,blank,0.03253,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (84).png,blank,blank,blank,0.991708,blank,0.022853,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (840).png,blank,blank,blank,0.991716,blank,0.028835,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (85).png,blank,blank,blank,0.992664,blank,0.023249,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (854).png,blank,blank,blank,0.991723,blank,0.02676,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (858).png,blank,blank,blank,0.991717,blank,0.025622,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (877).png,blank,blank,blank,0.991716,blank,0.026394,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (886).png,blank,blank,blank,0.991708,blank,0.025212,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (887).png,blank,blank,blank,0.991708,blank,0.023172,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (917).png,blank,blank,blank,0.992661,blank,0.020583,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (920).png,blank,blank,blank,0.992655,blank,0.020485,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__jsf v (97).png,blank,blank,blank,0.992661,blank,0.022546,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (157).png,blank,blank,blank,0.991728,blank,0.026804,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (160).png,blank,blank,blank,0.991734,blank,0.029266,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (174).png,blank,blank,blank,0.991694,blank,0.023781,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (222).png,blank,blank,blank,0.991727,blank,0.025447,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (23).png,blank,blank,blank,0.991717,blank,0.022824,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (237).png,blank,blank,blank,0.991718,blank,0.028628,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (242).png,blank,blank,blank,0.991736,blank,0.029183,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (244).png,blank,blank,blank,0.991739,blank,0.034714,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (254).png,blank,blank,blank,0.991707,blank,0.031505,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (260).png,blank,blank,blank,0.99172,blank,0.034324,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (276).png,blank,blank,blank,0.991706,blank,0.024191,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (286).png,blank,blank,blank,0.991713,blank,0.023971,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (294).png,blank,blank,blank,0.991713,blank,0.022625,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (297).png,blank,blank,blank,0.991732,blank,0.025292,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (34).png,blank,blank,blank,0.991688,blank,0.024414,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (75).png,blank,blank,blank,0.991721,blank,0.028862,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__segh (9).png,blank,blank,blank,0.991723,blank,0.02403,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (105).png,blank,blank,blank,0.991726,blank,0.028899,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (108).png,blank,blank,blank,0.991722,blank,0.027339,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (125).png,blank,blank,blank,0.991718,blank,0.02636,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (139).png,blank,blank,blank,0.991711,blank,0.02878,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (147).png,blank,blank,blank,0.991717,blank,0.029315,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (151).png,blank,blank,blank,0.991717,blank,0.029993,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (156).png,blank,blank,blank,0.991721,blank,0.026072,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (173).png,blank,blank,blank,0.991737,blank,0.034183,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (174).png,blank,blank,blank,0.991691,blank,0.02951,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (176).png,blank,blank,blank,0.99173,blank,0.0254,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (182).png,blank,blank,blank,0.991713,blank,0.023871,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (186).png,blank,blank,blank,0.991722,blank,0.02705,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (191).png,blank,blank,blank,0.991731,blank,0.028436,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (201).png,blank,blank,blank,0.952084,blank,0.44428,0.405959,True
+E:\OSCC_Dataset\40X\blank\ed_team__srg (204).png,blank,blank,blank,0.99173,blank,0.034124,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (208).png,blank,blank,blank,0.991727,blank,0.025212,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (209).png,blank,blank,blank,0.991725,blank,0.02402,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (243).png,blank,blank,blank,0.991313,blank,0.042326,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (248).png,blank,blank,blank,0.991752,blank,0.037143,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (261).png,blank,blank,blank,0.991721,blank,0.029629,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (263).png,blank,blank,blank,0.991725,blank,0.030688,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (266).png,blank,blank,blank,0.991732,blank,0.028427,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (28).png,blank,blank,blank,0.991723,blank,0.028335,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (3).png,blank,blank,blank,0.991713,blank,0.02484,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (321).png,blank,blank,blank,0.991274,blank,0.038469,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (333).png,blank,blank,blank,0.991724,blank,0.027068,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (335).png,blank,blank,blank,0.991726,blank,0.0314,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (355).png,blank,blank,blank,0.991731,blank,0.038105,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (363).png,blank,blank,blank,0.991726,blank,0.03074,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (383).png,blank,blank,blank,0.991735,blank,0.036422,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (39).png,blank,blank,blank,0.992667,blank,0.022046,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (411).png,blank,blank,blank,0.991728,blank,0.034881,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (42).png,blank,blank,blank,0.991732,blank,0.027487,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (429).png,blank,blank,blank,0.99066,blank,0.061872,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (433).png,blank,blank,blank,0.987556,blank,0.132428,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (439).png,blank,blank,blank,0.991734,blank,0.026922,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (464).png,blank,blank,blank,0.991721,blank,0.026988,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (47).png,blank,blank,blank,0.991721,blank,0.029877,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (488).png,blank,blank,blank,0.991723,blank,0.037361,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (51).png,blank,blank,blank,0.991713,blank,0.027309,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (52).png,blank,blank,blank,0.991723,blank,0.027669,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (540).png,blank,blank,blank,0.991715,blank,0.034298,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (547).png,blank,blank,blank,0.991725,blank,0.028234,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (55).png,blank,blank,blank,0.991704,blank,0.026081,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (554).png,blank,blank,blank,0.991708,blank,0.027905,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (571).png,blank,blank,blank,0.991297,blank,0.041561,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (603).png,blank,blank,blank,0.991721,blank,0.029907,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (609).png,blank,blank,blank,0.991725,blank,0.031446,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (62).png,blank,blank,blank,0.991715,blank,0.026538,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (620).png,blank,blank,blank,0.991729,blank,0.025585,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (634).png,blank,blank,blank,0.99173,blank,0.032945,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (650).png,blank,blank,blank,0.991725,blank,0.025141,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (665).png,blank,blank,blank,0.991725,blank,0.03164,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (680).png,blank,blank,blank,0.991698,blank,0.026033,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srg (73).png,blank,blank,blank,0.991723,blank,0.024179,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (11).png,blank,blank,blank,0.991727,blank,0.035531,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (130).png,blank,blank,blank,0.991707,blank,0.024512,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (141).png,blank,blank,blank,0.991736,blank,0.03126,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (145).png,blank,blank,blank,0.991718,blank,0.033957,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (209).png,blank,no_feature,no_feature,0.980371,no_feature,0.188753,0.92921,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (234).png,blank,blank,blank,0.991738,blank,0.030076,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (291).png,blank,blank,blank,0.991732,blank,0.034242,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (303).png,blank,blank,blank,0.991324,blank,0.03875,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (31).png,blank,blank,blank,0.991715,blank,0.03075,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (318).png,blank,blank,blank,0.991742,blank,0.038164,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (33).png,blank,no_feature,no_feature,0.965193,no_feature,0.343367,0.92921,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (332).png,blank,blank,blank,0.991309,blank,0.037979,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (334).png,blank,blank,blank,0.99174,blank,0.03815,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (356).png,blank,blank,blank,0.991737,blank,0.02885,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (361).png,blank,blank,blank,0.991728,blank,0.026408,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (368).png,blank,blank,blank,0.991299,blank,0.038278,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (374).png,blank,blank,blank,0.991314,blank,0.041599,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (378).png,blank,blank,blank,0.991322,blank,0.043909,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (385).png,blank,blank,blank,0.991707,blank,0.022675,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (388).png,blank,blank,blank,0.991723,blank,0.027582,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (390).png,blank,no_feature,no_feature,0.985538,no_feature,0.10688,0.92921,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (405).png,blank,blank,blank,0.9917,blank,0.029542,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (413).png,blank,blank,blank,0.991725,blank,0.031376,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (43).png,blank,no_feature,no_feature,0.978716,no_feature,0.212651,0.92921,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (46).png,blank,no_feature,no_feature,0.986589,no_feature,0.089161,0.92921,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (6).png,blank,blank,blank,0.991715,blank,0.02714,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__srttj (65).png,blank,blank,blank,0.99174,blank,0.03183,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (100).png,blank,blank,blank,0.991718,blank,0.025143,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (102).png,blank,blank,blank,0.991727,blank,0.026408,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (103).png,blank,blank,blank,0.991724,blank,0.022625,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (108).png,blank,blank,blank,0.991327,blank,0.04184,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (120).png,blank,blank,blank,0.99172,blank,0.025249,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (125).png,blank,blank,blank,0.991723,blank,0.024883,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (147).png,blank,blank,blank,0.991709,blank,0.02472,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (159).png,blank,blank,blank,0.991733,blank,0.025447,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (169).png,blank,blank,blank,0.991737,blank,0.031578,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (180).png,blank,blank,blank,0.991737,blank,0.031894,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (183).png,blank,blank,blank,0.991732,blank,0.031028,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (206).png,blank,blank,blank,0.991717,blank,0.026099,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (210).png,blank,blank,blank,0.99095,blank,0.052555,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (218).png,blank,blank,blank,0.991717,blank,0.026628,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (221).png,blank,blank,blank,0.991718,blank,0.025657,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (235).png,blank,blank,blank,0.991717,blank,0.024429,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (239).png,blank,blank,blank,0.991728,blank,0.03011,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (263).png,blank,blank,blank,0.990633,blank,0.059443,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (266).png,blank,blank,blank,0.99173,blank,0.029035,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (3).png,blank,blank,blank,0.991724,blank,0.025348,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (34).png,blank,blank,blank,0.991717,blank,0.026365,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (377).png,blank,blank,blank,0.991719,blank,0.026475,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (378).png,blank,blank,blank,0.991732,blank,0.027363,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (381).png,blank,blank,blank,0.991731,blank,0.034188,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (4).png,blank,blank,blank,0.991728,blank,0.026374,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (406).png,blank,blank,blank,0.991727,blank,0.025438,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (408).png,blank,blank,blank,0.991727,blank,0.026949,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (41).png,blank,blank,blank,0.991727,blank,0.026702,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (411).png,blank,blank,blank,0.991727,blank,0.028096,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (436).png,blank,blank,blank,0.991737,blank,0.030597,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (452).png,blank,blank,blank,0.991721,blank,0.027705,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (455).png,blank,blank,blank,0.991734,blank,0.02568,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (496).png,blank,blank,blank,0.991727,blank,0.026619,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (509).png,blank,blank,blank,0.99172,blank,0.022897,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (51).png,blank,blank,blank,0.991743,blank,0.029637,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (528).png,blank,blank,blank,0.991717,blank,0.033275,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (542).png,blank,blank,blank,0.99171,blank,0.026261,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (57).png,blank,blank,blank,0.99172,blank,0.026122,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (578).png,blank,blank,blank,0.991334,blank,0.038228,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (581).png,blank,blank,blank,0.991728,blank,0.026202,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (614).png,blank,blank,blank,0.99173,blank,0.031322,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (632).png,blank,blank,blank,0.991733,blank,0.029829,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (633).png,blank,blank,blank,0.991727,blank,0.027173,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (636).png,blank,blank,blank,0.991727,blank,0.027892,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (640).png,blank,blank,blank,0.991732,blank,0.029244,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (644).png,blank,blank,blank,0.991737,blank,0.030362,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (650).png,blank,blank,blank,0.991314,blank,0.043439,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (653).png,blank,blank,blank,0.991742,blank,0.033432,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (662).png,blank,blank,blank,0.991727,blank,0.031231,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (666).png,blank,blank,blank,0.991737,blank,0.032991,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (668).png,blank,blank,blank,0.991727,blank,0.026518,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (703).png,blank,blank,blank,0.991752,blank,0.030385,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (710).png,blank,blank,blank,0.991736,blank,0.038308,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (732).png,blank,blank,blank,0.991705,blank,0.023831,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (76).png,blank,blank,blank,0.990962,blank,0.050266,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (78).png,blank,blank,blank,0.991733,blank,0.029653,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__sru (88).png,blank,blank,blank,0.991717,blank,0.025752,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (107).png,blank,blank,blank,0.991703,blank,0.023778,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (115).png,blank,blank,blank,0.991723,blank,0.02436,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (118).png,blank,blank,blank,0.991698,blank,0.026163,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (124).png,blank,blank,blank,0.991709,blank,0.025736,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (126).png,blank,blank,blank,0.991714,blank,0.023936,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (168).png,blank,blank,blank,0.992662,blank,0.022172,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (170).png,blank,blank,blank,0.991718,blank,0.027502,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (182).png,blank,blank,blank,0.991709,blank,0.025297,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (194).png,blank,blank,blank,0.992663,blank,0.022926,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (197).png,blank,blank,blank,0.991713,blank,0.023356,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (213).png,blank,blank,blank,0.991721,blank,0.024139,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (219).png,blank,blank,blank,0.991703,blank,0.022761,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (235).png,blank,blank,blank,0.991731,blank,0.030309,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (246).png,blank,blank,blank,0.991718,blank,0.026044,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (247).png,blank,blank,blank,0.991714,blank,0.024565,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (262).png,blank,blank,blank,0.991722,blank,0.024546,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (275).png,blank,blank,blank,0.990945,blank,0.058125,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (277).png,blank,blank,blank,0.99173,blank,0.024188,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (280).png,blank,blank,blank,0.99172,blank,0.022871,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (282).png,blank,blank,blank,0.991717,blank,0.022167,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (312).png,blank,blank,blank,0.992663,blank,0.023356,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (313).png,blank,blank,blank,0.991713,blank,0.023976,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (317).png,blank,blank,blank,0.991714,blank,0.024144,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (325).png,blank,blank,blank,0.991725,blank,0.026021,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (337).png,blank,blank,blank,0.991716,blank,0.028616,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (343).png,blank,blank,blank,0.991709,blank,0.024693,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (347).png,blank,blank,blank,0.991714,blank,0.023951,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (348).png,blank,blank,blank,0.991718,blank,0.022983,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (373).png,blank,blank,blank,0.991709,blank,0.024811,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (374).png,blank,blank,blank,0.991714,blank,0.02274,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (379).png,blank,blank,blank,0.991702,blank,0.034281,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (382).png,blank,blank,blank,0.991725,blank,0.025067,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (384).png,blank,blank,blank,0.991728,blank,0.025057,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (398).png,blank,blank,blank,0.991302,blank,0.045144,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (441).png,blank,blank,blank,0.991725,blank,0.030024,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (444).png,blank,blank,blank,0.991724,blank,0.027453,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (460).png,blank,blank,blank,0.991723,blank,0.027309,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (472).png,blank,blank,blank,0.99174,blank,0.025791,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (475).png,blank,blank,blank,0.991727,blank,0.024953,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (495).png,blank,blank,blank,0.99265,blank,0.021109,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (512).png,blank,blank,blank,0.991724,blank,0.028067,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (519).png,blank,blank,blank,0.991732,blank,0.023988,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (521).png,blank,blank,blank,0.991728,blank,0.026292,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (547).png,blank,blank,blank,0.991721,blank,0.025814,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (55).png,blank,blank,blank,0.991298,blank,0.038325,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (550).png,blank,blank,blank,0.991731,blank,0.027871,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (557).png,blank,blank,blank,0.991716,blank,0.023853,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (56).png,blank,blank,blank,0.991717,blank,0.032473,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (566).png,blank,blank,blank,0.991729,blank,0.026782,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (567).png,blank,blank,blank,0.991705,blank,0.027815,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (569).png,blank,blank,blank,0.991716,blank,0.026426,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (571).png,blank,blank,blank,0.991734,blank,0.024833,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (579).png,blank,blank,blank,0.991734,blank,0.024512,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (590).png,blank,blank,blank,0.991725,blank,0.027677,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (604).png,blank,blank,blank,0.991703,blank,0.025643,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (605).png,blank,blank,blank,0.991728,blank,0.027533,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (607).png,blank,blank,blank,0.991739,blank,0.034597,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (617).png,blank,blank,blank,0.991711,blank,0.026851,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (618).png,blank,blank,blank,0.991716,blank,0.027309,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (627).png,blank,blank,blank,0.991712,blank,0.026051,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (632).png,blank,blank,blank,0.991734,blank,0.025365,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (638).png,blank,blank,blank,0.99132,blank,0.044867,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (639).png,blank,blank,blank,0.991735,blank,0.02905,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (656).png,blank,blank,blank,0.991718,blank,0.023133,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (664).png,blank,blank,blank,0.991711,blank,0.025687,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (665).png,blank,blank,blank,0.991723,blank,0.025278,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (67).png,blank,blank,blank,0.991704,blank,0.026493,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (674).png,blank,blank,blank,0.991721,blank,0.022418,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (681).png,blank,blank,blank,0.991731,blank,0.034973,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (684).png,blank,blank,blank,0.991728,blank,0.02515,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (685).png,blank,blank,blank,0.99174,blank,0.02701,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (704).png,blank,blank,blank,0.99173,blank,0.023693,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (732).png,blank,blank,blank,0.991698,blank,0.021601,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (738).png,blank,blank,blank,0.991703,blank,0.023511,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (750).png,blank,blank,blank,0.991709,blank,0.023579,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (85).png,blank,blank,blank,0.991721,blank,0.032334,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (91).png,blank,blank,blank,0.991718,blank,0.024862,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (92).png,blank,blank,blank,0.991714,blank,0.02555,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (95).png,blank,blank,blank,0.991715,blank,0.027167,0.405959,False
+E:\OSCC_Dataset\40X\blank\ed_team__yfuj (96).png,blank,blank,blank,0.991706,blank,0.025643,0.405959,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__awf (190).png,no_feature,normal,normal,0.989798,normal,0.064891,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__awf (210).png,no_feature,no_feature,no_feature,0.987494,no_feature,0.068534,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__awf (268).png,no_feature,no_feature,no_feature,0.960981,no_feature,0.37264,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__awf (303).png,no_feature,no_feature,no_feature,0.93179,no_feature,0.505276,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__awf (349).png,no_feature,blank,blank,0.990676,blank,0.059831,0.405959,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__awf (504).png,no_feature,normal,normal,0.989677,normal,0.060961,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__awfj (430).png,no_feature,normal,normal,0.989822,normal,0.062816,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__awfj (431).png,no_feature,no_feature,no_feature,0.989208,no_feature,0.037068,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__jsf v (258).png,no_feature,blank,blank,0.991705,blank,0.026724,0.405959,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__jsf v (411).png,no_feature,no_feature,no_feature,0.986874,no_feature,0.081921,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__jsf v (431).png,no_feature,no_feature,no_feature,0.989188,no_feature,0.032583,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__jsf v (446).png,no_feature,no_feature,no_feature,0.988166,no_feature,0.052693,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__jsf v (469).png,no_feature,normal,normal,0.989822,normal,0.060315,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__jsf v (516).png,no_feature,no_feature,no_feature,0.989207,no_feature,0.034343,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__jsf v (540).png,no_feature,no_feature,no_feature,0.989193,no_feature,0.033457,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__jsf v (555).png,no_feature,no_feature,no_feature,0.989204,no_feature,0.034821,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__jsf v (587).png,no_feature,no_feature,no_feature,0.988183,no_feature,0.057911,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__jsf v (607).png,no_feature,no_feature,no_feature,0.986755,no_feature,0.079636,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__segh (121).png,no_feature,normal,normal,0.989818,normal,0.064491,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__segh (151).png,no_feature,no_feature,no_feature,0.989199,no_feature,0.029309,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__segh (167).png,no_feature,no_feature,no_feature,0.988163,no_feature,0.057523,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__segh (168).png,no_feature,no_feature,no_feature,0.989212,no_feature,0.029471,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__segh (187).png,no_feature,cohesive,cohesive,0.784955,cohesive,0.887976,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__segh (64).png,no_feature,no_feature,no_feature,0.987119,no_feature,0.078197,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__segh (83).png,no_feature,normal,normal,0.989816,normal,0.065247,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__segh (86).png,no_feature,blank,blank,0.886349,blank,0.666693,0.405959,True
+E:\OSCC_Dataset\40X\no_feature\ed_team__srg (117).png,no_feature,no_feature,no_feature,0.988222,no_feature,0.05643,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srg (119).png,no_feature,no_feature,no_feature,0.986878,no_feature,0.080816,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srg (169).png,no_feature,normal,normal,0.990096,normal,0.05746,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srg (288).png,no_feature,normal,normal,0.989793,normal,0.062304,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srg (328).png,no_feature,no_feature,no_feature,0.986427,no_feature,0.089818,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srg (358).png,no_feature,normal,normal,0.989483,normal,0.072493,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srg (390).png,no_feature,normal,normal,0.9898,normal,0.061148,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srg (474).png,no_feature,no_feature,no_feature,0.986562,no_feature,0.088086,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (138).png,no_feature,normal,normal,0.989814,normal,0.060559,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (168).png,no_feature,normal,normal,0.989788,normal,0.060782,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (192).png,no_feature,normal,normal,0.989757,normal,0.059945,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (226).png,no_feature,normal,normal,0.989398,normal,0.069585,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (274).png,no_feature,no_feature,no_feature,0.989215,no_feature,0.032102,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (277).png,no_feature,no_feature,no_feature,0.98921,no_feature,0.029121,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (278).png,no_feature,normal,normal,0.989783,normal,0.063415,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (350).png,no_feature,no_feature,no_feature,0.989227,no_feature,0.023006,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (425).png,no_feature,normal,normal,0.989815,normal,0.061753,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (44).png,no_feature,normal,normal,0.989767,normal,0.0597,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__srttj (48).png,no_feature,normal,normal,0.989806,normal,0.061196,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (256).png,no_feature,normal,normal,0.989811,normal,0.064398,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (269).png,no_feature,no_feature,no_feature,0.98919,no_feature,0.032243,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (276).png,no_feature,no_feature,no_feature,0.988633,no_feature,0.045897,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (277).png,no_feature,no_feature,no_feature,0.985534,no_feature,0.109584,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (299).png,no_feature,normal,normal,0.989793,normal,0.059916,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (328).png,no_feature,normal,normal,0.989793,normal,0.060144,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (342).png,no_feature,no_feature,no_feature,0.989226,no_feature,0.030159,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (391).png,no_feature,no_feature,no_feature,0.987067,no_feature,0.074639,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (399).png,no_feature,no_feature,no_feature,0.98921,no_feature,0.034723,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (478).png,no_feature,no_feature,no_feature,0.987066,no_feature,0.074518,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (485).png,no_feature,no_feature,no_feature,0.988668,no_feature,0.039072,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (503).png,no_feature,no_feature,no_feature,0.989231,no_feature,0.034639,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (516).png,no_feature,normal,normal,0.989522,normal,0.07198,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (520).png,no_feature,normal,normal,0.969943,normal,0.322245,0.126238,True
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (549).png,no_feature,no_feature,no_feature,0.987792,no_feature,0.064334,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__sru (562).png,no_feature,normal,normal,0.990113,normal,0.058741,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__yfuj (357).png,no_feature,no_feature,no_feature,0.989191,no_feature,0.02587,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__yfuj (360).png,no_feature,normal,normal,0.989793,normal,0.062535,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__yfuj (386).png,no_feature,normal,normal,0.990071,normal,0.056461,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__yfuj (391).png,no_feature,no_feature,no_feature,0.988611,no_feature,0.046248,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__yfuj (424).png,no_feature,no_feature,no_feature,0.987837,no_feature,0.059793,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__yfuj (449).png,no_feature,normal,normal,0.989772,normal,0.063634,0.126238,False
+E:\OSCC_Dataset\40X\no_feature\ed_team__yfuj (479).png,no_feature,no_feature,no_feature,0.987174,no_feature,0.074676,0.92921,False
+E:\OSCC_Dataset\40X\normal\ed_team__awfj (501).png,normal,normal,normal,0.989836,normal,0.063253,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__awfj (531).png,normal,normal,normal,0.989831,normal,0.063393,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__awfj (556).png,normal,normal,normal,0.989814,normal,0.063116,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__jsf v (501).png,normal,normal,normal,0.989747,normal,0.061721,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__jsf v (537).png,normal,normal,normal,0.989806,normal,0.060741,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__segh (101).png,normal,normal,normal,0.989856,normal,0.065486,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__srg (241).png,normal,normal,normal,0.989839,normal,0.062089,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__srg (360).png,normal,normal,normal,0.989843,normal,0.065882,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__sru (242).png,normal,normal,normal,0.989823,normal,0.06412,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__sru (519).png,normal,normal,normal,0.989814,normal,0.06375,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__sru (534).png,normal,normal,normal,0.989827,normal,0.063143,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__yfuj (365).png,normal,normal,normal,0.989549,normal,0.067961,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__rtjdt (1085).png,normal,normal,normal,0.989856,normal,0.066289,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__rtjdt (1089).png,normal,normal,normal,0.989856,normal,0.065837,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__rtjdt (1095).png,normal,normal,normal,0.989872,normal,0.064888,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__rtjdt (1269).png,normal,normal,normal,0.989818,normal,0.059602,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__sdg (108).png,normal,normal,normal,0.989866,normal,0.065768,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__sdg (116).png,normal,normal,normal,0.98985,normal,0.063545,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r10_c6.png,normal,normal,normal,0.989837,normal,0.059652,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r13_c20.png,normal,normal,normal,0.983061,normal,0.179037,0.126238,True
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r14_c3.png,normal,normal,normal,0.98981,normal,0.064216,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r3_c11.png,normal,normal,normal,0.989818,normal,0.060532,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r8_c9.png,normal,normal,normal,0.989575,normal,0.067588,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__yjd (122).png,normal,normal,normal,0.98986,normal,0.065578,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__rstj (345).png,normal,normal,normal,0.989812,normal,0.063794,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__rstj (639).png,normal,normal,normal,0.989826,normal,0.063217,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r13_c18.png,normal,normal,normal,0.989822,normal,0.062423,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r16_c16.png,normal,normal,normal,0.989835,normal,0.061465,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r16_c2.png,normal,normal,normal,0.867696,normal,0.659343,0.126238,True
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r17_c23.png,normal,normal,normal,0.989859,normal,0.065395,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r4_c6.png,normal,normal,normal,0.989828,normal,0.064739,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r6_c18.png,normal,normal,normal,0.989839,normal,0.06196,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r6_c4.png,normal,normal,normal,0.989815,normal,0.064114,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r6_c7__1.png,normal,normal,normal,0.989843,normal,0.064192,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r7_c11.png,normal,normal,normal,0.989831,normal,0.06262,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r7_c26.png,normal,normal,normal,0.989831,normal,0.062597,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r8_c20.png,normal,normal,normal,0.98983,normal,0.06256,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r8_c7.png,normal,normal,normal,0.989851,normal,0.064028,0.126238,False
+E:\OSCC_Dataset\40X\normal\ed_team__tile_40x_r9_c19.png,normal,normal,normal,0.989814,normal,0.059618,0.126238,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x43008_y36864.png,dispersive,dispersive,dispersive,0.93846,dispersive,0.489177,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x43008_y71680.png,dispersive,noncohesive,noncohesive,0.98606,noncohesive,0.13083,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x67584_y217504.png,no_feature,no_feature,no_feature,0.989214,no_feature,0.024492,0.92921,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x53248_y141728.png,noncohesive,noncohesive,noncohesive,0.98816,noncohesive,0.103979,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x24576_y111008.png,noncohesive,noncohesive,noncohesive,0.989265,noncohesive,0.078584,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x51200_y22528.png,noncohesive,noncohesive,noncohesive,0.989138,noncohesive,0.084206,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x65536_y51200.png,noncohesive,dispersive,dispersive,0.975114,dispersive,0.28782,1.420148,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x102400_y120832.png,no_feature,no_feature,no_feature,0.989209,no_feature,0.020899,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x65536_y61440.png,no_feature,no_feature,no_feature,0.98919,no_feature,0.026247,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x67584_y55296.png,no_feature,no_feature,no_feature,0.989202,no_feature,0.024732,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x45056_y57344.png,no_feature,cohesive,cohesive,0.990823,cohesive,0.035574,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x61440_y51200.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.024451,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x57344_y178592.png,cohesive,cohesive,cohesive,0.99086,cohesive,0.022649,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x51200_y151968.png,cohesive,cohesive,cohesive,0.990865,cohesive,0.022458,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x47104_y158112.png,cohesive,cohesive,cohesive,0.990865,cohesive,0.023766,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x34816_y57344.png,cohesive,cohesive,cohesive,0.990815,cohesive,0.031974,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x34816_y59392.png,cohesive,noncohesive,noncohesive,0.914214,noncohesive,0.534464,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x83968_y176544.png,no_feature,no_feature,no_feature,0.990442,no_feature,0.018503,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x63488_y45056.png,no_feature,no_feature,no_feature,0.989204,no_feature,0.025489,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x90112_y45056.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.023269,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x22528_y57760.png,cohesive,cohesive,cohesive,0.990821,cohesive,0.026206,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x40960_y55712.png,cohesive,cohesive,cohesive,0.990842,cohesive,0.023602,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x10240_y43008.png,cohesive,cohesive,cohesive,0.990861,cohesive,0.023269,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x40960_y51200.png,cohesive,cohesive,cohesive,0.990847,cohesive,0.024104,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y156064.png,no_feature,no_feature,no_feature,0.99046,no_feature,0.021617,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x67584_y151968.png,no_feature,no_feature,no_feature,0.989195,no_feature,0.025962,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y149920.png,no_feature,no_feature,no_feature,0.988619,no_feature,0.040087,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x100352_y145824.png,no_feature,no_feature,no_feature,0.990439,no_feature,0.021244,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x20992_y79872.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.028377,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x37376_y71680.png,no_feature,no_feature,no_feature,0.989218,no_feature,0.026731,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x18944_y32768.png,no_feature,no_feature,no_feature,0.989221,no_feature,0.027832,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x16896_y32768.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.020144,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x55296_y16384.png,cohesive,noncohesive,noncohesive,0.987829,noncohesive,0.108374,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x75776_y34816.png,cohesive,cohesive,cohesive,0.990843,cohesive,0.022908,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x30720_y8192.png,no_feature,cohesive,cohesive,0.956611,cohesive,0.450593,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x65536_y131488.png,no_feature,no_feature,no_feature,0.989209,no_feature,0.025148,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x102400_y119200.png,no_feature,no_feature,no_feature,0.990439,no_feature,0.019452,0.92921,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__1465_H-622_24_OSCC_x86016_y53248.png,dispersive,dispersive,dispersive,0.991851,dispersive,0.031757,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x77824_y12288.png,dispersive,noncohesive,noncohesive,0.989239,noncohesive,0.075813,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x49152_y16384.png,noncohesive,noncohesive,noncohesive,0.988111,noncohesive,0.099963,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x47104_y209312.png,no_feature,no_feature,no_feature,0.989189,no_feature,0.03152,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x71680_y201120.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.018775,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x86016_y199072.png,no_feature,no_feature,no_feature,0.990444,no_feature,0.016872,0.92921,False
+E:\OSCC_Dataset\40X\blank\durgesh__1158_H-313_24_OSCC(Bareilly)_x124928_y32768.png,blank,blank,blank,0.992647,blank,0.021962,0.405959,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x100352_y32768.png,blank,blank,blank,0.991656,blank,0.033762,0.405959,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x57344_y156064.png,noncohesive,noncohesive,noncohesive,0.986612,noncohesive,0.124829,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x40960_y145824.png,noncohesive,cohesive,cohesive,0.99026,cohesive,0.044624,0.969566,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x40960_y36864.png,noncohesive,noncohesive,noncohesive,0.98939,noncohesive,0.078111,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x36864_y36864.png,noncohesive,noncohesive,noncohesive,0.985196,noncohesive,0.163689,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x94208_y120832.png,no_feature,no_feature,no_feature,0.990449,no_feature,0.020037,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x92160_y55296.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.022315,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x65536_y57344.png,no_feature,no_feature,no_feature,0.989202,no_feature,0.026211,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x14336_y129440.png,cohesive,cohesive,cohesive,0.990856,cohesive,0.024893,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x34816_y129440.png,cohesive,cohesive,cohesive,0.990866,cohesive,0.023748,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x47104_y129440.png,cohesive,cohesive,cohesive,0.990854,cohesive,0.025249,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x38912_y55296.png,cohesive,cohesive,cohesive,0.990836,cohesive,0.03178,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x28672_y55296.png,cohesive,cohesive,cohesive,0.990327,cohesive,0.038393,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x22528_y40960.png,cohesive,cohesive,cohesive,0.990864,cohesive,0.022986,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x86016_y182688.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.018302,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x26624_y38912.png,cohesive,cohesive,cohesive,0.990818,cohesive,0.026842,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y170400.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.020857,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x38912_y178592.png,no_feature,no_feature,no_feature,0.98922,no_feature,0.025955,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x100352_y162208.png,no_feature,no_feature,no_feature,0.989237,no_feature,0.024348,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y164256.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.021081,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x55296_y38912.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.026211,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x47104_y43008.png,no_feature,cohesive,cohesive,0.990309,cohesive,0.047158,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1158_H-313_24_OSCC(Bareilly)_x116736_y32768.png,no_feature,no_feature,no_feature,0.990446,no_feature,0.020839,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x18432_y57760.png,cohesive,noncohesive,noncohesive,0.97581,noncohesive,0.254406,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x24576_y156064.png,no_feature,no_feature,no_feature,0.989204,no_feature,0.024988,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x106496_y151968.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.019789,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x16384_y18432.png,no_feature,no_feature,no_feature,0.98921,no_feature,0.024898,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x31232_y88064.png,no_feature,no_feature,no_feature,0.987749,no_feature,0.06464,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x23040_y75776.png,no_feature,no_feature,no_feature,0.989215,no_feature,0.026818,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x51200_y45056.png,cohesive,cohesive,cohesive,0.990816,cohesive,0.025426,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x81920_y123296.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.020632,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x98304_y121248.png,no_feature,no_feature,no_feature,0.990442,no_feature,0.018481,0.92921,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x8192_y36864.png,dispersive,no_feature,no_feature,0.989204,no_feature,0.027068,0.92921,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x65536_y36864.png,dispersive,dispersive,dispersive,0.990699,dispersive,0.059362,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x51200_y18432.png,dispersive,cohesive,cohesive,0.98994,cohesive,0.056075,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x88064_y201120.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.019677,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y203168.png,no_feature,no_feature,no_feature,0.989202,no_feature,0.02408,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x77824_y190880.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.020502,0.92921,False
+E:\OSCC_Dataset\40X\blank\durgesh__1158_H-313_24_OSCC(Bareilly)_x124928_y36864.png,blank,blank,blank,0.992651,blank,0.020899,0.405959,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x51200_y63488.png,blank,no_feature,no_feature,0.989213,no_feature,0.026547,0.92921,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x55296_y59392.png,blank,no_feature,no_feature,0.988654,no_feature,0.044897,0.92921,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x92160_y59392.png,noncohesive,noncohesive,noncohesive,0.988574,noncohesive,0.090929,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x81920_y122880.png,no_feature,no_feature,no_feature,0.989179,no_feature,0.033484,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x55296_y156064.png,cohesive,cohesive,cohesive,0.990799,cohesive,0.031376,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x38912_y168352.png,cohesive,cohesive,cohesive,0.990862,cohesive,0.02471,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x30720_y63904.png,cohesive,cohesive,cohesive,0.990837,cohesive,0.024577,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x49152_y57344.png,cohesive,cohesive,cohesive,0.990325,cohesive,0.044848,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x34816_y45056.png,cohesive,cohesive,cohesive,0.990824,cohesive,0.025888,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x73728_y172448.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.01898,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x98304_y178592.png,no_feature,no_feature,no_feature,0.989221,no_feature,0.026695,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x67584_y38912.png,no_feature,no_feature,no_feature,0.989214,no_feature,0.02723,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x69632_y38912.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.024102,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1158_H-313_24_OSCC(Bareilly)_x28672_y12288.png,no_feature,no_feature,no_feature,0.989196,no_feature,0.023058,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x45056_y55296.png,no_feature,no_feature,no_feature,0.983094,no_feature,0.14885,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x61440_y53248.png,no_feature,cohesive,cohesive,0.98831,cohesive,0.095912,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x69632_y38912.png,cohesive,cohesive,cohesive,0.990387,cohesive,0.038982,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x49152_y38912.png,cohesive,cohesive,cohesive,0.99083,cohesive,0.030116,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x34816_y38912.png,cohesive,cohesive,cohesive,0.990854,cohesive,0.024453,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x73728_y139680.png,no_feature,no_feature,no_feature,0.990432,no_feature,0.02002,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x29184_y71680.png,no_feature,no_feature,no_feature,0.989211,no_feature,0.027727,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x104448_y38912.png,cohesive,cohesive,cohesive,0.990823,cohesive,0.027374,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x69632_y34816.png,cohesive,cohesive,cohesive,0.990864,cohesive,0.02341,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x77824_y30720.png,cohesive,cohesive,cohesive,0.990265,cohesive,0.041058,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x81920_y135584.png,no_feature,no_feature,no_feature,0.99043,no_feature,0.018993,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y131488.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.018497,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x86016_y123296.png,no_feature,no_feature,no_feature,0.99043,no_feature,0.018791,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x92160_y34816.png,cohesive,normal,normal,0.989788,normal,0.06658,0.126238,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__1444_H-513_24_bareilly_x79872_y24576.png,dispersive,dispersive,dispersive,0.991812,dispersive,0.029584,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__1465_H-622_24_OSCC_x81920_y55296.png,dispersive,dispersive,dispersive,0.99185,dispersive,0.03244,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x59392_y38912.png,dispersive,dispersive,dispersive,0.991822,dispersive,0.036766,1.420148,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x24576_y47104.png,noncohesive,noncohesive,noncohesive,0.988884,noncohesive,0.083969,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y205216.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.019831,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x53248_y205216.png,no_feature,no_feature,no_feature,0.989207,no_feature,0.022164,0.92921,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x38912_y55296.png,blank,blank,blank,0.991241,blank,0.040845,0.405959,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x16384_y34816.png,noncohesive,noncohesive,noncohesive,0.989292,noncohesive,0.074553,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x57344_y24576.png,noncohesive,noncohesive,noncohesive,0.989389,noncohesive,0.077494,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x55296_y170400.png,cohesive,cohesive,cohesive,0.990865,cohesive,0.022008,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x49152_y151968.png,cohesive,cohesive,cohesive,0.990829,cohesive,0.029479,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y129440.png,cohesive,cohesive,cohesive,0.990865,cohesive,0.023615,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x51200_y65536.png,cohesive,cohesive,cohesive,0.990331,cohesive,0.039704,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x51200_y59392.png,cohesive,cohesive,cohesive,0.990823,cohesive,0.031421,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x73728_y168352.png,no_feature,no_feature,no_feature,0.989207,no_feature,0.025561,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x86016_y162208.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.018667,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x69632_y45056.png,no_feature,no_feature,no_feature,0.989209,no_feature,0.024119,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x61440_y34816.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.024321,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x47104_y45056.png,cohesive,cohesive,cohesive,0.990879,cohesive,0.029201,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x86016_y154016.png,no_feature,no_feature,no_feature,0.990452,no_feature,0.017904,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y145824.png,no_feature,no_feature,no_feature,0.989206,no_feature,0.020624,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55808_y96256.png,no_feature,no_feature,no_feature,0.989229,no_feature,0.035504,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49664_y86016.png,no_feature,no_feature,no_feature,0.984859,no_feature,0.11923,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x18944_y69632.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.02472,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y63488.png,no_feature,cohesive,cohesive,0.990872,cohesive,0.03155,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x92160_y135584.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.021423,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y135584.png,no_feature,no_feature,no_feature,0.98919,no_feature,0.024368,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x59392_y123296.png,no_feature,no_feature,no_feature,0.990447,no_feature,0.018555,0.92921,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x63488_y49152.png,dispersive,dispersive,dispersive,0.991038,dispersive,0.051937,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x57344_y34816.png,dispersive,dispersive,dispersive,0.991401,dispersive,0.040284,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x28672_y47104.png,dispersive,dispersive,dispersive,0.991872,dispersive,0.034099,1.420148,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x88064_y18432.png,noncohesive,cohesive,cohesive,0.989872,cohesive,0.051959,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x71680_y192928.png,no_feature,no_feature,no_feature,0.990452,no_feature,0.018724,0.92921,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x14336_y70048.png,noncohesive,noncohesive,noncohesive,0.989123,noncohesive,0.083326,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x6144_y22528.png,noncohesive,noncohesive,noncohesive,0.989314,noncohesive,0.079261,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x92160_y120832.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.022434,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x69632_y65536.png,no_feature,no_feature,no_feature,0.989205,no_feature,0.028335,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x55296_y154016.png,cohesive,cohesive,cohesive,0.990864,cohesive,0.022503,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x30720_y117152.png,cohesive,cohesive,cohesive,0.93563,cohesive,0.466069,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x47104_y63488.png,cohesive,cohesive,cohesive,0.990819,cohesive,0.034291,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x88064_y184736.png,no_feature,no_feature,no_feature,0.990442,no_feature,0.016695,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x73728_y170400.png,no_feature,no_feature,no_feature,0.989209,no_feature,0.023146,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x102400_y164256.png,no_feature,no_feature,no_feature,0.990442,no_feature,0.02058,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x77824_y162208.png,no_feature,no_feature,no_feature,0.990439,no_feature,0.019759,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x83968_y45056.png,no_feature,no_feature,no_feature,0.989223,no_feature,0.024149,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x55296_y43008.png,no_feature,no_feature,no_feature,0.988613,no_feature,0.044251,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1158_H-313_24_OSCC(Bareilly)_x30720_y10240.png,no_feature,no_feature,no_feature,0.988121,no_feature,0.054832,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x18432_y61856.png,cohesive,cohesive,cohesive,0.967472,cohesive,0.309277,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x10240_y57760.png,cohesive,cohesive,cohesive,0.99025,cohesive,0.046038,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x51200_y38912.png,cohesive,cohesive,cohesive,0.990816,cohesive,0.033307,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x30720_y45056.png,cohesive,cohesive,cohesive,0.9863,cohesive,0.12236,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y55296.png,cohesive,cohesive,cohesive,0.99081,cohesive,0.027289,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x96256_y151968.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.020499,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x73728_y137632.png,no_feature,no_feature,no_feature,0.990425,no_feature,0.020076,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x59392_y8192.png,no_feature,no_feature,no_feature,0.989218,no_feature,0.021793,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49664_y112640.png,no_feature,no_feature,no_feature,0.989208,no_feature,0.022159,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y43008.png,cohesive,noncohesive,noncohesive,0.984106,noncohesive,0.162582,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x77824_y38912.png,cohesive,cohesive,cohesive,0.990866,cohesive,0.024708,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x22528_y26624.png,no_feature,cohesive,cohesive,0.978537,cohesive,0.252062,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y14336.png,no_feature,dispersive,dispersive,0.929035,dispersive,0.523223,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x65536_y61440.png,dispersive,dispersive,dispersive,0.991848,dispersive,0.033831,1.420148,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x86016_y10240.png,noncohesive,noncohesive,noncohesive,0.989096,noncohesive,0.080722,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x77824_y197024.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.023279,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x79872_y197024.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.019698,0.92921,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x63488_y65536.png,blank,blank,blank,0.991634,blank,0.034059,0.405959,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x98304_y32768.png,blank,blank,blank,0.991662,blank,0.033613,0.405959,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x25088_y12288.png,blank,blank,blank,0.991261,blank,0.040665,0.405959,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x47104_y20480.png,noncohesive,noncohesive,noncohesive,0.989078,noncohesive,0.084394,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x34816_y40960.png,noncohesive,noncohesive,noncohesive,0.989328,noncohesive,0.075282,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x79872_y126976.png,no_feature,no_feature,no_feature,0.989181,no_feature,0.032547,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x65536_y69632.png,no_feature,no_feature,no_feature,0.98919,no_feature,0.024409,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x65536_y55296.png,no_feature,no_feature,no_feature,0.989202,no_feature,0.02657,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y151968.png,cohesive,cohesive,cohesive,0.990865,cohesive,0.023074,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x32768_y113056.png,cohesive,noncohesive,noncohesive,0.98935,noncohesive,0.078191,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x32768_y121248.png,cohesive,cohesive,cohesive,0.990827,cohesive,0.029453,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x30720_y125344.png,cohesive,cohesive,cohesive,0.990854,cohesive,0.02547,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x81920_y116736.png,cohesive,noncohesive,noncohesive,0.98865,noncohesive,0.089035,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x47104_y47104.png,cohesive,cohesive,cohesive,0.990841,cohesive,0.029384,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x49152_y49152.png,cohesive,cohesive,cohesive,0.990819,cohesive,0.036322,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x24576_y49152.png,cohesive,cohesive,cohesive,0.990864,cohesive,0.023567,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x81920_y160160.png,no_feature,no_feature,no_feature,0.990437,no_feature,0.020679,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x86016_y36864.png,no_feature,no_feature,no_feature,0.989213,no_feature,0.02267,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y53248.png,no_feature,cohesive,cohesive,0.85656,cohesive,0.698403,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x102400_y145824.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.02071,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x86016_y139680.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.019553,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x23040_y65536.png,no_feature,no_feature,no_feature,0.989211,no_feature,0.025754,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x65536_y34816.png,cohesive,cohesive,cohesive,0.99028,cohesive,0.039887,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x27136_y16384.png,no_feature,no_feature,no_feature,0.989238,no_feature,0.036764,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x81920_y131488.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.019765,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x100352_y121248.png,no_feature,no_feature,no_feature,0.99043,no_feature,0.020911,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y127392.png,no_feature,no_feature,no_feature,0.989199,no_feature,0.024419,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x10240_y34816.png,cohesive,cohesive,cohesive,0.990884,cohesive,0.02575,0.969566,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x67584_y55296.png,dispersive,dispersive,dispersive,0.991848,dispersive,0.029871,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x40960_y49152.png,dispersive,dispersive,dispersive,0.991446,dispersive,0.040093,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x47104_y47104__1.png,dispersive,dispersive,dispersive,0.991846,dispersive,0.030054,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x36864_y49152.png,dispersive,dispersive,dispersive,0.990272,dispersive,0.073603,1.420148,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x51200_y32768.png,noncohesive,cohesive,cohesive,0.988856,cohesive,0.076589,0.969566,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x20480_y53248.png,noncohesive,noncohesive,noncohesive,0.989598,noncohesive,0.073372,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x16384_y55296.png,noncohesive,noncohesive,noncohesive,0.988949,noncohesive,0.081474,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x75776_y14336.png,noncohesive,cohesive,cohesive,0.695952,cohesive,0.664581,0.969566,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x26624_y45056.png,noncohesive,noncohesive,noncohesive,0.988946,noncohesive,0.081446,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x90112_y6144.png,noncohesive,dispersive,dispersive,0.991004,dispersive,0.05585,1.420148,False
+E:\OSCC_Dataset\40X\blank\durgesh__1158_H-313_24_OSCC(Bareilly)_x124928_y38912.png,blank,blank,blank,0.991704,blank,0.02652,0.405959,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x47104_y40960.png,blank,blank,blank,0.99164,blank,0.032675,0.405959,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x92160_y26624.png,blank,blank,blank,0.991648,blank,0.031783,0.405959,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x0_y40960.png,blank,blank,blank,0.991705,blank,0.031162,0.405959,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x53248_y53248.png,noncohesive,noncohesive,noncohesive,0.983475,noncohesive,0.186033,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x88064_y122880.png,no_feature,no_feature,no_feature,0.98921,no_feature,0.021104,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x51200_y73728.png,no_feature,no_feature,no_feature,0.989167,no_feature,0.036322,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x108544_y114688.png,no_feature,no_feature,no_feature,0.987366,no_feature,0.068223,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x59392_y168352.png,cohesive,cohesive,cohesive,0.99087,cohesive,0.022048,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x40960_y139680.png,cohesive,cohesive,cohesive,0.991893,cohesive,0.022738,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x47104_y72096.png,cohesive,cohesive,cohesive,0.99191,cohesive,0.022229,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x24576_y125344.png,cohesive,cohesive,cohesive,0.990859,cohesive,0.02254,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x18432_y125344.png,cohesive,cohesive,cohesive,0.991911,cohesive,0.020885,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x49152_y143776.png,cohesive,cohesive,cohesive,0.990818,cohesive,0.028825,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x26624_y73728.png,cohesive,cohesive,cohesive,0.990835,cohesive,0.028455,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x24576_y65536.png,cohesive,cohesive,cohesive,0.99086,cohesive,0.024835,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y188832.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.022793,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x10240_y38912.png,cohesive,cohesive,cohesive,0.990849,cohesive,0.02917,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y164256.png,no_feature,no_feature,no_feature,0.99045,no_feature,0.021081,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y24576.png,no_feature,no_feature,no_feature,0.989226,no_feature,0.026962,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x28672_y57760.png,cohesive,cohesive,cohesive,0.990297,cohesive,0.039263,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y160160.png,no_feature,no_feature,no_feature,0.989198,no_feature,0.024876,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x24576_y158112.png,no_feature,no_feature,no_feature,0.989215,no_feature,0.026767,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x28672_y145824.png,no_feature,no_feature,no_feature,0.989213,no_feature,0.033217,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x96256_y139680.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.020233,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x106496_y137632.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.019507,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x49152_y18432.png,cohesive,cohesive,cohesive,0.919824,cohesive,0.509757,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x90112_y40960.png,cohesive,cohesive,cohesive,0.990838,cohesive,0.022772,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y38912.png,cohesive,cohesive,cohesive,0.990867,cohesive,0.023161,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x55296_y36864.png,cohesive,cohesive,cohesive,0.990857,cohesive,0.024134,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x63488_y45056.png,cohesive,cohesive,cohesive,0.990855,cohesive,0.024149,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x32768_y34816.png,cohesive,cohesive,cohesive,0.990837,cohesive,0.025292,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x79872_y135584.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.019087,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x104448_y131488.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.019738,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y127392.png,no_feature,no_feature,no_feature,0.990437,no_feature,0.020224,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y88480.png,no_feature,no_feature,no_feature,0.989206,no_feature,0.021848,0.92921,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__1465_H-622_24_OSCC_x79872_y55296.png,dispersive,dispersive,dispersive,0.991846,dispersive,0.02805,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x65536_y16384.png,dispersive,noncohesive,noncohesive,0.989047,noncohesive,0.081879,1.352061,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__1444_H-513_24_bareilly_x90112_y22528.png,dispersive,dispersive,dispersive,0.991824,dispersive,0.027455,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x79872_y6144.png,dispersive,noncohesive,noncohesive,0.986954,noncohesive,0.119565,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x86016_y24576.png,noncohesive,noncohesive,noncohesive,0.989377,noncohesive,0.079329,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x71680_y217504.png,no_feature,no_feature,no_feature,0.98919,no_feature,0.021845,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y190880.png,no_feature,no_feature,no_feature,0.990449,no_feature,0.021956,0.92921,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x32768_y51200.png,blank,blank,blank,0.991654,blank,0.032541,0.405959,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x94208_y26624.png,blank,blank,blank,0.991641,blank,0.03278,0.405959,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x71680_y63488.png,no_feature,no_feature,no_feature,0.989204,no_feature,0.023048,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x81920_y55296.png,no_feature,no_feature,no_feature,0.989208,no_feature,0.022384,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x69632_y49152.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.023574,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x40960_y135584.png,cohesive,cohesive,cohesive,0.989113,cohesive,0.072138,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x92160_y182688.png,no_feature,no_feature,no_feature,0.990447,no_feature,0.017626,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x77824_y178592.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.020162,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y166304.png,no_feature,no_feature,no_feature,0.989195,no_feature,0.023473,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x43008_y51200.png,cohesive,cohesive,cohesive,0.990904,cohesive,0.035025,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x69632_y36864.png,cohesive,cohesive,cohesive,0.990346,cohesive,0.042819,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x73728_y34816.png,cohesive,cohesive,cohesive,0.990889,cohesive,0.023921,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x38912_y53248.png,cohesive,cohesive,cohesive,0.990856,cohesive,0.022965,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x71680_y160160.png,no_feature,no_feature,no_feature,0.989209,no_feature,0.023432,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x77824_y149920.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.023473,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x81920_y137632.png,no_feature,no_feature,no_feature,0.990432,no_feature,0.019464,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x83968_y137632.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.019149,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x25088_y47104.png,no_feature,no_feature,no_feature,0.989229,no_feature,0.022988,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x29184_y28672.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.026935,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x23040_y24576.png,no_feature,no_feature,no_feature,0.989227,no_feature,0.024287,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x26624_y30720.png,cohesive,cohesive,cohesive,0.990284,cohesive,0.039279,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y135584.png,no_feature,no_feature,no_feature,0.990452,no_feature,0.020802,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x86016_y133536.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.019903,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x96256_y131488.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.018867,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x86016_y129440.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.020394,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x36864_y34816.png,cohesive,cohesive,cohesive,0.990843,cohesive,0.022456,0.969566,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x106496_y10240.png,noncohesive,noncohesive,noncohesive,0.989137,noncohesive,0.080809,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x47104_y18432.png,noncohesive,noncohesive,noncohesive,0.987349,noncohesive,0.111162,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x49152_y14336.png,noncohesive,noncohesive,noncohesive,0.988722,noncohesive,0.086991,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x96256_y201120.png,no_feature,no_feature,no_feature,0.989232,no_feature,0.024902,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y197024.png,no_feature,no_feature,no_feature,0.990457,no_feature,0.020776,0.92921,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x69632_y61440.png,blank,blank,blank,0.991648,blank,0.035322,0.405959,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x38912_y28672.png,noncohesive,noncohesive,noncohesive,0.98912,noncohesive,0.082023,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x98304_y112640.png,no_feature,no_feature,no_feature,0.98919,no_feature,0.024468,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x81920_y57344.png,no_feature,no_feature,no_feature,0.989202,no_feature,0.024375,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x57344_y55296.png,no_feature,no_feature,no_feature,0.988639,no_feature,0.038472,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x47104_y67584.png,cohesive,cohesive,cohesive,0.989938,cohesive,0.054812,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x40960_y57344.png,cohesive,cohesive,cohesive,0.990819,cohesive,0.03316,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x38912_y43008.png,cohesive,cohesive,cohesive,0.990258,cohesive,0.045805,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x71680_y186784.png,no_feature,no_feature,no_feature,0.989207,no_feature,0.021306,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x100352_y172448.png,no_feature,no_feature,no_feature,0.990446,no_feature,0.020011,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x79872_y170400.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.019906,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1158_H-313_24_OSCC(Bareilly)_x28672_y16384.png,no_feature,cohesive,cohesive,0.9384,cohesive,0.490549,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x63488_y57344.png,no_feature,cohesive,cohesive,0.990923,cohesive,0.033787,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x40960_y43008.png,cohesive,cohesive,cohesive,0.990872,cohesive,0.023043,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x38912_y55296.png,cohesive,cohesive,cohesive,0.988793,cohesive,0.074603,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x81920_y147872.png,no_feature,no_feature,no_feature,0.989199,no_feature,0.021126,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x98304_y141728.png,no_feature,no_feature,no_feature,0.989206,no_feature,0.020432,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x77824_y139680.png,no_feature,no_feature,no_feature,0.99043,no_feature,0.019162,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x67584_y14336.png,no_feature,no_feature,no_feature,0.990436,no_feature,0.021445,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x110592_y47104.png,cohesive,cohesive,cohesive,0.990857,cohesive,0.025377,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x118784_y30720.png,cohesive,cohesive,cohesive,0.99081,cohesive,0.025188,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x65536_y125344.png,no_feature,no_feature,no_feature,0.989213,no_feature,0.022234,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x79872_y123296.png,no_feature,no_feature,no_feature,0.990456,no_feature,0.02065,0.92921,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x63488_y34816.png,dispersive,dispersive,dispersive,0.989612,dispersive,0.087916,1.420148,False
+E:\OSCC_Dataset\40X\dispersive\durgesh__2048px_x55296_y40960.png,dispersive,dispersive,dispersive,0.991836,dispersive,0.034836,1.420148,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x53248_y14336.png,noncohesive,noncohesive,noncohesive,0.985477,noncohesive,0.141844,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y217504.png,no_feature,no_feature,no_feature,0.990455,no_feature,0.019372,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x81920_y209312.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.0201,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y199072.png,no_feature,no_feature,no_feature,0.990458,no_feature,0.019888,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x79872_y201120.png,no_feature,no_feature,no_feature,0.990455,no_feature,0.018109,0.92921,False
+E:\OSCC_Dataset\40X\blank\durgesh__1158_H-313_24_OSCC(Bareilly)_x124928_y57344.png,blank,blank,blank,0.992642,blank,0.022387,0.405959,False
+E:\OSCC_Dataset\40X\blank\durgesh__1158_H-313_24_OSCC(Bareilly)_x124928_y34816.png,blank,blank,blank,0.991699,blank,0.02333,0.405959,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x92160_y24576.png,blank,blank,blank,0.99165,blank,0.032846,0.405959,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x24576_y70048.png,noncohesive,noncohesive,noncohesive,0.982783,noncohesive,0.180282,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x90112_y118784.png,no_feature,no_feature,no_feature,0.989223,no_feature,0.023443,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x61440_y63488.png,no_feature,no_feature,no_feature,0.989192,no_feature,0.025292,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x45056_y127392.png,cohesive,noncohesive,noncohesive,0.965712,noncohesive,0.328928,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x43008_y108960.png,cohesive,no_feature,no_feature,0.989223,no_feature,0.022086,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x40960_y182688.png,no_feature,no_feature,no_feature,0.98921,no_feature,0.033845,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x83968_y174496.png,no_feature,no_feature,no_feature,0.990432,no_feature,0.020109,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x65536_y34816.png,no_feature,no_feature,no_feature,0.989186,no_feature,0.027276,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x79872_y49152.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.029857,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x12288_y45056.png,cohesive,cohesive,cohesive,0.990858,cohesive,0.032468,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x65536_y43008.png,cohesive,cohesive,cohesive,0.990887,cohesive,0.025007,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x12288_y38912.png,cohesive,noncohesive,noncohesive,0.844223,noncohesive,0.744105,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x23040_y47104.png,no_feature,no_feature,no_feature,0.989221,no_feature,0.024243,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x96256_y47104.png,cohesive,cohesive,cohesive,0.990847,cohesive,0.022282,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x77824_y59392.png,no_feature,no_feature,no_feature,0.989242,no_feature,0.024468,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x100352_y125344.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.021007,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y121248.png,no_feature,no_feature,no_feature,0.990454,no_feature,0.018609,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x38912_y36864.png,cohesive,cohesive,cohesive,0.991918,cohesive,0.021932,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x24576_y36864.png,cohesive,cohesive,cohesive,0.990847,cohesive,0.022215,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x10240_y30720.png,cohesive,cohesive,cohesive,0.990857,cohesive,0.026579,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x34816_y32768.png,cohesive,cohesive,cohesive,0.990835,cohesive,0.026929,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x16384_y36864.png,cohesive,cohesive,cohesive,0.99086,cohesive,0.022357,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x26624_y20480.png,cohesive,cohesive,cohesive,0.990793,cohesive,0.038401,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x40960_y22528.png,cohesive,cohesive,cohesive,0.990836,cohesive,0.025884,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x53248_y26624.png,cohesive,cohesive,cohesive,0.990272,cohesive,0.045767,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x32768_y28672.png,cohesive,cohesive,cohesive,0.990866,cohesive,0.023509,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x34816_y10240.png,cohesive,cohesive,cohesive,0.990841,cohesive,0.024201,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x30720_y14336.png,cohesive,cohesive,cohesive,0.99084,cohesive,0.026154,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x102400_y22528.png,cohesive,noncohesive,noncohesive,0.9879,noncohesive,0.105522,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x24576_y18432.png,cohesive,cohesive,cohesive,0.990865,cohesive,0.024013,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x34816_y16384.png,cohesive,cohesive,cohesive,0.990851,cohesive,0.023526,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x36864_y16384.png,cohesive,cohesive,cohesive,0.990831,cohesive,0.029164,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x36864_y10240.png,cohesive,cohesive,cohesive,0.990845,cohesive,0.024196,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x83968_y28672.png,cohesive,noncohesive,noncohesive,0.989162,noncohesive,0.080515,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x106496_y16384.png,cohesive,noncohesive,noncohesive,0.867586,noncohesive,0.63308,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x96256_y18432.png,cohesive,noncohesive,noncohesive,0.989166,noncohesive,0.081323,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x100352_y24576.png,cohesive,noncohesive,noncohesive,0.988781,noncohesive,0.090272,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x104448_y10240.png,cohesive,noncohesive,noncohesive,0.989092,noncohesive,0.082159,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x108544_y28672.png,cohesive,cohesive,cohesive,0.990839,cohesive,0.024282,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x96256_y28672.png,cohesive,noncohesive,noncohesive,0.981969,noncohesive,0.193551,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y30720.png,cohesive,cohesive,cohesive,0.99191,cohesive,0.022298,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x114688_y26624.png,cohesive,cohesive,cohesive,0.991918,cohesive,0.021864,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x100352_y26624.png,cohesive,cohesive,cohesive,0.990251,cohesive,0.043185,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x104448_y24576.png,cohesive,cohesive,cohesive,0.990848,cohesive,0.023788,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y26624.png,cohesive,cohesive,cohesive,0.990866,cohesive,0.02331,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x96256_y26624.png,cohesive,cohesive,cohesive,0.990803,cohesive,0.030285,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x61440_y26624.png,cohesive,cohesive,cohesive,0.990838,cohesive,0.024348,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y28672.png,cohesive,cohesive,cohesive,0.990861,cohesive,0.023169,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x38912_y24576.png,cohesive,cohesive,cohesive,0.990864,cohesive,0.022392,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x114688_y20480.png,cohesive,cohesive,cohesive,0.99085,cohesive,0.023351,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x81920_y22528.png,cohesive,cohesive,cohesive,0.990785,cohesive,0.034057,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x77824_y20480.png,cohesive,cohesive,cohesive,0.990824,cohesive,0.025069,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x102400_y18432.png,cohesive,cohesive,cohesive,0.991906,cohesive,0.022043,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x34816_y20480.png,cohesive,cohesive,cohesive,0.991906,cohesive,0.022551,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x45056_y22528.png,cohesive,cohesive,cohesive,0.990847,cohesive,0.023713,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x32768_y20480.png,cohesive,cohesive,cohesive,0.990843,cohesive,0.023215,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x116736_y20480.png,cohesive,cohesive,cohesive,0.99086,cohesive,0.022902,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x100352_y20480.png,cohesive,cohesive,cohesive,0.990838,cohesive,0.022798,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x40960_y16384.png,cohesive,cohesive,cohesive,0.990865,cohesive,0.022437,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x102400_y16384.png,cohesive,cohesive,cohesive,0.990856,cohesive,0.023182,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x90112_y16384.png,cohesive,cohesive,cohesive,0.990789,cohesive,0.032806,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x94208_y18432.png,cohesive,cohesive,cohesive,0.990281,cohesive,0.03898,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x34816_y18432.png,cohesive,cohesive,cohesive,0.990847,cohesive,0.023274,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y16384.png,cohesive,cohesive,cohesive,0.990843,cohesive,0.023574,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x86016_y20480.png,cohesive,cohesive,cohesive,0.990819,cohesive,0.03305,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x45056_y115104.png,no_feature,no_feature,no_feature,0.989205,no_feature,0.029725,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x102400_y111008.png,no_feature,no_feature,no_feature,0.990444,no_feature,0.020485,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x94208_y115104.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.018432,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y117152.png,no_feature,no_feature,no_feature,0.989202,no_feature,0.026475,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y113056.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.023279,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x47104_y111008.png,no_feature,no_feature,no_feature,0.989233,no_feature,0.022704,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x38912_y111008.png,no_feature,no_feature,no_feature,0.989197,no_feature,0.029027,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x53248_y113056.png,no_feature,no_feature,no_feature,0.989223,no_feature,0.024962,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y106912.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.023315,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x73728_y106912.png,no_feature,no_feature,no_feature,0.99043,no_feature,0.018711,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x65536_y106912.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.020121,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y106912.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.021702,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y106912.png,no_feature,no_feature,no_feature,0.989233,no_feature,0.023836,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x94208_y104864.png,no_feature,no_feature,no_feature,0.990437,no_feature,0.018983,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x20480_y106912.png,no_feature,no_feature,no_feature,0.989208,no_feature,0.034354,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x12288_y108960.png,no_feature,no_feature,no_feature,0.989212,no_feature,0.021379,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x24576_y104864.png,no_feature,no_feature,no_feature,0.98817,no_feature,0.053207,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x94208_y102816.png,no_feature,no_feature,no_feature,0.990438,no_feature,0.017208,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x94208_y100768.png,no_feature,no_feature,no_feature,0.990438,no_feature,0.017851,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x43008_y14336.png,cohesive,cohesive,cohesive,0.990842,cohesive,0.023808,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x32768_y104864.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.023876,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x30720_y14336.png,cohesive,cohesive,cohesive,0.981833,cohesive,0.187604,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y100768.png,no_feature,no_feature,no_feature,0.990432,no_feature,0.02035,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x45056_y14336.png,cohesive,cohesive,cohesive,0.989844,cohesive,0.052668,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x73728_y14336.png,cohesive,cohesive,cohesive,0.990835,cohesive,0.025242,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x53248_y100768.png,no_feature,no_feature,no_feature,0.989209,no_feature,0.022538,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x61440_y100768.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.019756,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x59392_y100768.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.019099,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x112640_y8192.png,cohesive,cohesive,cohesive,0.990838,cohesive,0.023931,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x102400_y6144.png,cohesive,cohesive,cohesive,0.991893,cohesive,0.022296,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x96256_y8192.png,cohesive,cohesive,cohesive,0.990852,cohesive,0.02367,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x116736_y4096.png,cohesive,cohesive,cohesive,0.990841,cohesive,0.024869,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x77824_y12288.png,cohesive,cohesive,cohesive,0.990775,cohesive,0.037188,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y4096.png,cohesive,cohesive,cohesive,0.990854,cohesive,0.024181,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x26624_y8192.png,cohesive,cohesive,cohesive,0.990824,cohesive,0.034112,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x43008_y6144.png,cohesive,cohesive,cohesive,0.990833,cohesive,0.024802,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x38912_y4096.png,cohesive,cohesive,cohesive,0.990852,cohesive,0.024075,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x88064_y122880.png,cohesive,cohesive,cohesive,0.988511,cohesive,0.082443,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x90112_y110592.png,cohesive,cohesive,cohesive,0.99085,cohesive,0.023521,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x43008_y104448.png,cohesive,cohesive,cohesive,0.990837,cohesive,0.022714,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x61440_y79872.png,cohesive,cohesive,cohesive,0.990776,cohesive,0.038546,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x67584_y108544.png,cohesive,cohesive,cohesive,0.99084,cohesive,0.024494,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y8192.png,cohesive,cohesive,cohesive,0.99191,cohesive,0.022135,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x90112_y116736.png,cohesive,cohesive,cohesive,0.988889,cohesive,0.074783,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x61440_y77824.png,cohesive,cohesive,cohesive,0.990822,cohesive,0.027043,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x86016_y65536.png,cohesive,cohesive,cohesive,0.990813,cohesive,0.028788,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x73728_y49152.png,cohesive,cohesive,cohesive,0.990862,cohesive,0.023891,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x59392_y114688.png,cohesive,cohesive,cohesive,0.990864,cohesive,0.021956,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x67584_y124928.png,cohesive,cohesive,cohesive,0.989124,cohesive,0.069871,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x40960_y106496.png,cohesive,cohesive,cohesive,0.990854,cohesive,0.022923,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x67584_y47104.png,cohesive,cohesive,cohesive,0.990863,cohesive,0.030364,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x92160_y57344.png,cohesive,cohesive,cohesive,0.99085,cohesive,0.025622,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x71680_y57344.png,cohesive,cohesive,cohesive,0.990778,cohesive,0.037217,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x28672_y43008__1.png,cohesive,cohesive,cohesive,0.990867,cohesive,0.024494,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x77824_y47104.png,cohesive,cohesive,cohesive,0.99088,cohesive,0.029536,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x75776_y47104.png,cohesive,cohesive,cohesive,0.990862,cohesive,0.03654,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x34816_y10240.png,cohesive,cohesive,cohesive,0.990865,cohesive,0.023493,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x57344_y43008__1.png,cohesive,cohesive,cohesive,0.990863,cohesive,0.034728,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x57344_y47104.png,cohesive,cohesive,cohesive,0.990889,cohesive,0.029536,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x22528_y47104__1.png,cohesive,cohesive,cohesive,0.990867,cohesive,0.025325,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x73728_y36864.png,cohesive,cohesive,cohesive,0.990855,cohesive,0.033248,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x63488_y34816__1.png,cohesive,cohesive,cohesive,0.989632,cohesive,0.065294,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x71680_y28672__1.png,cohesive,cohesive,cohesive,0.990871,cohesive,0.028676,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x83968_y30720__1.png,cohesive,cohesive,cohesive,0.990872,cohesive,0.024741,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x81920_y30720__1.png,cohesive,cohesive,cohesive,0.99088,cohesive,0.025183,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x51712_y106496.png,cohesive,cohesive,cohesive,0.990898,cohesive,0.026784,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x86016_y26624__1.png,cohesive,cohesive,cohesive,0.990871,cohesive,0.024186,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x86016_y28672__1.png,cohesive,cohesive,cohesive,0.990871,cohesive,0.023961,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x69632_y22528__1.png,cohesive,cohesive,cohesive,0.990869,cohesive,0.034112,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x61440_y26624__1.png,cohesive,cohesive,cohesive,0.990378,cohesive,0.038907,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x81920_y59392.png,cohesive,cohesive,cohesive,0.99084,cohesive,0.028098,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x79872_y22528.png,cohesive,cohesive,cohesive,0.990864,cohesive,0.028553,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x77824_y59392.png,cohesive,cohesive,cohesive,0.986631,cohesive,0.11677,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x49152_y20480__1.png,cohesive,cohesive,cohesive,0.989661,cohesive,0.0618,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x53760_y102400.png,cohesive,cohesive,cohesive,0.990914,cohesive,0.02648,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x83968_y51200.png,cohesive,cohesive,cohesive,0.990794,cohesive,0.033924,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x86016_y53248.png,cohesive,cohesive,cohesive,0.989144,cohesive,0.070088,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x83968_y53248.png,cohesive,cohesive,cohesive,0.979409,cohesive,0.212476,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x77824_y57344.png,cohesive,cohesive,cohesive,0.990787,cohesive,0.037946,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x45568_y104448.png,cohesive,cohesive,cohesive,0.99088,cohesive,0.023728,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x79872_y61440.png,cohesive,cohesive,cohesive,0.990266,cohesive,0.045012,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x88064_y53248.png,cohesive,cohesive,cohesive,0.990258,cohesive,0.046603,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x31232_y98304.png,cohesive,cohesive,cohesive,0.988412,cohesive,0.095912,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x49664_y92160.png,cohesive,cohesive,cohesive,0.990885,cohesive,0.024979,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x67584_y24576__1.png,cohesive,cohesive,cohesive,0.990855,cohesive,0.031254,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x37376_y92160.png,cohesive,cohesive,cohesive,0.990905,cohesive,0.02568,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x81920_y61440.png,cohesive,cohesive,cohesive,0.990782,cohesive,0.036699,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x24576_y100768.png,no_feature,no_feature,no_feature,0.98921,no_feature,0.025759,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x43520_y81920.png,cohesive,cohesive,cohesive,0.990864,cohesive,0.034894,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x47616_y102400.png,cohesive,cohesive,cohesive,0.990876,cohesive,0.023627,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x102400_y98720.png,no_feature,no_feature,no_feature,0.990435,no_feature,0.021848,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x77824_y55296.png,cohesive,cohesive,cohesive,0.990826,cohesive,0.02723,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x90112_y57344.png,cohesive,cohesive,cohesive,0.990288,cohesive,0.042507,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x67584_y92576.png,no_feature,no_feature,no_feature,0.990425,no_feature,0.01908,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x92160_y45056.png,cohesive,cohesive,cohesive,0.899209,cohesive,0.554004,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x75776_y49152__1.png,cohesive,cohesive,cohesive,0.981499,cohesive,0.191656,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y98720.png,no_feature,no_feature,no_feature,0.990432,no_feature,0.020259,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y96672.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.01978,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x38912_y90528.png,no_feature,no_feature,no_feature,0.989199,no_feature,0.021317,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x102400_y96672.png,no_feature,no_feature,no_feature,0.990449,no_feature,0.019963,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y88480.png,no_feature,no_feature,no_feature,0.989214,no_feature,0.022384,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y90528.png,no_feature,no_feature,no_feature,0.989202,no_feature,0.023313,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x20480_y98720.png,no_feature,no_feature,no_feature,0.989157,no_feature,0.03518,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x94208_y86432.png,no_feature,no_feature,no_feature,0.99043,no_feature,0.018345,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x51200_y63488.png,cohesive,cohesive,cohesive,0.990819,cohesive,0.036435,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x98304_y88480.png,no_feature,no_feature,no_feature,0.99043,no_feature,0.019289,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x73728_y88480.png,no_feature,no_feature,no_feature,0.990437,no_feature,0.021244,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x14336_y92576.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.027714,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x18432_y86432.png,no_feature,no_feature,no_feature,0.989211,no_feature,0.023022,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x88064_y88480.png,no_feature,no_feature,no_feature,0.990426,no_feature,0.019568,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x98304_y86432.png,no_feature,no_feature,no_feature,0.99043,no_feature,0.019966,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x94208_y84384.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.019543,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x24576_y59392.png,cohesive,cohesive,cohesive,0.990393,cohesive,0.043447,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x102400_y55296.png,cohesive,cohesive,cohesive,0.990804,cohesive,0.032312,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x43008_y63488.png,cohesive,cohesive,cohesive,0.989572,cohesive,0.063554,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x53248_y61440.png,cohesive,cohesive,cohesive,0.989516,cohesive,0.059013,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x38912_y84384.png,no_feature,no_feature,no_feature,0.989213,no_feature,0.02661,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x47104_y57344.png,cohesive,cohesive,cohesive,0.990785,cohesive,0.037525,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x16384_y57344.png,cohesive,cohesive,cohesive,0.990858,cohesive,0.035187,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x100352_y53248.png,cohesive,cohesive,cohesive,0.99079,cohesive,0.031488,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x116736_y45056__1.png,cohesive,noncohesive,noncohesive,0.988352,noncohesive,0.095016,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x100352_y47104.png,cohesive,cohesive,cohesive,0.99082,cohesive,0.032149,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x110592_y49152.png,cohesive,noncohesive,noncohesive,0.989036,noncohesive,0.080254,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x8192_y49152.png,cohesive,cohesive,cohesive,0.928332,cohesive,0.568001,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x108544_y51200.png,cohesive,noncohesive,noncohesive,0.988733,noncohesive,0.087645,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x51200_y53248.png,cohesive,cohesive,cohesive,0.990859,cohesive,0.030855,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x6144_y51200.png,cohesive,cohesive,cohesive,0.990865,cohesive,0.027439,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x98304_y45056__1.png,cohesive,cohesive,cohesive,0.990811,cohesive,0.031246,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x94208_y47104.png,cohesive,cohesive,cohesive,0.985423,cohesive,0.134797,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x104448_y43008__1.png,cohesive,cohesive,cohesive,0.989848,cohesive,0.055089,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x104448_y40960__1.png,cohesive,cohesive,cohesive,0.990287,cohesive,0.043295,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x83968_y82336.png,no_feature,no_feature,no_feature,0.99043,no_feature,0.020168,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x86016_y49152__1.png,cohesive,cohesive,cohesive,0.973439,cohesive,0.267028,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x98304_y47104__1.png,cohesive,cohesive,cohesive,0.990271,cohesive,0.044838,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x32768_y43008__1.png,cohesive,dispersive,dispersive,0.9914,dispersive,0.038679,1.420148,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x71680_y43008__1.png,cohesive,cohesive,cohesive,0.990829,cohesive,0.02712,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x71680_y80288.png,no_feature,no_feature,no_feature,0.989213,no_feature,0.023821,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x110592_y40960.png,cohesive,noncohesive,noncohesive,0.973936,noncohesive,0.266663,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x92160_y82336.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.020324,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x79872_y40960.png,cohesive,cohesive,cohesive,0.990837,cohesive,0.026628,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x61440_y80288.png,no_feature,no_feature,no_feature,0.989183,no_feature,0.032942,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x83968_y80288.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.022554,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x114688_y38912__1.png,cohesive,cohesive,cohesive,0.989865,cohesive,0.05459,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x63488_y80288.png,no_feature,no_feature,no_feature,0.989191,no_feature,0.028821,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x22528_y40960__1.png,cohesive,cohesive,cohesive,0.99087,cohesive,0.029619,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x112640_y43008.png,cohesive,cohesive,cohesive,0.989835,cohesive,0.056282,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y78240.png,no_feature,no_feature,no_feature,0.988604,no_feature,0.042591,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x24576_y80288.png,no_feature,no_feature,no_feature,0.989205,no_feature,0.026295,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x94208_y76192.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.019177,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x12288_y78240.png,no_feature,no_feature,no_feature,0.988163,no_feature,0.054436,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x86016_y74144.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.020612,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x59392_y72096.png,no_feature,no_feature,no_feature,0.971891,no_feature,0.267733,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x102400_y80288.png,no_feature,no_feature,no_feature,0.990426,no_feature,0.019316,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y72096.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.022309,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x65536_y47520.png,no_feature,no_feature,no_feature,0.990441,no_feature,0.02042,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x90112_y78240.png,no_feature,no_feature,no_feature,0.990432,no_feature,0.020936,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x98304_y68000.png,no_feature,noncohesive,noncohesive,0.986811,noncohesive,0.119236,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y74144.png,no_feature,dispersive,dispersive,0.991118,dispersive,0.054304,1.420148,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x38912_y35232.png,no_feature,no_feature,no_feature,0.989206,no_feature,0.022664,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y74144.png,no_feature,no_feature,no_feature,0.988616,no_feature,0.047496,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x65536_y76192.png,no_feature,no_feature,no_feature,0.989192,no_feature,0.036535,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x81920_y76192.png,no_feature,no_feature,no_feature,0.989197,no_feature,0.021801,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y53248.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.028626,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x22528_y76192.png,no_feature,dispersive,dispersive,0.979718,dispersive,0.243631,1.420148,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x100352_y74144.png,no_feature,no_feature,no_feature,0.989189,no_feature,0.020942,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x57344_y36864.png,no_feature,no_feature,no_feature,0.986175,no_feature,0.091137,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x53248_y30720.png,no_feature,no_feature,no_feature,0.988628,no_feature,0.04315,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x28672_y30720.png,no_feature,no_feature,no_feature,0.989196,no_feature,0.037111,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x59392_y30720.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.02935,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x10240_y8608.png,no_feature,no_feature,no_feature,0.988636,no_feature,0.045604,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x8192_y30720.png,no_feature,no_feature,no_feature,0.989235,no_feature,0.024395,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x18432_y32768.png,no_feature,no_feature,no_feature,0.989217,no_feature,0.032448,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y32768.png,no_feature,no_feature,no_feature,0.986756,no_feature,0.085119,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x63488_y26624.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.023552,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x22528_y30720.png,no_feature,no_feature,no_feature,0.989196,no_feature,0.034315,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y30720__1.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.030179,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x18432_y28672__1.png,no_feature,no_feature,no_feature,0.98921,no_feature,0.033396,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x30720_y26624.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.032082,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x53248_y28672.png,no_feature,no_feature,no_feature,0.989203,no_feature,0.032101,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y24576.png,no_feature,no_feature,no_feature,0.989221,no_feature,0.027054,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x67584_y26624.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.024284,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y24576.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.027509,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y24576.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.023011,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x63488_y22528.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.022856,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x83968_y18432.png,no_feature,no_feature,no_feature,0.990453,no_feature,0.022,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y18432.png,no_feature,no_feature,no_feature,0.989223,no_feature,0.024311,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x47104_y26624__1.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.027054,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x22528_y20480.png,no_feature,no_feature,no_feature,0.989214,no_feature,0.027339,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x47104_y20480.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.026621,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x30720_y22528.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.027195,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y22528.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.022767,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x18432_y24576.png,no_feature,no_feature,no_feature,0.98921,no_feature,0.030155,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x49152_y22528.png,cohesive,cohesive,cohesive,0.98558,cohesive,0.147614,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x81920_y36864__1.png,cohesive,cohesive,cohesive,0.990846,cohesive,0.025498,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x22528_y24576.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.026709,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y22528.png,cohesive,cohesive,cohesive,0.989648,cohesive,0.058428,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x81920_y38912__1.png,cohesive,cohesive,cohesive,0.990869,cohesive,0.024785,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x79872_y18432__1.png,cohesive,cohesive,cohesive,0.990808,cohesive,0.035648,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x73728_y18432__1.png,cohesive,cohesive,cohesive,0.990299,cohesive,0.044549,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x110592_y36864__1.png,cohesive,cohesive,cohesive,0.990305,cohesive,0.038617,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x83968_y36864__1.png,cohesive,cohesive,cohesive,0.989871,cohesive,0.04996,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x94208_y28672__1.png,cohesive,cohesive,cohesive,0.9903,cohesive,0.040491,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x81920_y32768__1.png,cohesive,cohesive,cohesive,0.990307,cohesive,0.043044,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x28672_y22528.png,cohesive,noncohesive,noncohesive,0.979846,noncohesive,0.215116,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x45056_y18432__1.png,cohesive,noncohesive,noncohesive,0.988159,noncohesive,0.096959,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x22528_y22528.png,cohesive,cohesive,cohesive,0.989016,cohesive,0.077887,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y20480.png,no_feature,no_feature,no_feature,0.989223,no_feature,0.025038,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x26624_y20480.png,cohesive,cohesive,cohesive,0.989166,cohesive,0.071439,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x77824_y20480__1.png,cohesive,cohesive,cohesive,0.990329,cohesive,0.043122,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x34816_y20480__1.png,cohesive,cohesive,cohesive,0.990347,cohesive,0.038304,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x38912_y18432__1.png,cohesive,cohesive,cohesive,0.990815,cohesive,0.028526,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x45056_y16384.png,cohesive,noncohesive,noncohesive,0.9358,noncohesive,0.465339,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x90112_y16384__1.png,cohesive,dispersive,dispersive,0.965145,dispersive,0.40033,1.420148,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x36864_y18432__1.png,cohesive,cohesive,cohesive,0.99086,cohesive,0.023761,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x10240_y14336__1.png,cohesive,cohesive,cohesive,0.935354,cohesive,0.466529,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x12288_y14336.png,cohesive,noncohesive,noncohesive,0.988725,noncohesive,0.089338,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x43008_y16384__1.png,cohesive,cohesive,cohesive,0.990271,cohesive,0.048866,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x94208_y14336__1.png,cohesive,noncohesive,noncohesive,0.982853,noncohesive,0.17766,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x24576_y12288.png,cohesive,cohesive,cohesive,0.986141,cohesive,0.130324,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x94208_y10240__1.png,cohesive,noncohesive,noncohesive,0.989545,noncohesive,0.072771,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x73728_y12288__1.png,cohesive,cohesive,cohesive,0.97987,cohesive,0.210502,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x18432_y8192.png,cohesive,cohesive,cohesive,0.981186,cohesive,0.19341,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x73728_y6144.png,cohesive,noncohesive,noncohesive,0.973558,noncohesive,0.270666,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x14336_y10240.png,cohesive,cohesive,cohesive,0.974773,cohesive,0.255667,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x86016_y6144.png,cohesive,cohesive,cohesive,0.99083,cohesive,0.032371,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x16384_y8192.png,cohesive,cohesive,cohesive,0.990844,cohesive,0.030456,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x36864_y18432.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.025299,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x47104_y16384.png,no_feature,no_feature,no_feature,0.989223,no_feature,0.025214,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y16384.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.023483,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y18432.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.023848,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y16384.png,no_feature,no_feature,no_feature,0.989214,no_feature,0.025814,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x30720_y16384.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.024955,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y14336.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.024316,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x14336_y14336.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.023908,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x18432_y14336.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.025148,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y12288.png,no_feature,no_feature,no_feature,0.989205,no_feature,0.024509,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x61440_y43008.png,no_feature,no_feature,no_feature,0.989195,no_feature,0.036263,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x114688_y28672.png,no_feature,no_feature,no_feature,0.98921,no_feature,0.022646,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x114688_y20480.png,no_feature,no_feature,no_feature,0.989195,no_feature,0.026336,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x4096_y26624.png,no_feature,blank,blank,0.930911,blank,0.524598,0.405959,True
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x77824_y22528.png,no_feature,no_feature,no_feature,0.989206,no_feature,0.022814,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x8192_y26624.png,no_feature,no_feature,no_feature,0.989206,no_feature,0.022224,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x59392_y161792.png,no_feature,no_feature,no_feature,0.989218,no_feature,0.024257,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x38912_y161792.png,no_feature,no_feature,no_feature,0.990439,no_feature,0.020333,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x51200_y163840.png,no_feature,no_feature,no_feature,0.989223,no_feature,0.025065,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y157696.png,no_feature,no_feature,no_feature,0.989232,no_feature,0.022551,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x112640_y20480.png,no_feature,no_feature,no_feature,0.989204,no_feature,0.025994,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y155648.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.025145,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x36864_y157696.png,no_feature,no_feature,no_feature,0.98923,no_feature,0.024953,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x45056_y167936.png,no_feature,no_feature,no_feature,0.987538,no_feature,0.072238,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y153600.png,no_feature,no_feature,no_feature,0.989227,no_feature,0.024907,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y149504.png,no_feature,no_feature,no_feature,0.990457,no_feature,0.021205,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y149504.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.021997,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x61440_y143360.png,no_feature,no_feature,no_feature,0.990444,no_feature,0.019357,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x57344_y145408.png,no_feature,no_feature,no_feature,0.990458,no_feature,0.019409,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x65536_y145408.png,no_feature,no_feature,no_feature,0.989231,no_feature,0.026762,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y145408.png,no_feature,no_feature,no_feature,0.990466,no_feature,0.02049,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x53248_y143360.png,no_feature,no_feature,no_feature,0.989247,no_feature,0.022614,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x88064_y141312.png,no_feature,no_feature,no_feature,0.98867,no_feature,0.048982,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y143360.png,no_feature,no_feature,no_feature,0.990448,no_feature,0.02194,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x65536_y135168.png,no_feature,no_feature,no_feature,0.990459,no_feature,0.018017,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x88064_y137216.png,no_feature,no_feature,no_feature,0.989214,no_feature,0.025386,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y133120.png,no_feature,no_feature,no_feature,0.989231,no_feature,0.02519,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x47104_y131072.png,no_feature,no_feature,no_feature,0.990436,no_feature,0.019978,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y135168.png,no_feature,no_feature,no_feature,0.990451,no_feature,0.019741,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x47104_y129024.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.020753,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x77824_y133120.png,no_feature,no_feature,no_feature,0.989228,no_feature,0.023519,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y135168.png,no_feature,no_feature,no_feature,0.990442,no_feature,0.018139,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x40960_y129024.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.018577,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x51200_y131072.png,no_feature,no_feature,no_feature,0.989231,no_feature,0.025301,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x40960_y131072.png,no_feature,no_feature,no_feature,0.990451,no_feature,0.022215,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y129024.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.022256,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y126976.png,no_feature,no_feature,no_feature,0.990466,no_feature,0.01802,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x79872_y129024.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.022116,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y124928.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.024321,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x63488_y118784.png,no_feature,no_feature,no_feature,0.989196,no_feature,0.023547,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x24576_y122880.png,no_feature,no_feature,no_feature,0.989232,no_feature,0.022306,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x32768_y124928.png,no_feature,no_feature,no_feature,0.989227,no_feature,0.024463,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x26624_y124928.png,no_feature,no_feature,no_feature,0.990448,no_feature,0.020517,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y120832.png,no_feature,no_feature,no_feature,0.989232,no_feature,0.02362,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x36864_y124928.png,no_feature,no_feature,no_feature,0.989229,no_feature,0.023966,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x40960_y124928.png,no_feature,no_feature,no_feature,0.990448,no_feature,0.020464,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y114688.png,no_feature,no_feature,no_feature,0.989214,no_feature,0.024421,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y112640.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.024778,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x28672_y110592.png,no_feature,no_feature,no_feature,0.990448,no_feature,0.020306,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x53248_y102400.png,no_feature,no_feature,no_feature,0.989201,no_feature,0.026771,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x20480_y100352.png,no_feature,no_feature,no_feature,0.990448,no_feature,0.021815,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x36864_y118784.png,no_feature,no_feature,no_feature,0.989232,no_feature,0.022349,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x20480_y102400.png,no_feature,no_feature,no_feature,0.989226,no_feature,0.025578,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x32768_y112640.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.023761,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x36864_y100352.png,no_feature,no_feature,no_feature,0.990451,no_feature,0.020286,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x30720_y98304.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.021501,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x38912_y98304.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.021157,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x14336_y98304.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.018778,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x28672_y108544.png,no_feature,no_feature,no_feature,0.990444,no_feature,0.020687,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x28672_y96256.png,no_feature,no_feature,no_feature,0.989239,no_feature,0.020934,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x59392_y96256.png,no_feature,cohesive,cohesive,0.989981,cohesive,0.05771,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x16384_y96256.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.023463,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x24576_y98304.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.023838,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x65536_y92160.png,no_feature,cohesive,cohesive,0.988056,cohesive,0.091265,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y94208.png,no_feature,no_feature,no_feature,0.990459,no_feature,0.021345,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x26624_y100352.png,no_feature,no_feature,no_feature,0.990455,no_feature,0.021123,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x18432_y100352.png,no_feature,no_feature,no_feature,0.989237,no_feature,0.021216,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x38912_y96256.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.021724,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x28672_y88064.png,no_feature,no_feature,no_feature,0.990448,no_feature,0.020575,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x14336_y90112.png,no_feature,no_feature,no_feature,0.990461,no_feature,0.019933,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x32768_y86016.png,no_feature,no_feature,no_feature,0.989232,no_feature,0.023361,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y83968.png,no_feature,no_feature,no_feature,0.98923,no_feature,0.022365,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x71680_y81920.png,no_feature,dispersive,dispersive,0.990779,dispersive,0.061056,1.420148,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x20480_y88064.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.022256,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x40960_y81920.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.022218,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x38912_y83968.png,no_feature,no_feature,no_feature,0.989239,no_feature,0.021956,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x65536_y86016.png,no_feature,no_feature,no_feature,0.989213,no_feature,0.026104,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y77824.png,no_feature,no_feature,no_feature,0.989197,no_feature,0.027526,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x32768_y79872.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.023572,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x71680_y77824.png,no_feature,no_feature,no_feature,0.577145,no_feature,0.766407,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x36864_y83968.png,no_feature,no_feature,no_feature,0.989232,no_feature,0.022011,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y83968.png,no_feature,no_feature,no_feature,0.989232,no_feature,0.024119,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x18432_y75776.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.022081,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x30720_y79872.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.01909,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x26624_y75776.png,no_feature,no_feature,no_feature,0.990442,no_feature,0.020877,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x22528_y73728.png,no_feature,no_feature,no_feature,0.989249,no_feature,0.02528,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x114688_y77824.png,no_feature,no_feature,no_feature,0.990442,no_feature,0.020577,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x22528_y75776.png,no_feature,no_feature,no_feature,0.989235,no_feature,0.027138,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y73728.png,no_feature,no_feature,no_feature,0.990445,no_feature,0.019152,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x34816_y73728.png,no_feature,no_feature,no_feature,0.990457,no_feature,0.021356,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x112640_y71680.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.023888,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x120832_y69632.png,no_feature,no_feature,no_feature,0.990451,no_feature,0.01799,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x28672_y71680.png,no_feature,no_feature,no_feature,0.989232,no_feature,0.021962,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x122880_y65536.png,no_feature,no_feature,no_feature,0.989228,no_feature,0.023866,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x79872_y67584.png,no_feature,no_feature,no_feature,0.988647,no_feature,0.043568,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x59392_y61440.png,no_feature,no_feature,no_feature,0.989195,no_feature,0.025043,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x40960_y63488.png,no_feature,no_feature,no_feature,0.989239,no_feature,0.02125,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x51200_y63488.png,no_feature,no_feature,no_feature,0.990451,no_feature,0.021216,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y59392.png,no_feature,no_feature,no_feature,0.989214,no_feature,0.022691,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x86016_y57344.png,no_feature,no_feature,no_feature,0.98923,no_feature,0.025055,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x122880_y63488.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.023655,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x114688_y57344.png,no_feature,no_feature,no_feature,0.989218,no_feature,0.022237,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x16384_y67584.png,no_feature,no_feature,no_feature,0.989228,no_feature,0.021228,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x32768_y57344.png,no_feature,no_feature,no_feature,0.989232,no_feature,0.02217,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x47104_y61440.png,no_feature,no_feature,no_feature,0.98923,no_feature,0.022038,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x116736_y57344.png,no_feature,no_feature,no_feature,0.989211,no_feature,0.022664,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x49152_y55296__1.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.023282,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y55296.png,no_feature,no_feature,no_feature,0.988626,no_feature,0.042354,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x36864_y55296.png,no_feature,no_feature,no_feature,0.989239,no_feature,0.021738,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x57344_y53248.png,no_feature,no_feature,no_feature,0.98921,no_feature,0.025133,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x45056_y57344.png,no_feature,no_feature,no_feature,0.989246,no_feature,0.022683,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x14336_y51200.png,no_feature,no_feature,no_feature,0.990444,no_feature,0.020221,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y51200.png,no_feature,no_feature,no_feature,0.990458,no_feature,0.019537,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x92160_y53248.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.023259,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x114688_y49152.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.022604,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x118784_y49152.png,no_feature,no_feature,no_feature,0.989226,no_feature,0.023315,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x26624_y53248.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.022575,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x120832_y47104.png,no_feature,no_feature,no_feature,0.990439,no_feature,0.020365,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x61440_y47104.png,no_feature,cohesive,cohesive,0.988876,cohesive,0.074141,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x26624_y51200.png,no_feature,no_feature,no_feature,0.989244,no_feature,0.023182,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x10240_y49152.png,no_feature,no_feature,no_feature,0.989211,no_feature,0.024346,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x38912_y47104__1.png,no_feature,no_feature,no_feature,0.990468,no_feature,0.019984,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x32768_y49152.png,no_feature,no_feature,no_feature,0.990449,no_feature,0.017964,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x120832_y49152.png,no_feature,no_feature,no_feature,0.989222,no_feature,0.020696,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x114688_y43008.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.021157,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y43008.png,no_feature,no_feature,no_feature,0.990439,no_feature,0.019783,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y47104.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.02149,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x73728_y45056.png,no_feature,no_feature,no_feature,0.989231,no_feature,0.020733,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x55296_y45056.png,no_feature,no_feature,no_feature,0.990449,no_feature,0.020109,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x10240_y43008.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.026466,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x88064_y36864.png,no_feature,no_feature,no_feature,0.989215,no_feature,0.025661,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x53248_y34816.png,no_feature,no_feature,no_feature,0.990451,no_feature,0.018861,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x24576_y47104.png,no_feature,no_feature,no_feature,0.990451,no_feature,0.019729,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x114688_y45056.png,no_feature,no_feature,no_feature,0.990448,no_feature,0.021401,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x45056_y32768.png,no_feature,no_feature,no_feature,0.989218,no_feature,0.022617,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y12288.png,no_feature,no_feature,no_feature,0.989182,no_feature,0.03473,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x67584_y6144__1.png,no_feature,no_feature,no_feature,0.989196,no_feature,0.036274,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x51200_y40960.png,no_feature,no_feature,no_feature,0.990442,no_feature,0.021095,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x47104_y22528.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.021956,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x83968_y20480.png,no_feature,no_feature,no_feature,0.989216,no_feature,0.021848,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x67584_y12288.png,no_feature,no_feature,no_feature,0.989188,no_feature,0.035939,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x83968_y22528.png,no_feature,no_feature,no_feature,0.989177,no_feature,0.034409,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x32768_y36864.png,no_feature,no_feature,no_feature,0.989225,no_feature,0.022777,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x24576_y51200__1.png,no_feature,no_feature,no_feature,0.98446,no_feature,0.123391,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x83968_y30720.png,no_feature,no_feature,no_feature,0.98863,no_feature,0.040812,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x43008_y38912.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.020716,0.92921,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r23_c2247.png,dysplasia,cohesive,cohesive,0.836029,cohesive,0.653692,0.969566,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r7_c15310310310.png,dysplasia,dysplasia,dysplasia,0.991241,dysplasia,0.082054,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r7_c4285285285.png,dysplasia,dysplasia,dysplasia,0.991273,dysplasia,0.085125,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r1_c426026.png,dysplasia,dysplasia,dysplasia,0.989747,dysplasia,0.123375,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r2_c705858.png,dysplasia,dysplasia,dysplasia,0.991252,dysplasia,0.083607,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r2_c1706868.png,dysplasia,dysplasia,dysplasia,0.991264,dysplasia,0.085079,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r3_c2109797.png,dysplasia,dysplasia,dysplasia,0.991285,dysplasia,0.083427,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r2_c18595959.png,dysplasia,dysplasia,dysplasia,0.964781,dysplasia,0.387252,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r1_c6272727.png,dysplasia,dysplasia,dysplasia,0.991291,dysplasia,0.084673,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r2_c17585858.png,dysplasia,normal,normal,0.96051,normal,0.395064,0.126238,True
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r4_c17989898.png,dysplasia,dysplasia,dysplasia,0.991143,dysplasia,0.088532,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r5_c4.png,dysplasia,dysplasia,dysplasia,0.991274,dysplasia,0.08062,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r9_c10.png,dysplasia,dysplasia,dysplasia,0.991046,dysplasia,0.085587,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r2_c24133123.png,dysplasia,dysplasia,dysplasia,0.991069,dysplasia,0.085694,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r2_c22131123.png,dysplasia,dysplasia,dysplasia,0.991253,dysplasia,0.084728,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r2_c26135123.png,dysplasia,dysplasia,dysplasia,0.991066,dysplasia,0.086106,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r4_c17234123.png,dysplasia,dysplasia,dysplasia,0.99147,dysplasia,0.078925,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r12_c52701123.png,dysplasia,dysplasia,dysplasia,0.99128,dysplasia,0.082513,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r12_c40689123.png,dysplasia,normal,normal,0.990098,normal,0.057204,0.126238,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r20_c181099123.png,dysplasia,dysplasia,dysplasia,0.991286,dysplasia,0.081266,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r14_c36793123.png,dysplasia,dysplasia,dysplasia,0.990694,dysplasia,0.098197,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r24_c51302123.png,dysplasia,dysplasia,dysplasia,0.991274,dysplasia,0.081781,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r11_c747.png,dysplasia,dysplasia,dysplasia,0.990905,dysplasia,0.091366,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r12_c1647.png,dysplasia,dysplasia,dysplasia,0.991279,dysplasia,0.080738,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r12_c1547.png,dysplasia,dysplasia,dysplasia,0.991297,dysplasia,0.081771,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r12_c1247.png,dysplasia,dysplasia,dysplasia,0.991274,dysplasia,0.081205,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r21_c2747.png,dysplasia,dysplasia,dysplasia,0.991279,dysplasia,0.083622,0.787657,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r4_c10tdhtrgd.png,dysplasia,normal,normal,0.989461,normal,0.070531,0.126238,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r12_c28tdhtrgd.png,dysplasia,normal,normal,0.989799,normal,0.061092,0.126238,False
+E:\OSCC_Dataset\40X\dysplasia\ed_team__tile_40x_r14_c6142.png,dysplasia,dysplasia,dysplasia,0.991211,dysplasia,0.082214,0.787657,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0005_p0.9890_x53248_y79872.png,noncohesive,noncohesive,noncohesive,0.989377,noncohesive,0.075741,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0008_p0.9962_x51200_y8192.png,noncohesive,noncohesive,noncohesive,0.988932,noncohesive,0.085663,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0010_p0.9463_x83968_y61440.png,noncohesive,noncohesive,noncohesive,0.9894,noncohesive,0.077568,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0017_p0.9626_x51200_y79872.png,noncohesive,noncohesive,noncohesive,0.989603,noncohesive,0.072642,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0025_p0.9894_x40960_y34816.png,noncohesive,noncohesive,noncohesive,0.989175,noncohesive,0.080572,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0029_p0.9258_x55296_y67584.png,noncohesive,noncohesive,noncohesive,0.989632,noncohesive,0.072712,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0031_p0.9231_x55296_y81920.png,noncohesive,noncohesive,noncohesive,0.989316,noncohesive,0.074382,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0042_p0.9686_x10240_y45056.png,noncohesive,noncohesive,noncohesive,0.9894,noncohesive,0.07746,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0050_p0.8335_x83968_y79872.png,noncohesive,noncohesive,noncohesive,0.989627,noncohesive,0.072766,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0054_p0.9493_x20480_y38912.png,noncohesive,noncohesive,noncohesive,0.989401,noncohesive,0.079453,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0071_p0.9293_x65536_y51200.png,noncohesive,noncohesive,noncohesive,0.989406,noncohesive,0.079201,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0077_p0.9135_x45056_y38912.png,noncohesive,noncohesive,noncohesive,0.989171,noncohesive,0.084028,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0078_p0.9135_x73728_y26624.png,noncohesive,noncohesive,noncohesive,0.989402,noncohesive,0.076437,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0080_p0.9998_x108544_y14336.png,noncohesive,cohesive,cohesive,0.990311,cohesive,0.038824,0.969566,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0087_p0.9032_x34816_y43008.png,noncohesive,noncohesive,noncohesive,0.989114,noncohesive,0.07982,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0088_p0.9007_x8192_y40960.png,noncohesive,noncohesive,noncohesive,0.989139,noncohesive,0.081012,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0089_p0.8996_x30720_y22528.png,noncohesive,noncohesive,noncohesive,0.989158,noncohesive,0.081023,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0094_p0.8950_x71680_y36864.png,noncohesive,noncohesive,noncohesive,0.989116,noncohesive,0.079987,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0097_p0.8896_x10240_y34816.png,noncohesive,noncohesive,noncohesive,0.989177,noncohesive,0.08063,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0100_p0.8819_x49152_y55296.png,noncohesive,noncohesive,noncohesive,0.98964,noncohesive,0.071395,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0103_p0.8797_x32768_y40960.png,noncohesive,noncohesive,noncohesive,0.989164,noncohesive,0.079941,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\curated__0160_p0.7174_x12288_y45056.png,noncohesive,noncohesive,noncohesive,0.989383,noncohesive,0.077074,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\curated__0015_p1.0000_x47104_y14336 - Copy (2).png,cohesive,cohesive,cohesive,0.990861,cohesive,0.02515,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0019_p1.0000_x49152_y18432 - Copy.png,cohesive,cohesive,cohesive,0.990825,cohesive,0.028588,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0033_p1.0000_x73728_y18432 - Copy.png,cohesive,cohesive,cohesive,0.987353,cohesive,0.105426,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0041_p0.9999_x73728_y12288 - Copy.png,cohesive,cohesive,cohesive,0.988832,cohesive,0.076895,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0048_p0.9999_x104448_y14336 - Copy.png,cohesive,cohesive,cohesive,0.990843,cohesive,0.029321,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0063_p0.9999_x79872_y22528 - Copy.png,cohesive,cohesive,cohesive,0.99083,cohesive,0.028427,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0068_p0.9999_x67584_y14336 - Copy.png,cohesive,cohesive,cohesive,0.981088,cohesive,0.192087,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0075_p0.9998_x92160_y16384 - Copy.png,cohesive,cohesive,cohesive,0.989461,cohesive,0.060751,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0083_p0.9998_x98304_y14336 - Copy.png,cohesive,cohesive,cohesive,0.990796,cohesive,0.034754,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0089_p0.9997_x61440_y14336.png,cohesive,cohesive,cohesive,0.990305,cohesive,0.039796,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0098_p0.9997_x86016_y24576 - Copy.png,cohesive,cohesive,cohesive,0.990249,cohesive,0.047886,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0101_p0.9997_x77824_y14336 - Copy.png,cohesive,cohesive,cohesive,0.989821,cohesive,0.057047,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0125_p0.9992_x79872_y10240.png,cohesive,cohesive,cohesive,0.990279,cohesive,0.043613,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0127_p0.9992_x75776_y22528.png,cohesive,cohesive,cohesive,0.990807,cohesive,0.030719,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0148_p0.9982_x53248_y16384.png,cohesive,cohesive,cohesive,0.989855,cohesive,0.054735,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0156_p0.9978_x55296_y14336.png,cohesive,cohesive,cohesive,0.990849,cohesive,0.029455,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0185_p0.9946_x71680_y10240.png,cohesive,cohesive,cohesive,0.990859,cohesive,0.024417,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\curated__0279_p0.8941_x34816_y18432.png,cohesive,cohesive,cohesive,0.990875,cohesive,0.024319,0.969566,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x86016_y18432.png,noncohesive,noncohesive,noncohesive,0.989183,noncohesive,0.080745,1.352061,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__1158_H-313_24_OSCC(Bareilly)_x100352_y22528.png,noncohesive,noncohesive,noncohesive,0.989089,noncohesive,0.081908,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y221600.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.017322,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x92160_y205216.png,no_feature,no_feature,no_feature,0.990439,no_feature,0.021075,0.92921,False
+E:\OSCC_Dataset\40X\blank\durgesh__2048px_x39424_y112640.png,blank,no_feature,no_feature,0.98783,no_feature,0.058682,0.92921,False
+E:\OSCC_Dataset\40X\noncohesive\durgesh__2048px_x34816_y117152.png,noncohesive,noncohesive,noncohesive,0.989132,noncohesive,0.080667,1.352061,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x69632_y67584.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.028457,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x79872_y57344.png,no_feature,no_feature,no_feature,0.989204,no_feature,0.025197,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x86016_y53248.png,no_feature,no_feature,no_feature,0.990437,no_feature,0.021645,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x51200_y164256.png,cohesive,cohesive,cohesive,0.990822,cohesive,0.031074,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x53248_y164256.png,cohesive,cohesive,cohesive,0.99086,cohesive,0.022819,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x57344_y174496.png,cohesive,cohesive,cohesive,0.990865,cohesive,0.022975,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x40960_y129440.png,cohesive,cohesive,cohesive,0.990794,cohesive,0.035039,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x26624_y127392.png,cohesive,cohesive,cohesive,0.991911,cohesive,0.022215,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x45056_y70048.png,cohesive,cohesive,cohesive,0.990866,cohesive,0.021826,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__1169_H_320_24_OSCC_(Bareilly)_x40960_y73728.png,cohesive,cohesive,cohesive,0.989496,cohesive,0.064003,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x77824_y182688.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.024072,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x75776_y170400.png,no_feature,no_feature,no_feature,0.989219,no_feature,0.023192,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x81920_y168352.png,no_feature,no_feature,no_feature,0.99044,no_feature,0.018374,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__1169_H_320_24_OSCC_(Bareilly)_x16384_y45056.png,no_feature,cohesive,cohesive,0.989986,cohesive,0.057563,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x69632_y55296.png,no_feature,no_feature,no_feature,0.990451,no_feature,0.021387,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x57344_y47104__1.png,cohesive,cohesive,cohesive,0.990887,cohesive,0.029979,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x59392_y139680.png,no_feature,no_feature,no_feature,0.988627,no_feature,0.039733,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x104448_y137632.png,no_feature,no_feature,no_feature,0.989211,no_feature,0.021129,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x29184_y73728.png,no_feature,no_feature,no_feature,0.989202,no_feature,0.030874,0.92921,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x24576_y38912.png,cohesive,noncohesive,noncohesive,0.988377,noncohesive,0.096084,1.352061,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x92160_y40960.png,cohesive,cohesive,cohesive,0.99191,cohesive,0.020333,0.969566,False
+E:\OSCC_Dataset\40X\cohesive\durgesh__2048px_x69632_y32768.png,cohesive,cohesive,cohesive,0.990866,cohesive,0.02319,0.969566,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x20480_y20480__1.png,no_feature,no_feature,no_feature,0.97131,no_feature,0.283876,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x96256_y125344.png,no_feature,no_feature,no_feature,0.990434,no_feature,0.019366,0.92921,False
+E:\OSCC_Dataset\40X\no_feature\durgesh__2048px_x65536_y129440.png,no_feature,no_feature,no_feature,0.9892,no_feature,0.022856,0.92921,False

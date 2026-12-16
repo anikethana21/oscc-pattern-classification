@@ -199,6 +199,26 @@ _BADGE_COLORS_7 = {
 _CLASSES_7 = ["cohesive", "dysplasia", "noncohesive", "dispersive", "normal", "no_feature", "blank"]
 
 MODELS_CATALOG = {
+    "Model 122 · MAPS-Flagship 3-Split (40X · Locked Test)": {
+        "id": "122",
+        "checkpoint": PROJECT_ROOT / "models" / "122_maps_flagship_3split" / "weights" / "model122_40X_best.pt",
+        "classes": _CLASSES_7,
+        "display_names": _DISPLAY_NAMES_7,
+        "badge_colors": _BADGE_COLORS_7,
+        "acc": "92.62% (Test)",
+        "f1": "0.8441",
+        "zoom": "40X High-Power (3-Split Locked Test)"
+    },
+    "Model 122 · MAPS-Flagship 3-Split (20X · Locked Test)": {
+        "id": "122",
+        "checkpoint": PROJECT_ROOT / "models" / "122_maps_flagship_3split" / "weights" / "model122_20X_best.pt",
+        "classes": _CLASSES_7,
+        "display_names": _DISPLAY_NAMES_7,
+        "badge_colors": _BADGE_COLORS_7,
+        "acc": "88.79% (Test)",
+        "f1": "0.7778",
+        "zoom": "20X WSI (3-Split Locked Test)"
+    },
     "Model 112 · MAPS-Flagship Cross-Attn + FiLM (40X 7-Class)": {
         "id": "112",
         "checkpoint": PROJECT_ROOT / "models" / "112_maps_flagship_cross_attn" / "weights" / "model112_40X_best.pt",
@@ -384,7 +404,7 @@ def get_model(model_name: str):
     ckpt_path = meta["checkpoint"]
     outlier_gate = None
 
-    if meta["id"] == "112":
+    if meta["id"] in ("122", "112"):
         from model112_architecture import Model112_MAPSFlagshipNet
         from model110_architecture import OutlierRadiusGate512
         ckpt = torch.load(ckpt_path, map_location=dev, weights_only=False)
@@ -536,7 +556,7 @@ if image_to_process is not None:
             ood_info = None
             with torch.no_grad():
                 with torch.amp.autocast("cuda" if dev.type == "cuda" else "cpu"):
-                    if model_meta["id"] in ("112", "111", "110"):
+                    if model_meta["id"] in ("122", "112", "111", "110"):
                         logits, z_cluster, dists, _ = model(crops_16, t_512)
                         probs_cls = F.softmax(logits.float(), dim=-1)
                         dists_per_cls = dists.float().view(1, 7, -1).min(dim=-1).values

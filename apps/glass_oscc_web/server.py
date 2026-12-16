@@ -228,6 +228,34 @@ _CLASS_INFO = {
 }
 
 MODELS_CATALOG = {
+    "122_40x": {
+        "key": "122_40x",
+        "id": "122",
+        "name": "Model 122 · MAPS-Flagship 3-Split (40X · Locked Test)",
+        "badge": "3-SPLIT TEST 40X",
+        "paradigm": "Bidirectional Cross-Attention + TokenFiLM + ArcFace + 512-D (80/10/10 Locked Test)",
+        "checkpoint": PROJECT_ROOT / "models" / "122_maps_flagship_3split" / "weights" / "model122_40X_best.pt",
+        "metrics_json": PROJECT_ROOT / "models" / "122_maps_flagship_3split" / "model122_40X_metrics.json",
+        "classes": _CLASSES_7,
+        "acc": "92.62% Test",
+        "f1": "0.8441",
+        "zoom": "40X High-Power (3-Split)",
+        "zoom_tag": "40X",
+    },
+    "122_20x": {
+        "key": "122_20x",
+        "id": "122",
+        "name": "Model 122 · MAPS-Flagship 3-Split (20X · Locked Test)",
+        "badge": "3-SPLIT TEST 20X",
+        "paradigm": "Bidirectional Cross-Attention + TokenFiLM + ArcFace + 512-D (80/10/10 Locked Test)",
+        "checkpoint": PROJECT_ROOT / "models" / "122_maps_flagship_3split" / "weights" / "model122_20X_best.pt",
+        "metrics_json": PROJECT_ROOT / "models" / "122_maps_flagship_3split" / "model122_20X_metrics.json",
+        "classes": _CLASSES_7,
+        "acc": "88.79% Test",
+        "f1": "0.7778",
+        "zoom": "20X WSI (3-Split)",
+        "zoom_tag": "20X",
+    },
     "112_40x": {
         "key": "112_40x",
         "id": "112",
@@ -376,7 +404,7 @@ def get_model_sync(model_key: str):
     _unload_current_model()
     outlier_gate = None
 
-    if meta["id"] == "112":
+    if meta["id"] in ("122", "112"):
         from model112_architecture import Model112_MAPSFlagshipNet
         from model110_architecture import OutlierRadiusGate512
         ckpt = torch.load(str(ckpt_path), map_location=_DEVICE, weights_only=False)
@@ -442,6 +470,8 @@ def get_model_sync(model_key: str):
         model.load_state_dict(clean_dict, strict=False)
 
     model.eval()
+    for p in model.parameters():
+        p.requires_grad_(False)
     _LOADED_MODEL["key"] = model_key
     _LOADED_MODEL["model"] = model
     _LOADED_MODEL["outlier_gate"] = outlier_gate
@@ -572,14 +602,14 @@ def _infer_single_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: st
 
     with torch.no_grad():
         with torch.amp.autocast("cuda" if _DEVICE.type == "cuda" else "cpu"):
-            if meta["id"] in ("112", "111", "110"):
+            if meta["id"] in ("122", "112", "111", "110"):
                 logits, z_cluster, dists, aux = model(crops_16, batch_512)
                 probs_cls = F.softmax(logits.float(), dim=-1)
                 dists_per_cls = dists.float().view(1, len(meta["classes"]), -1).min(dim=-1).values
                 probs_proto = F.softmax(-dists_per_cls / 0.25, dim=-1)
                 probs = (0.7 * probs_cls + 0.3 * probs_proto).squeeze(0).cpu().numpy()
 
-                if meta["id"] in ("112", "111") and aux is not None:
+                if meta["id"] in ("122", "112", "111") and aux is not None:
                     tw = aux.float().squeeze(0).cpu().numpy()
                     if tw.size == 16:
                         spatial_weights = tw.tolist()
@@ -727,7 +757,7 @@ def _infer_wsi_grid_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: 
     protos_norm = None
     proto_map = None
     with torch.no_grad():
-        if meta["id"] in ("112", "111", "110") and outlier_gate is not None:
+        if meta["id"] in ("122", "112", "111", "110") and outlier_gate is not None:
             protos_norm = F.normalize(model.prototypes.detach().float(), p=2, dim=-1).cpu().numpy()
             proto_map = model.proto_class_map.detach().cpu().numpy()
 
@@ -737,7 +767,7 @@ def _infer_wsi_grid_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: 
             b_16 = torch.stack([make_16_crops(x[1]) for x in chunk], dim=0).to(_DEVICE)
 
             with torch.amp.autocast("cuda" if _DEVICE.type == "cuda" else "cpu"):
-                if meta["id"] in ("112", "111", "110"):
+                if meta["id"] in ("122", "112", "111", "110"):
                     logits, z_cluster, dists, _ = model(b_16, b_512)
                     probs_cls = F.softmax(logits.float(), dim=-1)
                     dists_per_cls = dists.float().view(len(chunk), len(meta["classes"]), -1).min(dim=-1).values
