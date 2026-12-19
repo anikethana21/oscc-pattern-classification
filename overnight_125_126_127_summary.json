@@ -1,0 +1,44 @@
+{
+  "completed_at": "2026-12-19T14:51:42.553076",
+  "total_elapsed_min": 906.39,
+  "stages": [
+    {
+      "stage": "Model_125_40X",
+      "status": "done",
+      "returncode": 0,
+      "elapsed_min": 140.18
+    },
+    {
+      "stage": "Model_125_20X",
+      "status": "done",
+      "returncode": 0,
+      "elapsed_min": 119.31
+    },
+    {
+      "stage": "Model_126_40X",
+      "status": "done",
+      "returncode": 0,
+      "elapsed_min": 196.17
+    },
+    {
+      "stage": "Model_126_20X",
+      "status": "failed",
+      "returncode": 3221226505,
+      "elapsed_min": 111.02
+    },
+    {
+      "stage": "Model_127_40X",
+      "status": "done",
+      "returncode": 0,
+      "elapsed_min": 198.2
+    },
+    {
+      "stage": "Model_127_20X",
+      "status": "done",
+      "returncode": 0,
+      "elapsed_min": 141.46
+    }
+  ],
+  "docx_returncode": 0,
+  "log_file": "D:\\Project\\overnight_125_126_127.log"
+}

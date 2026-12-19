@@ -578,6 +578,24 @@
 
     const sumWrap = $("wsi-summary-bars");
     sumWrap.innerHTML = "";
+    if (data.clinical_staging) {
+      const cs = data.clinical_staging;
+      const stageCard = document.createElement("div");
+      stageCard.className = "prob-item";
+      stageCard.style.cssText = "display:block;padding:10px 12px;margin-bottom:10px;border-radius:10px;background:rgba(15,23,42,0.55);border:1px solid rgba(56,189,248,0.22);";
+      stageCard.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <strong style="color:${cs.slide_color};font-size:0.95rem;">Clinical Decision: ${cs.clinical_stage}</strong>
+          <span class="muted" style="font-size:0.8rem;">S_invasive = ${cs.S_invasive}</span>
+        </div>
+        <div class="muted" style="font-size:0.82rem;line-height:1.4;">
+          Cohesive (P_C): <strong>${cs.P_C}%</strong> &nbsp;·&nbsp;
+          Non-Cohesive (P_NC): <strong>${cs.P_NC}%</strong> &nbsp;·&nbsp;
+          Dispersed (P_D): <strong>${cs.P_D}%</strong>
+        </div>
+      `;
+      sumWrap.appendChild(stageCard);
+    }
     data.summary.forEach((s) => {
       const row = document.createElement("div");
       row.className = "prob-item";

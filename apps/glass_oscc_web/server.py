@@ -38,6 +38,9 @@ if not PROJECT_ROOT.exists():
 
 for p in [
     PROJECT_ROOT,
+    PROJECT_ROOT / "pipelines",
+    PROJECT_ROOT / "models" / "128_dual_scale_token_film",
+    PROJECT_ROOT / "models" / "125_127_tri_branch_no_sphere",
     PROJECT_ROOT / "models" / "112_maps_flagship_cross_attn",
     PROJECT_ROOT / "models" / "111_cross_attention_cluster_classifier",
     PROJECT_ROOT / "models" / "110_unified_cluster_classifier",
@@ -48,6 +51,7 @@ for p in [
     sys.path.insert(0, str(p))
 
 from transformers import AutoModel
+from wsi_clinical_staging import compute_wsi_clinical_staging
 
 IMAGENET_MEAN = [0.485, 0.456, 0.406]
 IMAGENET_STD = [0.229, 0.224, 0.225]
@@ -228,6 +232,62 @@ _CLASS_INFO = {
 }
 
 MODELS_CATALOG = {
+    "128_dual": {
+        "key": "128_dual",
+        "id": "128",
+        "name": "Model 128 · Dual-Scale TokenFiLM + 14 Prototypes (20X↔40X)",
+        "badge": "DUAL-SCALE 66-TOK",
+        "paradigm": "20X↔40X Tri-Branch (17→33→66 Tokens) + TokenFiLM + 14 Prototypes + Fusion + OOD",
+        "checkpoint": PROJECT_ROOT / "models" / "128_dual_scale_token_film" / "outputs_model128_DUAL" / "weights" / "model128_DUAL_best.pt",
+        "metrics_json": PROJECT_ROOT / "models" / "128_dual_scale_token_film" / "outputs_model128_DUAL" / "model128_DUAL_metrics.json",
+        "classes": _CLASSES_7,
+        "acc": "Pending / Auto",
+        "f1": "Pending",
+        "zoom": "Dual-Scale (20X↔40X)",
+        "zoom_tag": "40X",
+    },
+    "127_40x": {
+        "key": "127_40x",
+        "id": "127",
+        "name": "Model 127 · Dual-Scale 1×20X↔4×40X (40X · No Sphere)",
+        "badge": "DUAL-SCALE 1:4",
+        "paradigm": "Parallel 20X Overview ↔ 4×40X Quadrants Cross-Attn + Scale Gate (No Hypersphere)",
+        "checkpoint": PROJECT_ROOT / "models" / "125_127_tri_branch_no_sphere" / "outputs_model127_40X" / "weights" / "model127_40X_best.pt",
+        "metrics_json": PROJECT_ROOT / "models" / "125_127_tri_branch_no_sphere" / "outputs_model127_40X" / "model127_40X_metrics.json",
+        "classes": _CLASSES_7,
+        "acc": "Pending / Auto",
+        "f1": "Pending",
+        "zoom": "40X Dual-Scale",
+        "zoom_tag": "40X",
+    },
+    "126_40x": {
+        "key": "126_40x",
+        "id": "126",
+        "name": "Model 126 · 1:1 Balanced + Heavy Aug + Latent SMOTE (40X)",
+        "badge": "1:1 + SMOTE 40X",
+        "paradigm": "Tri-Branch Cross-Attn + Gate + 1:1 Balance + Latent SMOTE (No Hypersphere)",
+        "checkpoint": PROJECT_ROOT / "models" / "125_127_tri_branch_no_sphere" / "outputs_model126_40X" / "weights" / "model126_40X_best.pt",
+        "metrics_json": PROJECT_ROOT / "models" / "125_127_tri_branch_no_sphere" / "outputs_model126_40X" / "model126_40X_metrics.json",
+        "classes": _CLASSES_7,
+        "acc": "Pending / Auto",
+        "f1": "Pending",
+        "zoom": "40X High-Power",
+        "zoom_tag": "40X",
+    },
+    "125_40x": {
+        "key": "125_40x",
+        "id": "125",
+        "name": "Model 125 · Tri-Branch Cross-Attn + Gate (40X · No Sphere)",
+        "badge": "X-ATTN BASE 40X",
+        "paradigm": "Tri-Branch Cross-Attn + Dynamic Softmax Gate (80/10/10 Locked Test)",
+        "checkpoint": PROJECT_ROOT / "models" / "125_127_tri_branch_no_sphere" / "outputs_model125_40X" / "weights" / "model125_40X_best.pt",
+        "metrics_json": PROJECT_ROOT / "models" / "125_127_tri_branch_no_sphere" / "outputs_model125_40X" / "model125_40X_metrics.json",
+        "classes": _CLASSES_7,
+        "acc": "Pending / Auto",
+        "f1": "Pending",
+        "zoom": "40X High-Power",
+        "zoom_tag": "40X",
+    },
     "122_40x": {
         "key": "122_40x",
         "id": "122",
@@ -404,7 +464,37 @@ def get_model_sync(model_key: str):
     _unload_current_model()
     outlier_gate = None
 
-    if meta["id"] in ("122", "112"):
+    if meta["id"] == "128":
+        from model128_architecture import Model128_DualScaleTokenFiLMNet
+        ckpt = torch.load(str(ckpt_path), map_location=_DEVICE, weights_only=False)
+        model = Model128_DualScaleTokenFiLMNet(
+            num_classes=len(meta["classes"]),
+            prototypes_per_class=2,
+            embed_dim=512,
+            num_heads=8,
+            unfreeze_blocks=4,
+            device=_DEVICE,
+        ).to(_DEVICE)
+        sd = ckpt.get("state_dict", ckpt.get("model_state_dict", ckpt))
+        model.load_state_dict({k.replace("module.", ""): v for k, v in sd.items()}, strict=False)
+        outlier_gate = float(ckpt.get("ood_threshold", 5.0))
+    elif meta["id"] in ("125", "126", "127"):
+        from architectures_125_127 import (
+            Model125_TriBranchCrossAttnNet,
+            Model127_DualScale20x40xCrossAttnNet,
+        )
+        ckpt = torch.load(str(ckpt_path), map_location=_DEVICE, weights_only=False)
+        if meta["id"] == "127":
+            model = Model127_DualScale20x40xCrossAttnNet(
+                num_classes=len(meta["classes"]), embed_dim=512, num_heads=8, unfreeze_blocks=4, device=_DEVICE
+            ).to(_DEVICE)
+        else:
+            model = Model125_TriBranchCrossAttnNet(
+                num_classes=len(meta["classes"]), embed_dim=512, num_heads=8, unfreeze_blocks=4, device=_DEVICE
+            ).to(_DEVICE)
+        sd = ckpt.get("state_dict", ckpt.get("model_state_dict", ckpt))
+        model.load_state_dict({k.replace("module.", ""): v for k, v in sd.items()}, strict=False)
+    elif meta["id"] in ("122", "112"):
         from model112_architecture import Model112_MAPSFlagshipNet
         from model110_architecture import OutlierRadiusGate512
         ckpt = torch.load(str(ckpt_path), map_location=_DEVICE, weights_only=False)
@@ -602,7 +692,50 @@ def _infer_single_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: st
 
     with torch.no_grad():
         with torch.amp.autocast("cuda" if _DEVICE.type == "cuda" else "cpu"):
-            if meta["id"] in ("122", "112", "111", "110"):
+            if meta["id"] == "128":
+                t_1024 = _TRANSFORM(img.resize((1024, 1024), Image.Resampling.BILINEAR)).unsqueeze(0).to(_DEVICE)
+                img_20x_512 = F.interpolate(t_1024, size=(512, 512), mode="bilinear", align_corners=False)
+                crops_20x_16 = make_16_crops(img_20x_512.squeeze(0)).unsqueeze(0)
+                img_40x_512 = t_1024[:, :, 256:768, 256:768]
+                crops_40x_16 = make_16_crops(img_40x_512.squeeze(0)).unsqueeze(0)
+                logits, emb_512, dists, _ = model(img_20x_512, crops_20x_16, img_40x_512, crops_40x_16)
+                fused_p, _, _ = model.compute_fused_probs(logits, dists, cls_weight=0.70)
+                probs = fused_p.squeeze(0).cpu().numpy()
+                min_d_val = float(dists.min(dim=1).values.item())
+                closest_p = int(dists.argmin(dim=1).item())
+                closest_c = meta["classes"][int(model.proto_class_map[closest_p].item())]
+                r_thresh = float(outlier_gate) if isinstance(outlier_gate, (int, float)) else 5.0
+                ood_info = {
+                    "is_outlier": bool(min_d_val > r_thresh),
+                    "closest_class": closest_c,
+                    "closest_label": _CLASS_INFO.get(closest_c, {}).get("label", closest_c),
+                    "min_dist": round(min_d_val, 4),
+                    "cluster_radius": round(r_thresh, 4),
+                    "ratio_pct": round(min(150.0, (min_d_val / max(r_thresh, 1e-6)) * 100.0), 1),
+                }
+            elif meta["id"] == "127":
+                from train_suite_125_127 import make_40x_quad_16_crops
+                t_1024 = _TRANSFORM(img.resize((1024, 1024), Image.Resampling.BILINEAR)).unsqueeze(0).to(_DEVICE)
+                img_20x_512 = F.interpolate(t_1024, size=(512, 512), mode="bilinear", align_corners=False)
+                crops_20x_16 = make_16_crops(img_20x_512.squeeze(0)).unsqueeze(0)
+                crops_40x_16 = make_40x_quad_16_crops(t_1024)
+                logits, scale_w, _, _ = model(crops_20x_16, img_20x_512, crops_40x_16, t_1024)
+                probs = F.softmax(logits.float(), dim=-1).squeeze(0).cpu().numpy()
+            elif meta["id"] in ("125", "126"):
+                logits, _, gate_w, tw = model(crops_16, batch_512, labels=None, use_latent_smote=False)
+                probs = F.softmax(logits.float(), dim=-1).squeeze(0).cpu().numpy()
+                bw = gate_w.float().squeeze(0).cpu().numpy()
+                if bw.size == 3:
+                    branch_weights = {
+                        "frozen_vit": round(float(bw[0]) * 100.0, 2),
+                        "tuned_vit": round(float(bw[1]) * 100.0, 2),
+                        "tile_cnn": round(float(bw[2]) * 100.0, 2),
+                    }
+                if tw is not None:
+                    tw_np = tw.float().squeeze(0).cpu().numpy()
+                    if tw_np.size == 16:
+                        spatial_weights = tw_np.tolist()
+            elif meta["id"] in ("122", "112", "111", "110"):
                 logits, z_cluster, dists, aux = model(crops_16, batch_512)
                 probs_cls = F.softmax(logits.float(), dim=-1)
                 dists_per_cls = dists.float().view(1, len(meta["classes"]), -1).min(dim=-1).values
@@ -767,7 +900,26 @@ def _infer_wsi_grid_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: 
             b_16 = torch.stack([make_16_crops(x[1]) for x in chunk], dim=0).to(_DEVICE)
 
             with torch.amp.autocast("cuda" if _DEVICE.type == "cuda" else "cpu"):
-                if meta["id"] in ("122", "112", "111", "110"):
+                if meta["id"] == "128":
+                    b_20x_512 = b_512
+                    b_20x_16 = b_16
+                    b_40x_512 = b_512
+                    b_40x_16 = b_16
+                    logits, emb_512, dists, _ = model(b_20x_512, b_20x_16, b_40x_512, b_40x_16)
+                    fused_p, _, _ = model.compute_fused_probs(logits, dists, cls_weight=0.70)
+                    probs_np = fused_p.cpu().numpy()
+                    z_np = dists.min(dim=1).values.cpu().numpy()
+                elif meta["id"] == "127":
+                    from train_suite_125_127 import make_40x_quad_16_crops
+                    b_1024 = F.interpolate(b_512, size=(1024, 1024), mode="bilinear", align_corners=False)
+                    logits, _, _, _ = model(b_16, b_512, make_40x_quad_16_crops(b_1024), b_1024)
+                    probs_np = F.softmax(logits.float(), dim=-1).cpu().numpy()
+                    z_np = None
+                elif meta["id"] in ("125", "126"):
+                    logits, _, _, _ = model(b_16, b_512, labels=None, use_latent_smote=False)
+                    probs_np = F.softmax(logits.float(), dim=-1).cpu().numpy()
+                    z_np = None
+                elif meta["id"] in ("122", "112", "111", "110"):
                     logits, z_cluster, dists, _ = model(b_16, b_512)
                     probs_cls = F.softmax(logits.float(), dim=-1)
                     dists_per_cls = dists.float().view(len(chunk), len(meta["classes"]), -1).min(dim=-1).values
@@ -794,11 +946,17 @@ def _infer_wsi_grid_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: 
                 cinfo = _CLASS_INFO.get(cls_name, {"label": cls_name, "short": cls_name, "color": "#38bdf8", "risk_level": "neutral"})
                 ood_flag = False
                 ood_dist = None
-                if outlier_gate is not None and z_np is not None:
+                if meta["id"] == "128" and z_np is not None:
+                    d_val = float(z_np[bi])
+                    r_th = float(outlier_gate) if isinstance(outlier_gate, (int, float)) else 5.0
+                    ood_flag = bool(d_val > r_th)
+                    ood_dist = round(d_val, 3)
+                elif outlier_gate is not None and z_np is not None:
                     ood_res = outlier_gate.evaluate(z_np[bi], protos_norm, proto_map, meta["classes"])
                     ood_flag = bool(ood_res["is_outlier"])
                     ood_dist = round(float(ood_res["min_dist"]), 3)
 
+                probs_map = {meta["classes"][k]: float(p_vec[k]) for k in range(len(meta["classes"]))}
                 top3 = sorted(
                     [{"cls": meta["classes"][k], "short": _CLASS_INFO.get(meta["classes"][k], {}).get("short", meta["classes"][k]), "prob": round(float(p_vec[k]) * 100.0, 1)} for k in range(len(meta["classes"]))],
                     key=lambda item: item["prob"],
@@ -814,6 +972,7 @@ def _infer_wsi_grid_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: 
                     "confidence": round(float(p_vec[p_idx]) * 100.0, 1),
                     "is_outlier": ood_flag,
                     "min_dist": ood_dist,
+                    "probs_map": probs_map,
                     "top3": top3,
                 })
 
@@ -852,19 +1011,10 @@ def _infer_wsi_grid_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: 
             "pct": round(100.0 * counts[cls_name] / max(total_tiles, 1), 1),
         })
 
-    # Slide-level clinical risk call
-    tissue_tiles = max(1, total_tiles - counts.get("blank", 0))
-    high_risk_cnt = counts.get("dispersive", 0) + counts.get("noncohesive", 0)
-    mod_risk_cnt = counts.get("cohesive", 0) + counts.get("dysplasia", 0)
-    if counts.get("dispersive", 0) >= 1 or high_risk_cnt / tissue_tiles >= 0.12:
-        slide_verdict = "HIGH-RISK INVASIVE OSCC DETECTED"
-        slide_color = "#ff3b6b"
-    elif mod_risk_cnt / tissue_tiles >= 0.15:
-        slide_verdict = "MODERATE / PRE-MALIGNANT OR COHESIVE INVOLVEMENT"
-        slide_color = "#f59e0b"
-    else:
-        slide_verdict = "PREDOMINANTLY BENIGN / STROMAL TISSUE"
-        slide_color = "#10d9a0"
+    # Slide-level clinical staging (S_invasive = S_C + S_NC + S_D -> Stage 1 / 2 / 3 / Precancerous / Normal)
+    clinical = compute_wsi_clinical_staging(tiles_meta)
+    slide_verdict = clinical["slide_verdict"]
+    slide_color = clinical["slide_color"]
 
     return {
         "model": {"key": meta["key"], "name": meta["name"], "zoom": meta["zoom"]},
@@ -877,6 +1027,7 @@ def _infer_wsi_grid_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: 
         "preview_url": pil_to_jpeg_data_url(img, max_dim=1080, quality=92),
         "slide_verdict": slide_verdict,
         "slide_color": slide_color,
+        "clinical_staging": clinical,
         "summary": summary,
         "tiles": tiles_meta,
     }
@@ -923,14 +1074,26 @@ async def index(request):
 async def api_status(request):
     models_out = []
     for k, m in MODELS_CATALOG.items():
+        acc_str = m["acc"]
+        f1_str = m["f1"]
+        m_json = m.get("metrics_json")
+        if m_json and Path(m_json).exists():
+            try:
+                with open(m_json, "r", encoding="utf-8") as mf:
+                    mj = json.load(mf)
+                if not mj.get("dry_run", False) and "test_metrics" in mj:
+                    acc_str = f"{mj['test_metrics']['accuracy']*100:.2f}% Test"
+                    f1_str = f"{mj['test_metrics']['macro_f1']:.4f}"
+            except Exception:
+                pass
         models_out.append({
             "key": k,
             "id": m["id"],
             "name": m["name"],
             "badge": m["badge"],
             "paradigm": m["paradigm"],
-            "acc": m["acc"],
-            "f1": m["f1"],
+            "acc": acc_str,
+            "f1": f1_str,
             "zoom": m["zoom"],
             "zoom_tag": m["zoom_tag"],
             "num_classes": len(m["classes"]),
