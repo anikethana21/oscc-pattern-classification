@@ -92,8 +92,9 @@ class OSCC128DualScaleDataset(Dataset):
 
     def __getitem__(self, idx):
         row = self.df.iloc[idx]
-        img = Image.open(row["file_path"]).convert("RGB")
-        if self.mode != "train":
+        with Image.open(row["file_path"]) as im:
+            img = im.convert("RGB")
+        if self.mode != "train" or max(img.size) > 1024:
             img = img.resize((1024, 1024), Image.Resampling.BILINEAR)
         t_1024 = self.transform(img)
         return t_1024, torch.tensor(int(row["label"]), dtype=torch.long), row["file_path"], row["class_name"]
@@ -198,7 +199,12 @@ def evaluate_model128(model: Model128_DualScaleTokenFiLMNet, loader: DataLoader,
 def run_training(args):
     set_seed(args.seed)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    manifest_path = Path(args.manifest) if args.manifest else Path(r"E:\OSCC_Dataset\manifest_40X_122_3split.csv")
+    tag = args.save_tag.upper()
+    if args.manifest:
+        manifest_path = Path(args.manifest)
+    else:
+        m_name = "manifest_20X_122_3split.csv" if tag == "20X" else "manifest_40X_122_3split.csv"
+        manifest_path = Path(rf"E:\OSCC_Dataset\{m_name}")
     if not manifest_path.exists():
         raise FileNotFoundError(f"Manifest not found: {manifest_path}")
 
@@ -207,18 +213,21 @@ def run_training(args):
     val_df = df[df["split"] == "val"].copy()
     test_df = df[df["split"] == "test"].copy()
 
-    out_dir = M128_DIR / "outputs_model128_DUAL"
+    suffix = "20X" if tag == "20X" else "DUAL"
+    out_dir = M128_DIR / (f"_dryrun_model128_{suffix}" if args.dry_run else f"outputs_model128_{suffix}")
     weights_dir = out_dir / "weights"
     out_dir.mkdir(parents=True, exist_ok=True)
     weights_dir.mkdir(parents=True, exist_ok=True)
 
     print("=" * 74)
-    print(f"MODEL 128 [DUAL-SCALE 20X<->40X + TokenFiLM + 14 Prototypes + OOD]")
+    print(f"MODEL 128 [{suffix} | 20X<->40X + TokenFiLM + 14 Prototypes + OOD]")
     print(f"Device={device} | BS={args.batch_size} | GradAccum={args.grad_accum} | DryRun={args.dry_run}")
     print(f"Manifest: {manifest_path} (Train={len(train_df)}, Val={len(val_df)}, Test={len(test_df)})")
     print("=" * 74)
 
     if device.type == "cuda":
+        torch.backends.cuda.matmul.allow_tf32 = True
+        torch.backends.cudnn.benchmark = True
         torch.cuda.reset_peak_memory_stats(device)
 
     model = Model128_DualScaleTokenFiLMNet(
@@ -253,20 +262,21 @@ def run_training(args):
     scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode="max", factor=0.5, patience=2, min_lr=1e-6)
     scaler = torch.amp.GradScaler("cuda", enabled=(device.type == "cuda"))
 
+    dl_kwargs = {"prefetch_factor": args.prefetch_factor} if args.workers > 0 else {}
     val_ds = OSCC128DualScaleDataset(val_df, mode="val")
     test_ds = OSCC128DualScaleDataset(test_df, mode="test")
     val_loader = DataLoader(
         val_ds, batch_size=args.batch_size, shuffle=False,
-        num_workers=args.workers, pin_memory=(device.type == "cuda"), persistent_workers=(args.workers > 0)
+        num_workers=args.workers, pin_memory=(device.type == "cuda"), persistent_workers=False, **dl_kwargs
     )
     test_loader = DataLoader(
         test_ds, batch_size=args.batch_size, shuffle=False,
-        num_workers=args.workers, pin_memory=(device.type == "cuda"), persistent_workers=(args.workers > 0)
+        num_workers=args.workers, pin_memory=(device.type == "cuda"), persistent_workers=False, **dl_kwargs
     )
 
     best_score = -1.0
     best_epoch = 0
-    best_ckpt = weights_dir / "model128_DUAL_best.pt"
+    best_ckpt = weights_dir / f"model128_{suffix}_best.pt"
     best_ood_thresh = None
     no_improve = 0
     history = []
@@ -276,19 +286,22 @@ def run_training(args):
 
     for epoch in range(1, max_epochs + 1):
         t0 = time.time()
-        epoch_df = sample_balanced_epoch_df(train_df, "40X", "125", epoch, seed=args.seed)
+        epoch_df = sample_balanced_epoch_df(train_df, "20X" if tag == "20X" else "40X", "125", epoch, seed=args.seed)
         train_ds = OSCC128DualScaleDataset(epoch_df, mode="train")
         train_loader = DataLoader(
             train_ds, batch_size=args.batch_size, shuffle=True,
-            num_workers=args.workers, pin_memory=(device.type == "cuda"), drop_last=(not args.dry_run)
+            num_workers=args.workers, pin_memory=(device.type == "cuda"), drop_last=(not args.dry_run), **dl_kwargs
         )
 
         model.train()
         optimizer.zero_grad(set_to_none=True)
         run_loss = 0.0
         n_steps = 0
+        tr_correct = 0
+        tr_cls_correct = 0
+        tr_total = 0
 
-        pbar = tqdm(train_loader, desc=f"Epoch {epoch}/{max_epochs} [M128 Train]")
+        pbar = tqdm(train_loader, desc=f"Epoch {epoch}/{max_epochs} [M128 {suffix} Train]")
         for step, (t_1024, labels, _, _) in enumerate(pbar):
             if max_batches is not None and step >= max_batches:
                 break
@@ -301,6 +314,12 @@ def run_training(args):
                 loss, _, _ = criterion(logits, dists, labels, model.proto_class_map)
                 scaled_loss = loss / args.grad_accum
 
+            with torch.no_grad():
+                fused_p, cls_p, _ = model.compute_fused_probs(logits, dists, cls_weight=0.70)
+                tr_correct += int((fused_p.argmax(dim=1) == labels).sum().item())
+                tr_cls_correct += int((cls_p.argmax(dim=1) == labels).sum().item())
+                tr_total += int(labels.size(0))
+
             scaler.scale(scaled_loss).backward()
             if (step + 1) % args.grad_accum == 0 or (max_batches is not None and step + 1 == max_batches) or (step + 1 == len(train_loader)):
                 scaler.unscale_(optimizer)
@@ -311,9 +330,11 @@ def run_training(args):
 
             run_loss += float(loss.item())
             n_steps += 1
-            pbar.set_postfix({"loss": f"{run_loss / n_steps:.4f}"})
+            pbar.set_postfix({"loss": f"{run_loss / n_steps:.4f}", "acc": f"{(tr_correct / max(tr_total, 1))*100:.1f}%"})
 
         train_loss = run_loss / max(n_steps, 1)
+        train_acc = tr_correct / max(tr_total, 1)
+        train_cls_only_acc = tr_cls_correct / max(tr_total, 1)
         val_metrics, val_pred_df, ood_thresh = evaluate_model128(
             model, val_loader, criterion, device, split_name="Val", ood_threshold=None, max_batches=max_batches
         )
@@ -324,6 +345,8 @@ def run_training(args):
         history.append({
             "epoch": epoch,
             "train_loss": round(train_loss, 5),
+            "train_acc": round(train_acc, 5),
+            "train_cls_only_acc": round(train_cls_only_acc, 5),
             "val_loss": round(val_metrics["loss"], 5),
             "val_acc": round(val_metrics["accuracy"], 5),
             "val_cls_only_acc": round(val_metrics["cls_only_acc"], 5),
@@ -333,9 +356,10 @@ def run_training(args):
         })
 
         print(
-            f"[Epoch {epoch}/{max_epochs}] TrainLoss={train_loss:.4f} | ValLoss={val_metrics['loss']:.4f} | "
-            f"FusedValAcc={val_metrics['accuracy']*100:.2f}% (ClsOnly={val_metrics['cls_only_acc']*100:.2f}%) | "
-            f"MacroF1={val_metrics['macro_f1']*100:.2f}% | OOD_R={ood_thresh:.3f} | {elapsed:.1f}s"
+            f"[Epoch {epoch}/{max_epochs}] TrainLoss={train_loss:.4f} | TrainAcc={train_acc*100:.2f}% | "
+            f"ValLoss={val_metrics['loss']:.4f} | FusedValAcc={val_metrics['accuracy']*100:.2f}% "
+            f"(ClsOnly={val_metrics['cls_only_acc']*100:.2f}%) | MacroF1={val_metrics['macro_f1']*100:.2f}% | "
+            f"OOD_R={ood_thresh:.3f} | {elapsed:.1f}s"
         )
 
         if score > best_score:
@@ -351,7 +375,7 @@ def run_training(args):
                 "val_macro_f1": val_metrics["macro_f1"],
                 "state_dict": model.state_dict(),
             }, best_ckpt)
-            val_pred_df.to_csv(out_dir / "val_predictions_128_DUAL.csv", index=False)
+            val_pred_df.to_csv(out_dir / f"val_predictions_128_{suffix}.csv", index=False)
             print(f"  -> Saved best Model 128 checkpoint at epoch {epoch} (Composite={score:.4f})")
         else:
             no_improve += 1
@@ -366,29 +390,29 @@ def run_training(args):
     final_val_metrics, final_val_df, _ = evaluate_model128(
         model, val_loader, criterion, device, split_name="BestVal", ood_threshold=calibrated_r, max_batches=max_batches
     )
-    final_val_df.to_csv(out_dir / "val_predictions_128_DUAL.csv", index=False)
+    final_val_df.to_csv(out_dir / f"val_predictions_128_{suffix}.csv", index=False)
 
     test_metrics, test_pred_df, _ = evaluate_model128(
         model, test_loader, criterion, device, split_name="LockedTest", ood_threshold=calibrated_r, max_batches=max_batches
     )
-    test_pred_df.to_csv(out_dir / "test_predictions_128_DUAL_full_logits_probs.csv", index=False)
+    test_pred_df.to_csv(out_dir / f"test_predictions_128_{suffix}_full_logits_probs.csv", index=False)
 
     save_confusion_matrix_png(
         np.array(test_metrics["confusion_matrix"]),
-        out_dir / "confusion_matrix_model128_DUAL_test.png",
-        f"Model 128 [Dual-Scale 20X<->40X + TokenFiLM + Fusion] Test Acc={test_metrics['accuracy']*100:.2f}%",
+        out_dir / f"confusion_matrix_model128_{suffix}_test.png",
+        f"Model 128 [{suffix} | Dual-Scale 20X<->40X + TokenFiLM] Test Acc={test_metrics['accuracy']*100:.2f}%",
     )
 
     peak_vram_mb = round(torch.cuda.max_memory_allocated(device) / (1024 ** 2), 1) if device.type == "cuda" else 0.0
     print("=" * 74)
-    print(f"FINAL LOCKED TEST | MODEL 128 (Best Epoch {best_epoch})")
+    print(f"FINAL LOCKED TEST | MODEL 128 [{suffix}] (Best Epoch {best_epoch})")
     print(f"Fused Test Acc={test_metrics['accuracy']*100:.2f}% (ClsOnly={test_metrics['cls_only_acc']*100:.2f}%) | "
           f"Macro-F1={test_metrics['macro_f1']*100:.2f}% | OOD Flagged={test_metrics['ood_flagged_pct']}% | Peak VRAM={peak_vram_mb} MB")
     print("=" * 74)
 
     summary_payload = {
         "model_id": "128",
-        "zoom": "DUAL_20X_40X",
+        "zoom": "20X" if tag == "20X" else "DUAL_20X_40X",
         "best_epoch": best_epoch,
         "dry_run": bool(args.dry_run),
         "timestamp": datetime.now().isoformat(),
@@ -414,7 +438,7 @@ def run_training(args):
         "test_metrics": test_metrics,
         "history": history,
     }
-    with open(out_dir / "model128_DUAL_metrics.json", "w", encoding="utf-8") as f:
+    with open(out_dir / f"model128_{suffix}_metrics.json", "w", encoding="utf-8") as f:
         json.dump(summary_payload, f, indent=2)
 
     del model, optimizer, scaler, scheduler
@@ -425,12 +449,14 @@ def run_training(args):
 
 def main():
     parser = argparse.ArgumentParser(description="Offline Trainer for Model 128 Dual-Scale TokenFiLM Architecture")
+    parser.add_argument("--save_tag", type=str, default="20X", choices=["40X", "20X", "DUAL"])
     parser.add_argument("--manifest", type=str, default="")
     parser.add_argument("--epochs", type=int, default=12)
     parser.add_argument("--patience", type=int, default=5)
     parser.add_argument("--batch_size", type=int, default=2)
     parser.add_argument("--grad_accum", type=int, default=4)
-    parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--workers", type=int, default=3)
+    parser.add_argument("--prefetch_factor", type=int, default=2)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()

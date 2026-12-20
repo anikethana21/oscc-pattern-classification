@@ -71,6 +71,8 @@ class Model128_DualScaleTokenFiLMNet(nn.Module):
         self.crop_pos_20x = nn.Parameter(torch.randn(1, 16, embed_dim) * 0.02)
         self.roi_pos_40x = nn.Parameter(torch.randn(1, 1, embed_dim) * 0.02)
         self.crop_pos_40x = nn.Parameter(torch.randn(1, 16, embed_dim) * 0.02)
+        self.null_20x_tokens = nn.Parameter(torch.randn(1, 33, embed_dim) * 0.02)
+        self.null_40x_tokens = nn.Parameter(torch.randn(1, 33, embed_dim) * 0.02)
 
         # Stage 1 & 2: Intra-Magnification Sequential Bidirectional Cross-Attention
         self.xattn_local_oral = BidirectionalCrossAttentionBlock(embed_dim=embed_dim, num_heads=num_heads, dropout=0.15)
@@ -128,18 +130,32 @@ class Model128_DualScaleTokenFiLMNet(nn.Module):
 
     def forward(
         self,
-        img_20x_512: torch.Tensor,
-        crops_20x_16: torch.Tensor,
-        img_40x_512: torch.Tensor,
-        crops_40x_16: torch.Tensor,
+        img_20x_512: torch.Tensor | None,
+        crops_20x_16: torch.Tensor | None,
+        img_40x_512: torch.Tensor | None,
+        crops_40x_16: torch.Tensor | None,
         return_stages: bool = False,
     ):
-        inter_20x, tokens_20x_33 = self._encode_magnification(
-            img_20x_512, crops_20x_16, self.cnn_20x, self.roi_pos_20x, self.crop_pos_20x
-        )
-        inter_40x, tokens_40x_33 = self._encode_magnification(
-            img_40x_512, crops_40x_16, self.cnn_40x, self.roi_pos_40x, self.crop_pos_40x
-        )
+        if img_20x_512 is None and img_40x_512 is None:
+            raise ValueError("At least one magnification stream (20X or 40X) must be provided.")
+
+        batch_n = img_40x_512.size(0) if img_40x_512 is not None else img_20x_512.size(0)
+
+        if img_20x_512 is not None and crops_20x_16 is not None:
+            inter_20x, tokens_20x_33 = self._encode_magnification(
+                img_20x_512, crops_20x_16, self.cnn_20x, self.roi_pos_20x, self.crop_pos_20x
+            )
+        else:
+            inter_20x = None
+            tokens_20x_33 = self.null_20x_tokens.expand(batch_n, -1, -1)
+
+        if img_40x_512 is not None and crops_40x_16 is not None:
+            inter_40x, tokens_40x_33 = self._encode_magnification(
+                img_40x_512, crops_40x_16, self.cnn_40x, self.roi_pos_40x, self.crop_pos_40x
+            )
+        else:
+            inter_40x = None
+            tokens_40x_33 = self.null_40x_tokens.expand(batch_n, -1, -1)
 
         # Cross-magnification interaction -> [B, 66, 512]
         t20_att, t40_att, _, _ = self.xattn_20x_40x(tokens_20x_33, tokens_40x_33)
