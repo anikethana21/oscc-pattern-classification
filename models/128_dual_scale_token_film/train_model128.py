@@ -15,7 +15,7 @@ os.environ.setdefault("MPLBACKEND", "Agg")
 
 import numpy as np
 import pandas as pd
-from PIL import Image
+from PIL import Image, ImageFilter
 from tqdm import tqdm
 
 import torch
@@ -37,27 +37,200 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 M128_DIR = Path(__file__).resolve().parent
-MODELS_ROOT = M128_DIR.parent
-
 sys.path.insert(0, str(M128_DIR))
-sys.path.insert(0, str(MODELS_ROOT / "104.4_tri_branch_wsi_7class"))
-sys.path.insert(0, str(MODELS_ROOT / "110_unified_cluster_classifier"))
-sys.path.insert(0, str(MODELS_ROOT / "125_127_tri_branch_no_sphere"))
 
-from model104_4_architecture import CLASSES_7
-from train_model110 import EPOCH_TARGETS, make_16_crops_batch, RandomD4AndBlur
-from train_suite_125_127 import (
-    IMAGENET_MEAN,
-    IMAGENET_STD,
-    set_seed,
-    compute_full_metrics,
-    save_confusion_matrix_png,
-    sample_balanced_epoch_df,
-)
 from model128_architecture import (
+    CLASSES_7,
     Model128_DualScaleTokenFiLMNet,
     Model128_HybridPrototypeLoss,
 )
+
+IMAGENET_MEAN = [0.485, 0.456, 0.406]
+IMAGENET_STD = [0.229, 0.224, 0.225]
+
+EPOCH_TARGETS = {
+    "20X": {
+        "cohesive": 912,
+        "noncohesive": 383,
+        "dispersive": 315,
+        "dysplasia": 341,
+        "normal": 258,
+        "no_feature": 1800,
+        "blank": 700,
+    },
+    "40X": {
+        "cohesive": 1200,
+        "noncohesive": 460,
+        "dispersive": 588,
+        "dysplasia": 244,
+        "normal": 316,
+        "no_feature": 2000,
+        "blank": 800,
+    },
+}
+
+
+def set_seed(seed: int = 42):
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+
+
+def make_16_crops_batch(img_tensor_512: torch.Tensor) -> torch.Tensor:
+    """Vectorized 4x4 sub-crop extraction on [B, 3, 512, 512] -> [B, 16, 3, 224, 224]."""
+    crops = []
+    for r in range(4):
+        for c in range(4):
+            patch = img_tensor_512[:, :, r * 128:(r + 1) * 128, c * 128:(c + 1) * 128]
+            crops.append(F.interpolate(patch, size=(224, 224), mode="bilinear", align_corners=False))
+    return torch.stack(crops, dim=1)
+
+
+class RandomD4AndBlur:
+    """Applies exact D4 dihedral symmetry + occasional mild optical blur."""
+    def __init__(self, blur_prob: float = 0.15):
+        self.blur_prob = blur_prob
+
+    def __call__(self, img: Image.Image) -> Image.Image:
+        k = random.randint(0, 7)
+        if k == 1:
+            img = img.transpose(Image.Transpose.ROTATE_90)
+        elif k == 2:
+            img = img.transpose(Image.Transpose.ROTATE_180)
+        elif k == 3:
+            img = img.transpose(Image.Transpose.ROTATE_270)
+        elif k == 4:
+            img = img.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+        elif k == 5:
+            img = img.transpose(Image.Transpose.FLIP_TOP_BOTTOM)
+        elif k == 6:
+            img = img.transpose(Image.Transpose.TRANSPOSE)
+        elif k == 7:
+            img = img.transpose(Image.Transpose.TRANSVERSE)
+
+        if random.random() < self.blur_prob:
+            img = img.filter(ImageFilter.GaussianBlur(radius=random.uniform(0.2, 0.9)))
+        return img
+
+
+def sample_balanced_epoch_df(train_df: pd.DataFrame, save_tag: str, model_id: str, epoch: int, seed: int = 42) -> pd.DataFrame:
+    targets = EPOCH_TARGETS.get(save_tag.upper())
+    if targets is None:
+        return train_df.sample(frac=1.0, random_state=seed + epoch).reset_index(drop=True)
+
+    parts = []
+    rng = seed + epoch * 131
+    for cls_idx, cls_name in enumerate(CLASSES_7):
+        sub = train_df[train_df["class_name"] == cls_name]
+        if sub.empty:
+            continue
+        target_n = targets.get(cls_name, len(sub))
+        cls_seed = rng + cls_idx * 97
+        if len(sub) >= target_n:
+            sampled = sub.sample(n=target_n, replace=False, random_state=cls_seed)
+        else:
+            reps = target_n // len(sub)
+            rem = target_n % len(sub)
+            blocks = [sub] * reps
+            if rem > 0:
+                blocks.append(sub.sample(n=rem, replace=False, random_state=cls_seed))
+            sampled = pd.concat(blocks, ignore_index=True)
+        parts.append(sampled)
+
+    out = pd.concat(parts, ignore_index=True)
+    return out.sample(frac=1.0, random_state=rng).reset_index(drop=True)
+
+
+def compute_ece_15(probs: np.ndarray, labels: np.ndarray, n_bins: int = 15) -> float:
+    confidences = probs.max(axis=1)
+    preds = probs.argmax(axis=1)
+    accs = (preds == labels).astype(np.float64)
+    bin_bounds = np.linspace(0.0, 1.0, n_bins + 1)
+    ece = 0.0
+    n = len(labels)
+    for lo, hi in zip(bin_bounds[:-1], bin_bounds[1:]):
+        mask = (confidences > lo) & (confidences <= hi) if lo > 0 else (confidences >= lo) & (confidences <= hi)
+        if mask.any():
+            ece += (mask.sum() / n) * abs(accs[mask].mean() - confidences[mask].mean())
+    return float(ece)
+
+
+def compute_full_metrics(labels: np.ndarray, logits: np.ndarray, probs: np.ndarray, gate_weights: np.ndarray) -> dict:
+    preds = probs.argmax(axis=1)
+    acc = float(accuracy_score(labels, preds))
+    macro_f1 = float(f1_score(labels, preds, average="macro", zero_division=0))
+    weighted_f1 = float(f1_score(labels, preds, average="weighted", zero_division=0))
+    cm = confusion_matrix(labels, preds, labels=list(range(len(CLASSES_7))))
+    cls_rep = classification_report(
+        labels, preds, labels=list(range(len(CLASSES_7))), target_names=CLASSES_7, output_dict=True, zero_division=0
+    )
+
+    spec_list = []
+    total = cm.sum()
+    for i in range(len(CLASSES_7)):
+        tp = cm[i, i]
+        fp = cm[:, i].sum() - tp
+        fn = cm[i, :].sum() - tp
+        tn = total - tp - fp - fn
+        denom = tn + fp
+        spec_list.append(float(tn / denom) if denom > 0 else 0.0)
+    macro_spec = float(np.mean(spec_list))
+
+    macro_roc_auc = None
+    macro_pr_auc = None
+    try:
+        if len(np.unique(labels)) == len(CLASSES_7):
+            macro_roc_auc = float(roc_auc_score(labels, probs, multi_class="ovr", average="macro"))
+            macro_pr_auc = float(np.mean([
+                float(average_precision_score((labels == i).astype(np.int32), probs[:, i]))
+                for i in range(len(CLASSES_7))
+            ]))
+    except Exception:
+        pass
+
+    mean_gates = gate_weights.mean(axis=0).tolist() if len(gate_weights) > 0 else []
+    return {
+        "accuracy": acc,
+        "macro_f1": macro_f1,
+        "weighted_f1": weighted_f1,
+        "macro_roc_auc": macro_roc_auc,
+        "macro_pr_auc": macro_pr_auc,
+        "macro_specificity": macro_spec,
+        "ece_15": compute_ece_15(probs, labels, n_bins=15),
+        "mean_gate_weights": [round(float(x), 4) for x in mean_gates],
+        "confusion_matrix": cm.tolist(),
+        "classification_report": cls_rep,
+    }
+
+
+def save_confusion_matrix_png(cm: np.ndarray, out_png: Path, title: str):
+    fig, ax = plt.subplots(figsize=(8.6, 7.2), dpi=180)
+    row_sums = cm.sum(axis=1, keepdims=True)
+    cm_pct = np.divide(cm.astype(np.float64), np.maximum(row_sums, 1)) * 100.0
+    im = ax.imshow(cm_pct, cmap="Blues", vmin=0.0, vmax=100.0)
+    plt.colorbar(im, ax=ax, fraction=0.046, pad=0.04, label="Row Recall (%)")
+
+    ax.set_xticks(range(len(CLASSES_7)))
+    ax.set_yticks(range(len(CLASSES_7)))
+    ax.set_xticklabels(CLASSES_7, rotation=32, ha="right", fontsize=9)
+    ax.set_yticklabels(CLASSES_7, fontsize=9)
+    ax.set_xlabel("Predicted Class", fontsize=10, fontweight="bold")
+    ax.set_ylabel("True Class", fontsize=10, fontweight="bold")
+    ax.set_title(title, fontsize=11.5, fontweight="bold", pad=12)
+
+    for i in range(len(CLASSES_7)):
+        for j in range(len(CLASSES_7)):
+            val = int(cm[i, j])
+            pct = cm_pct[i, j]
+            color = "white" if pct >= 52.0 else "#0f172a"
+            ax.text(j, i, f"{val}\n({pct:.1f}%)", ha="center", va="center", color=color, fontsize=7.5)
+
+    plt.tight_layout()
+    out_png.parent.mkdir(parents=True, exist_ok=True)
+    plt.savefig(out_png, dpi=180)
+    plt.close(fig)
 
 
 class OSCC128DualScaleDataset(Dataset):

@@ -479,16 +479,19 @@ def get_model_sync(model_key: str):
         model.load_state_dict({k.replace("module.", ""): v for k, v in sd.items()}, strict=False)
         outlier_gate = float(ckpt.get("ood_threshold", 5.0))
     elif meta["id"] in ("125", "126", "127"):
-        from architectures_125_127 import (
-            Model125_TriBranchCrossAttnNet,
-            Model127_DualScale20x40xCrossAttnNet,
-        )
         ckpt = torch.load(str(ckpt_path), map_location=_DEVICE, weights_only=False)
         if meta["id"] == "127":
+            from model127_architecture import Model127_DualScale20x40xCrossAttnNet
             model = Model127_DualScale20x40xCrossAttnNet(
                 num_classes=len(meta["classes"]), embed_dim=512, num_heads=8, unfreeze_blocks=4, device=_DEVICE
             ).to(_DEVICE)
+        elif meta["id"] == "126":
+            from model126_architecture import Model126_TriBranchCrossAttnNet
+            model = Model126_TriBranchCrossAttnNet(
+                num_classes=len(meta["classes"]), embed_dim=512, num_heads=8, unfreeze_blocks=4, device=_DEVICE
+            ).to(_DEVICE)
         else:
+            from model125_architecture import Model125_TriBranchCrossAttnNet
             model = Model125_TriBranchCrossAttnNet(
                 num_classes=len(meta["classes"]), embed_dim=512, num_heads=8, unfreeze_blocks=4, device=_DEVICE
             ).to(_DEVICE)
@@ -714,7 +717,7 @@ def _infer_single_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: st
                     "ratio_pct": round(min(150.0, (min_d_val / max(r_thresh, 1e-6)) * 100.0), 1),
                 }
             elif meta["id"] == "127":
-                from train_suite_125_127 import make_40x_quad_16_crops
+                from train_model127 import make_40x_quad_16_crops
                 t_1024 = _TRANSFORM(img.resize((1024, 1024), Image.Resampling.BILINEAR)).unsqueeze(0).to(_DEVICE)
                 img_20x_512 = F.interpolate(t_1024, size=(512, 512), mode="bilinear", align_corners=False)
                 crops_20x_16 = make_16_crops(img_20x_512.squeeze(0)).unsqueeze(0)
@@ -910,7 +913,7 @@ def _infer_wsi_grid_sync(img: Image.Image, orig_w: int, orig_h: int, model_key: 
                     probs_np = fused_p.cpu().numpy()
                     z_np = dists.min(dim=1).values.cpu().numpy()
                 elif meta["id"] == "127":
-                    from train_suite_125_127 import make_40x_quad_16_crops
+                    from train_model127 import make_40x_quad_16_crops
                     b_1024 = F.interpolate(b_512, size=(1024, 1024), mode="bilinear", align_corners=False)
                     logits, _, _, _ = model(b_16, b_512, make_40x_quad_16_crops(b_1024), b_1024)
                     probs_np = F.softmax(logits.float(), dim=-1).cpu().numpy()

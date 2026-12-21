@@ -17,7 +17,12 @@ os.environ.setdefault("PYTHONUNBUFFERED", "1")
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 VENV_PY = Path(r"D:\Project\venv\Scripts\python.exe")
 DOCX_PY = Path(r"C:\Users\anike\anaconda3\python.exe")
-TRAINER = PROJECT_ROOT / "models" / "125_127_tri_branch_no_sphere" / "train_suite_125_127.py"
+SUITE_DIR = PROJECT_ROOT / "models" / "125_127_tri_branch_no_sphere"
+TRAINERS = {
+    "125": SUITE_DIR / "train_model125.py",
+    "126": SUITE_DIR / "train_model126.py",
+    "127": SUITE_DIR / "train_model127.py",
+}
 DOCX_BUILDER = PROJECT_ROOT / "reports" / "docx" / "build_reports_125_126_127_docx.py"
 LOG_FILE = PROJECT_ROOT / "overnight_125_126_127.log"
 SUMMARY_JSON = PROJECT_ROOT / "overnight_125_126_127_summary.json"
@@ -56,7 +61,7 @@ def log_line(msg: str, log_fp):
 
 
 def stage_is_complete(stage: dict) -> bool:
-    out_dir = TRAINER.parent / f"outputs_model{stage['model_id']}_{stage['zoom']}"
+    out_dir = SUITE_DIR / f"outputs_model{stage['model_id']}_{stage['zoom']}"
     mfile = out_dir / f"model{stage['model_id']}_{stage['zoom']}_metrics.json"
     ckpt = out_dir / "weights" / f"model{stage['model_id']}_{stage['zoom']}_best.pt"
     if not (mfile.exists() and ckpt.exists()):
@@ -130,8 +135,7 @@ def main():
             t0 = time.time()
             cmd = [
                 str(VENV_PY),
-                str(TRAINER),
-                "--model_id", st["model_id"],
+                str(TRAINERS[st["model_id"]]),
                 "--save_tag", st["zoom"],
                 "--batch_size", str(st["bs"]),
                 "--grad_accum", str(st["accum"]),
