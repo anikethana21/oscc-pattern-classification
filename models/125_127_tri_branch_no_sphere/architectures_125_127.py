@@ -1,13 +1,14 @@
 r"""
 architectures_125_127.py
 ------------------------
-Architectures for Models 125, 126, and 127 (NO 512-D Hypersphere, NO Prototypes, NO ArcFace).
-Built upon the Model 104.4 Tri-Branch Spine (Frozen Phikon-A + Oral-Tuned Phikon-B + TileCNN)
+Self-contained Architectures for Models 125, 126, and 127
+(NO 512-D Hypersphere, NO Prototypes, NO ArcFace; zero cross-model imports).
+Uses the Tri-Branch Spine (Frozen Phikon-A + Oral-Tuned Phikon-B + TileCNN)
 with Cross-Attention, Dynamic Softmax Gating, and 7-Class Classification MLP.
 
   - Model 125 & Model 126 (`Model125_TriBranchCrossAttnNet`):
       Cross-Attention across Branch A, B, and C over 16 aligned spatial tokens +
-      Model 104.4 Dynamic Branch Gating + 512->256->128->7 MLP Head.
+      Dynamic Branch Gating + 512->256->128->7 MLP Head.
       Supports same-class Feature-Space Latent SMOTE for Model 126.
 
   - Model 127 (`Model127_DualScale20x40xCrossAttnNet`):
@@ -19,30 +20,182 @@ with Cross-Attention, Dynamic Softmax Gating, and 7-Class Classification MLP.
 """
 
 import os
-import sys
-from pathlib import Path
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+from transformers import AutoModel
 
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
-sys.path.insert(0, str(PROJECT_ROOT / "models" / "104.4_tri_branch_wsi_7class"))
-sys.path.insert(0, str(PROJECT_ROOT / "models" / "111_cross_attention_cluster_classifier"))
+CLASSES_7 = [
+    "cohesive",
+    "dysplasia",
+    "noncohesive",
+    "dispersive",
+    "normal",
+    "no_feature",
+    "blank",
+]
 
-from model104_4_architecture import (
-    CLASSES_7,
-    load_phikon_frozen,
-    load_phikon_finetuned,
-    TileCNN,
-    DynamicGatingNetwork,
-    FocalLoss,
-)
-from model111_architecture import (
-    BidirectionalCrossAttentionBlock,
-    AttentionTokenPool,
-)
+
+def _load_phikon_offline_safe():
+    """Loads owkin/phikon strictly offline from local HuggingFace cache when available."""
+    try:
+        return AutoModel.from_pretrained("owkin/phikon", local_files_only=True)
+    except Exception:
+        return AutoModel.from_pretrained("owkin/phikon")
+
+
+def load_phikon_frozen(device: str = "cpu") -> nn.Module:
+    """Branch A: Frozen histological foundation ViT."""
+    model = _load_phikon_offline_safe()
+    for p in model.parameters():
+        p.requires_grad = False
+    return model.to(device)
+
+
+def load_phikon_finetuned(device: str = "cpu", unfreeze_blocks: int = 4) -> nn.Module:
+    """Branch B: Phikon ViT with top-N transformer blocks + layernorm unfrozen."""
+    model = _load_phikon_offline_safe()
+    for p in model.parameters():
+        p.requires_grad = False
+
+    if hasattr(model, "layers"):
+        for block in model.layers[-unfreeze_blocks:]:
+            for p in block.parameters():
+                p.requires_grad = True
+
+    if hasattr(model, "layernorm"):
+        for p in model.layernorm.parameters():
+            p.requires_grad = True
+
+    return model.to(device)
+
+
+class TileCNN(nn.Module):
+    """Branch C: High-resolution localized edge and cytoplasmic texture extractor."""
+    def __init__(self, out_dim: int = 512):
+        super().__init__()
+        self.features = nn.Sequential(
+            nn.Conv2d(3, 32, 3, padding=1), nn.BatchNorm2d(32), nn.GELU(),
+            nn.Conv2d(32, 32, 3, padding=1), nn.BatchNorm2d(32), nn.GELU(),
+            nn.MaxPool2d(2),
+            nn.Conv2d(32, 64, 3, padding=1), nn.BatchNorm2d(64), nn.GELU(),
+            nn.Conv2d(64, 64, 3, padding=1), nn.BatchNorm2d(64), nn.GELU(),
+            nn.MaxPool2d(2),
+            nn.Conv2d(64, 128, 5, padding=2), nn.BatchNorm2d(128), nn.GELU(),
+            nn.Conv2d(128, 128, 3, padding=1), nn.BatchNorm2d(128), nn.GELU(),
+            nn.MaxPool2d(2),
+            nn.Conv2d(128, 256, 3, padding=1), nn.BatchNorm2d(256), nn.GELU(),
+            nn.MaxPool2d(2),
+        )
+        self.pool = nn.AdaptiveAvgPool2d((4, 4))
+        self.proj = nn.Sequential(
+            nn.Flatten(),
+            nn.Linear(4096, out_dim),
+            nn.LayerNorm(out_dim),
+            nn.GELU(),
+            nn.Dropout(0.25),
+        )
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return self.proj(self.pool(self.features(x)))
+
+
+class DynamicGatingNetwork(nn.Module):
+    """Adaptive softmax weighting across fused feature streams."""
+    def __init__(self, in_dim: int = 1536 + 1536 + 512, num_branches: int = 3):
+        super().__init__()
+        self.gate = nn.Sequential(
+            nn.Linear(in_dim, 256),
+            nn.LayerNorm(256),
+            nn.GELU(),
+            nn.Dropout(0.2),
+            nn.Linear(256, num_branches),
+            nn.Softmax(dim=-1),
+        )
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return self.gate(x)
+
+
+class FocalLoss(nn.Module):
+    """
+    Multi-Class Focal Loss to focus on hard, subtle boundary classes.
+    FL(p_t) = - alpha_t * (1 - p_t)^gamma * log(p_t)
+    """
+    def __init__(self, gamma: float = 2.0, alpha=None, reduction: str = "mean"):
+        super().__init__()
+        self.gamma = gamma
+        self.alpha = alpha
+        self.reduction = reduction
+
+    def forward(self, logits: torch.Tensor, targets: torch.Tensor) -> torch.Tensor:
+        ce_loss = F.cross_entropy(logits, targets, reduction="none", weight=self.alpha)
+        p = torch.exp(-ce_loss)
+        focal_loss = ((1.0 - p) ** self.gamma) * ce_loss
+        if self.reduction == "mean":
+            return focal_loss.mean()
+        elif self.reduction == "sum":
+            return focal_loss.sum()
+        return focal_loss
+
+
+class BidirectionalCrossAttentionBlock(nn.Module):
+    """Bidirectional Pre-Norm Multi-Head Cross-Attention + FFN between two token streams."""
+    def __init__(self, embed_dim: int = 512, num_heads: int = 8, dropout: float = 0.15):
+        super().__init__()
+        self.norm_q1 = nn.LayerNorm(embed_dim)
+        self.norm_k1 = nn.LayerNorm(embed_dim)
+        self.attn_1to2 = nn.MultiheadAttention(embed_dim, num_heads, dropout=dropout, batch_first=True)
+
+        self.norm_q2 = nn.LayerNorm(embed_dim)
+        self.norm_k2 = nn.LayerNorm(embed_dim)
+        self.attn_2to1 = nn.MultiheadAttention(embed_dim, num_heads, dropout=dropout, batch_first=True)
+
+        self.ffn1 = nn.Sequential(
+            nn.LayerNorm(embed_dim),
+            nn.Linear(embed_dim, embed_dim * 2),
+            nn.GELU(),
+            nn.Dropout(dropout),
+            nn.Linear(embed_dim * 2, embed_dim),
+        )
+        self.ffn2 = nn.Sequential(
+            nn.LayerNorm(embed_dim),
+            nn.Linear(embed_dim, embed_dim * 2),
+            nn.GELU(),
+            nn.Dropout(dropout),
+            nn.Linear(embed_dim * 2, embed_dim),
+        )
+
+    def forward(self, x1: torch.Tensor, x2: torch.Tensor):
+        q1, k2 = self.norm_q1(x1), self.norm_k1(x2)
+        out1, w_1to2 = self.attn_1to2(q1, k2, k2)
+        x1 = x1 + out1
+        x1 = x1 + self.ffn1(x1)
+
+        q2, k1 = self.norm_q2(x2), self.norm_k2(x1)
+        out2, w_2to1 = self.attn_2to1(q2, k1, k1)
+        x2 = x2 + out2
+        x2 = x2 + self.ffn2(x2)
+        return x1, x2, w_1to2, w_2to1
+
+
+class AttentionTokenPool(nn.Module):
+    """Pools N spatial tokens into a single 512-dim summary via learned attention scores."""
+    def __init__(self, embed_dim: int = 512):
+        super().__init__()
+        self.scorer = nn.Sequential(
+            nn.LayerNorm(embed_dim),
+            nn.Linear(embed_dim, embed_dim // 4),
+            nn.GELU(),
+            nn.Linear(embed_dim // 4, 1),
+        )
+
+    def forward(self, tokens: torch.Tensor):
+        alpha = F.softmax(self.scorer(tokens), dim=1)
+        pooled = (tokens * alpha).sum(dim=1)
+        return pooled, alpha.squeeze(-1)
 
 
 def extract_cnn_grid_tokens(cnn: TileCNN, img: torch.Tensor) -> torch.Tensor:

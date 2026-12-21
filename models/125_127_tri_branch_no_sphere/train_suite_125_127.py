@@ -16,7 +16,7 @@ os.environ.setdefault("MPLBACKEND", "Agg")
 
 import numpy as np
 import pandas as pd
-from PIL import Image
+from PIL import Image, ImageFilter
 from tqdm import tqdm
 
 import torch
@@ -38,23 +38,75 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 SUITE_DIR = Path(__file__).resolve().parent
-MODELS_ROOT = SUITE_DIR.parent
-PROJECT_ROOT = MODELS_ROOT.parent
-
 sys.path.insert(0, str(SUITE_DIR))
-sys.path.insert(0, str(MODELS_ROOT / "104.4_tri_branch_wsi_7class"))
-sys.path.insert(0, str(MODELS_ROOT / "110_unified_cluster_classifier"))
-sys.path.insert(0, str(MODELS_ROOT / "111_cross_attention_cluster_classifier"))
 
-from model104_4_architecture import CLASSES_7, FocalLoss
-from train_model110 import EPOCH_TARGETS, make_16_crops_batch, RandomD4AndBlur
 from architectures_125_127 import (
+    CLASSES_7,
+    FocalLoss,
     Model125_TriBranchCrossAttnNet,
     Model127_DualScale20x40xCrossAttnNet,
 )
 
 IMAGENET_MEAN = [0.485, 0.456, 0.406]
 IMAGENET_STD = [0.229, 0.224, 0.225]
+
+EPOCH_TARGETS = {
+    "20X": {
+        "cohesive": 912,
+        "noncohesive": 383,
+        "dispersive": 315,
+        "dysplasia": 341,
+        "normal": 258,
+        "no_feature": 1800,
+        "blank": 700,
+    },
+    "40X": {
+        "cohesive": 1200,
+        "noncohesive": 460,
+        "dispersive": 588,
+        "dysplasia": 244,
+        "normal": 316,
+        "no_feature": 2000,
+        "blank": 800,
+    },
+}
+
+
+def make_16_crops_batch(img_tensor_512: torch.Tensor) -> torch.Tensor:
+    """Vectorized 4x4 sub-crop extraction directly on GPU batch [B, 3, 512, 512] -> [B, 16, 3, 224, 224]."""
+    crops = []
+    for r in range(4):
+        for c in range(4):
+            patch = img_tensor_512[:, :, r * 128:(r + 1) * 128, c * 128:(c + 1) * 128]
+            crops.append(F.interpolate(patch, size=(224, 224), mode="bilinear", align_corners=False))
+    return torch.stack(crops, dim=1)
+
+
+class RandomD4AndBlur:
+    """Applies exact D4 dihedral symmetry + occasional mild optical blur for scanner resilience."""
+    def __init__(self, blur_prob: float = 0.15):
+        self.blur_prob = blur_prob
+
+    def __call__(self, img: Image.Image) -> Image.Image:
+        k = random.randint(0, 7)
+        if k == 1:
+            img = img.transpose(Image.Transpose.ROTATE_90)
+        elif k == 2:
+            img = img.transpose(Image.Transpose.ROTATE_180)
+        elif k == 3:
+            img = img.transpose(Image.Transpose.ROTATE_270)
+        elif k == 4:
+            img = img.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+        elif k == 5:
+            img = img.transpose(Image.Transpose.FLIP_TOP_BOTTOM)
+        elif k == 6:
+            img = img.transpose(Image.Transpose.TRANSPOSE)
+        elif k == 7:
+            img = img.transpose(Image.Transpose.TRANSVERSE)
+
+        if random.random() < self.blur_prob:
+            img = img.filter(ImageFilter.GaussianBlur(radius=random.uniform(0.2, 0.9)))
+        return img
 
 # Model 126 Balanced 1:1 Class Pool per epoch (Training split only; Val/Test remain 100% real untouched)
 EPOCH_TARGETS_126 = {
