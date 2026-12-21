@@ -43,3 +43,6 @@ Thumbs.db
 *.log
 !models/04_cascade_series/4.3_tri_branch/weights/model4_3_best.pt
 !models/04_cascade_series/4.3.1_focal/weights/model4_3_1_best.pt
+
+# Generated full-project export archive (avoid zip-in-repo redundancy)
+exports/oscc-pattern-classification-clean.zip
