@@ -13,10 +13,12 @@ env/
 *.tiff
 *.svs
 
-# Keep UI and reporting diagrams/figures
-!reports/figures/*.png
-!benchmarks/benchmark_out/*.png
-!apps/streamlit_wsi_demo/*.png
+# Keep UI, heatmap, and reporting diagrams/figures
+!results/reports/figures/*.png
+!results/heatmaps/*.png
+!training/benchmarks/benchmark_out/*.png
+!legacy_apps/streamlit_wsi_demo/*.png
+!frontend/hero_bg.jpg
 
 # Large Feature Embeddings (optional, available locally or via releases)
 *.npy

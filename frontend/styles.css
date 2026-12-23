@@ -1,0 +1,93 @@
+/* OralPath AI Clinical Workbench — Fresh Bright Slate & Deep Teal Design */
+
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(180deg, #F8FAFC 0%, #F1F5F9 100%);
+    color: #0F172A;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+    border-right: 1px solid #E2E8F0;
+}
+
+.op-hero {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #CBD5E1;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+    margin-bottom: 1.25rem;
+}
+
+.op-hero-content {
+    padding: 1.5rem 2rem;
+    background: linear-gradient(90deg, rgba(255,255,255,0.97) 0%, rgba(255,255,255,0.88) 55%, rgba(248,250,252,0.45) 100%);
+}
+
+.op-kicker {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #0F766E;
+    background: #CCFBF1;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.55rem;
+}
+
+.op-title {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: #0F172A;
+    margin: 0 0 0.35rem 0;
+    line-height: 1.15;
+}
+
+.op-subtitle {
+    font-size: 0.95rem;
+    color: #475569;
+    margin: 0;
+    max-width: 680px;
+}
+
+.op-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 1.15rem 1.35rem;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+    margin-bottom: 1rem;
+}
+
+.op-risk-badge {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 0.28rem 0.7rem;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+}
+
+.op-risk-high { background: #FEE2E2; color: #991B1B; border: 1px solid #FECACA; }
+.op-risk-moderate { background: #FEF3C7; color: #92400E; border: 1px solid #FDE68A; }
+.op-risk-low { background: #D1FAE5; color: #065F46; border: 1px solid #A7F3D0; }
+.op-risk-neutral { background: #F1F5F9; color: #334155; border: 1px solid #CBD5E1; }
+
+.op-metric-label {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #64748B;
+    font-weight: 600;
+}
+
+.op-metric-val {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: #0F172A;
+    margin-top: 0.15rem;
+}
