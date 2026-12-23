@@ -1,0 +1,303 @@
+r"""
+model127_1_architecture.py
+--------------------------
+Atomic, self-contained Architecture for Model 127.1 (`Model127_1_DualScale20x40xCrossAttnNet`).
+Identical Dual-Magnification architecture to Model 127, packaged atomically for
+retraining with Early Stopping `patience=2` (`0.55*ValAcc + 0.45*ValMacroF1`, `max_epochs=12`).
+
+Parallel Dual-Magnification Cross-Attention between:
+  1. Wide-Field 20X Stream (1x 512x512 overview + 16 crops -> Frozen Phikon-A + TileCNN_20x)
+  2. High-Res 40X Quadrant Stream (2x2 = 4 quadrants from 1024x1024 -> Semi-Frozen Phikon-B + TileCNN_40x)
+Fuses 20X overview tokens <-> 40X quadrant tokens via 8-head Bidirectional Cross-Attention
++ Scale-Adaptive Softmax Gating -> 512->256->128->7 MLP Head.
+"""
+
+import os
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+
+os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
+
+CLASSES_7 = [
+    "cohesive",
+    "dysplasia",
+    "noncohesive",
+    "dispersive",
+    "normal",
+    "no_feature",
+    "blank",
+]
+
+
+def _load_phikon_offline_safe():
+    """Loads owkin/phikon strictly offline from local HuggingFace cache when available."""
+    from transformers import AutoModel
+    try:
+        return AutoModel.from_pretrained("owkin/phikon", local_files_only=True)
+    except Exception:
+        return AutoModel.from_pretrained("owkin/phikon")
+
+
+def load_phikon_frozen(device: str = "cpu") -> nn.Module:
+    """20X Wide-Field Branch: Frozen histological foundation ViT (zero grad memory)."""
+    model = _load_phikon_offline_safe()
+    for p in model.parameters():
+        p.requires_grad = False
+    return model.to(device)
+
+
+def load_phikon_finetuned(device: str = "cpu", unfreeze_blocks: int = 4) -> nn.Module:
+    """40X High-Res Branch: Phikon ViT with top-N transformer blocks + layernorm unfrozen."""
+    model = _load_phikon_offline_safe()
+    for p in model.parameters():
+        p.requires_grad = False
+
+    blocks = (
+        model.layers
+        if hasattr(model, "layers")
+        else (model.encoder.layer if hasattr(model, "encoder") and hasattr(model.encoder, "layer") else None)
+    )
+    if blocks is None:
+        raise RuntimeError("Could not locate ViT transformer blocks (expected model.layers or model.encoder.layer).")
+
+    for block in blocks[-unfreeze_blocks:]:
+        for p in block.parameters():
+            p.requires_grad = True
+
+    if hasattr(model, "layernorm"):
+        for p in model.layernorm.parameters():
+            p.requires_grad = True
+
+    return model.to(device)
+
+
+class TileCNN(nn.Module):
+    """High-resolution localized edge and cytoplasmic texture extractor."""
+    def __init__(self, out_dim: int = 512):
+        super().__init__()
+        self.features = nn.Sequential(
+            nn.Conv2d(3, 32, 3, padding=1), nn.BatchNorm2d(32), nn.GELU(),
+            nn.Conv2d(32, 32, 3, padding=1), nn.BatchNorm2d(32), nn.GELU(),
+            nn.MaxPool2d(2),
+            nn.Conv2d(32, 64, 3, padding=1), nn.BatchNorm2d(64), nn.GELU(),
+            nn.Conv2d(64, 64, 3, padding=1), nn.BatchNorm2d(64), nn.GELU(),
+            nn.MaxPool2d(2),
+            nn.Conv2d(64, 128, 5, padding=2), nn.BatchNorm2d(128), nn.GELU(),
+            nn.Conv2d(128, 128, 3, padding=1), nn.BatchNorm2d(128), nn.GELU(),
+            nn.MaxPool2d(2),
+            nn.Conv2d(128, 256, 3, padding=1), nn.BatchNorm2d(256), nn.GELU(),
+            nn.MaxPool2d(2),
+        )
+        self.pool = nn.AdaptiveAvgPool2d((4, 4))
+        self.proj = nn.Sequential(
+            nn.Flatten(),
+            nn.Linear(4096, out_dim),
+            nn.LayerNorm(out_dim),
+            nn.GELU(),
+            nn.Dropout(0.25),
+        )
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return self.proj(self.pool(self.features(x)))
+
+
+class DynamicGatingNetwork(nn.Module):
+    """Adaptive softmax weighting across fused scale streams."""
+    def __init__(self, in_dim: int = 1024, num_branches: int = 2):
+        super().__init__()
+        self.gate = nn.Sequential(
+            nn.Linear(in_dim, 256),
+            nn.LayerNorm(256),
+            nn.GELU(),
+            nn.Dropout(0.2),
+            nn.Linear(256, num_branches),
+            nn.Softmax(dim=-1),
+        )
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return self.gate(x)
+
+
+class FocalLoss(nn.Module):
+    """Multi-Class Focal Loss to focus on hard, subtle boundary classes."""
+    def __init__(self, gamma: float = 2.0, alpha=None, reduction: str = "mean"):
+        super().__init__()
+        self.gamma = gamma
+        self.alpha = alpha
+        self.reduction = reduction
+
+    def forward(self, logits: torch.Tensor, targets: torch.Tensor) -> torch.Tensor:
+        ce_loss = F.cross_entropy(logits, targets, reduction="none", weight=self.alpha)
+        p = torch.exp(-ce_loss)
+        focal_loss = ((1.0 - p) ** self.gamma) * ce_loss
+        if self.reduction == "mean":
+            return focal_loss.mean()
+        elif self.reduction == "sum":
+            return focal_loss.sum()
+        return focal_loss
+
+
+class BidirectionalCrossAttentionBlock(nn.Module):
+    """Bidirectional Pre-Norm Multi-Head Cross-Attention + FFN between two token streams."""
+    def __init__(self, embed_dim: int = 512, num_heads: int = 8, dropout: float = 0.15):
+        super().__init__()
+        self.norm_q1 = nn.LayerNorm(embed_dim)
+        self.norm_k1 = nn.LayerNorm(embed_dim)
+        self.attn_1to2 = nn.MultiheadAttention(embed_dim, num_heads, dropout=dropout, batch_first=True)
+
+        self.norm_q2 = nn.LayerNorm(embed_dim)
+        self.norm_k2 = nn.LayerNorm(embed_dim)
+        self.attn_2to1 = nn.MultiheadAttention(embed_dim, num_heads, dropout=dropout, batch_first=True)
+
+        self.ffn1 = nn.Sequential(
+            nn.LayerNorm(embed_dim),
+            nn.Linear(embed_dim, embed_dim * 2),
+            nn.GELU(),
+            nn.Dropout(dropout),
+            nn.Linear(embed_dim * 2, embed_dim),
+        )
+        self.ffn2 = nn.Sequential(
+            nn.LayerNorm(embed_dim),
+            nn.Linear(embed_dim, embed_dim * 2),
+            nn.GELU(),
+            nn.Dropout(dropout),
+            nn.Linear(embed_dim * 2, embed_dim),
+        )
+
+    def forward(self, x1: torch.Tensor, x2: torch.Tensor):
+        q1, k2 = self.norm_q1(x1), self.norm_k1(x2)
+        out1, w_1to2 = self.attn_1to2(q1, k2, k2)
+        x1 = x1 + out1
+        x1 = x1 + self.ffn1(x1)
+
+        q2, k1 = self.norm_q2(x2), self.norm_k2(x1)
+        out2, w_2to1 = self.attn_2to1(q2, k1, k1)
+        x2 = x2 + out2
+        x2 = x2 + self.ffn2(x2)
+        return x1, x2, w_1to2, w_2to1
+
+
+class AttentionTokenPool(nn.Module):
+    """Pools N spatial tokens into a single 512-dim summary via learned attention scores."""
+    def __init__(self, embed_dim: int = 512):
+        super().__init__()
+        self.scorer = nn.Sequential(
+            nn.LayerNorm(embed_dim),
+            nn.Linear(embed_dim, embed_dim // 4),
+            nn.GELU(),
+            nn.Linear(embed_dim // 4, 1),
+        )
+
+    def forward(self, tokens: torch.Tensor):
+        alpha = F.softmax(self.scorer(tokens), dim=1)
+        pooled = (tokens * alpha).sum(dim=1)
+        return pooled, alpha.squeeze(-1)
+
+
+def extract_cnn_grid_tokens(cnn: TileCNN, img: torch.Tensor) -> torch.Tensor:
+    """Runs TileCNN features -> AdaptiveAvgPool2d((4,4)) -> [B, 16, 256] aligned grid tokens."""
+    feat_map = cnn.pool(cnn.features(img))
+    B, C, H, W = feat_map.shape
+    return feat_map.view(B, C, H * W).transpose(1, 2)
+
+
+def extract_phikon_tokens(model: nn.Module, crops_16: torch.Tensor) -> torch.Tensor:
+    """Runs 16 crops [B, 16, 3, 224, 224] through Phikon ViT-B -> [B, 16, 768] CLS tokens."""
+    B, N, C, H, W = crops_16.shape
+    flat = crops_16.view(B * N, C, H, W)
+    enable_grad = (
+        model.training
+        and torch.is_grad_enabled()
+        and any(p.requires_grad for p in model.parameters())
+    )
+    with torch.set_grad_enabled(enable_grad):
+        cls = model(pixel_values=flat).last_hidden_state[:, 0, :]
+    return cls.view(B, N, 768)
+
+
+class Model127_1_DualScale20x40xCrossAttnNet(nn.Module):
+    """
+    Model 127.1 Atomic Architecture:
+    Dual-Magnification Parallel Cross-Attention (20X Wide-Field <-> 40X 4-Quadrant High-Res).
+    """
+    def __init__(self, num_classes: int = 7, embed_dim: int = 512, num_heads: int = 8, unfreeze_blocks: int = 4, device: str = "cpu"):
+        super().__init__()
+        self.num_classes = num_classes
+        self.device = device
+
+        # 20X Wide-Field Stream: Frozen Phikon-A + TileCNN_20x
+        self.phikon_a_20x = load_phikon_frozen(device)
+        self.cnn_20x = TileCNN(out_dim=embed_dim)
+        self.proj_20x_vit = nn.Sequential(nn.Linear(768, embed_dim), nn.LayerNorm(embed_dim), nn.GELU())
+        self.proj_20x_cnn = nn.Sequential(nn.Linear(256, embed_dim), nn.LayerNorm(embed_dim), nn.GELU())
+        self.norm_20x = nn.LayerNorm(embed_dim)
+        self.pos_20x = nn.Parameter(torch.randn(1, 16, embed_dim) * 0.02)
+
+        # 40X High-Power 4-Quadrant Stream: Semi-Frozen Phikon-B + TileCNN_40x
+        self.phikon_b_40x = load_phikon_finetuned(device, unfreeze_blocks=unfreeze_blocks)
+        self.cnn_40x = TileCNN(out_dim=embed_dim)
+        self.proj_40x_vit = nn.Sequential(nn.Linear(768, embed_dim), nn.LayerNorm(embed_dim), nn.GELU())
+        self.proj_40x_cnn = nn.Sequential(nn.Linear(256, embed_dim), nn.LayerNorm(embed_dim), nn.GELU())
+        self.norm_40x = nn.LayerNorm(embed_dim)
+        self.pos_40x = nn.Parameter(torch.randn(1, 16, embed_dim) * 0.02)
+
+        # Dedicated Inter-Scale Bidirectional Cross-Attention
+        self.xattn_20x_40x = BidirectionalCrossAttentionBlock(embed_dim=embed_dim, num_heads=num_heads, dropout=0.15)
+        self.xattn_refine = BidirectionalCrossAttentionBlock(embed_dim=embed_dim, num_heads=num_heads, dropout=0.15)
+
+        self.pool_20x = AttentionTokenPool(embed_dim=embed_dim)
+        self.pool_40x = AttentionTokenPool(embed_dim=embed_dim)
+
+        self.scale_gate = DynamicGatingNetwork(in_dim=embed_dim * 2, num_branches=2)
+        self.fusion_norm = nn.LayerNorm(embed_dim)
+
+        self.latent_proj = nn.Sequential(
+            nn.Linear(embed_dim, 256),
+            nn.LayerNorm(256),
+            nn.GELU(),
+            nn.Dropout(0.20),
+        )
+        self.classifier = nn.Sequential(
+            nn.Linear(256, 128),
+            nn.LayerNorm(128),
+            nn.GELU(),
+            nn.Dropout(0.15),
+            nn.Linear(128, num_classes),
+        )
+
+    def _extract_40x_quad_cnn_tokens(self, img_1024: torch.Tensor) -> torch.Tensor:
+        """Slices [B, 3, 1024, 1024] into 4 high-res 512x512 40X quadrants -> [B, 16, 256]."""
+        B, C, H, W = img_1024.shape
+        h2, w2 = H // 2, W // 2
+        quads = torch.cat([
+            img_1024[:, :, 0:h2, 0:w2],
+            img_1024[:, :, 0:h2, w2:W],
+            img_1024[:, :, h2:H, 0:w2],
+            img_1024[:, :, h2:H, w2:W],
+        ], dim=0)
+        feat = self.cnn_40x.features(quads)
+        pooled_2x2 = F.adaptive_avg_pool2d(feat, (2, 2))
+        return pooled_2x2.view(4, B, 256, 4).permute(1, 0, 3, 2).reshape(B, 16, 256)
+
+    def forward(self, crops_20x_16: torch.Tensor, img_20x_512: torch.Tensor, crops_40x_16: torch.Tensor, img_1024: torch.Tensor):
+        t20_v = self.proj_20x_vit(extract_phikon_tokens(self.phikon_a_20x, crops_20x_16))
+        t20_c = self.proj_20x_cnn(extract_cnn_grid_tokens(self.cnn_20x, img_20x_512))
+        tok_20x = self.norm_20x(t20_v + t20_c) + self.pos_20x
+
+        t40_v = self.proj_40x_vit(extract_phikon_tokens(self.phikon_b_40x, crops_40x_16))
+        t40_c = self.proj_40x_cnn(self._extract_40x_quad_cnn_tokens(img_1024))
+        tok_40x = self.norm_40x(t40_v + t40_c) + self.pos_40x
+
+        x20, x40, _, _ = self.xattn_20x_40x(tok_20x, tok_40x)
+        x20, x40, _, _ = self.xattn_refine(x20, x40)
+
+        p20, w20_map = self.pool_20x(x20)
+        p40, w40_map = self.pool_40x(x40)
+
+        scale_weights = self.scale_gate(torch.cat([p20, p40], dim=1))
+        fused_512 = self.fusion_norm(scale_weights[:, 0:1] * p20 + scale_weights[:, 1:2] * p40)
+
+        latent_256 = self.latent_proj(fused_512)
+        logits = self.classifier(latent_256)
+        return logits, scale_weights, w20_map, w40_map

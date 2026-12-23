@@ -51,10 +51,17 @@ def load_phikon_finetuned(device: str = "cpu", unfreeze_blocks: int = 4) -> nn.M
     for p in model.parameters():
         p.requires_grad = False
 
-    if hasattr(model, "layers"):
-        for block in model.layers[-unfreeze_blocks:]:
-            for p in block.parameters():
-                p.requires_grad = True
+    blocks = (
+        model.layers
+        if hasattr(model, "layers")
+        else (model.encoder.layer if hasattr(model, "encoder") and hasattr(model.encoder, "layer") else None)
+    )
+    if blocks is None:
+        raise RuntimeError("Could not locate ViT transformer blocks (expected model.layers or model.encoder.layer).")
+
+    for block in blocks[-unfreeze_blocks:]:
+        for p in block.parameters():
+            p.requires_grad = True
 
     if hasattr(model, "layernorm"):
         for p in model.layernorm.parameters():
