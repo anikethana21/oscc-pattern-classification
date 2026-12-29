@@ -1,93 +1,281 @@
-/* OralPath AI Clinical Workbench — Fresh Bright Slate & Deep Teal Design */
+/* styles.css — High-Contrast Light Glassmorphism Theme for OralPath AI */
 
-[data-testid="stAppViewContainer"] {
-    background: linear-gradient(180deg, #F8FAFC 0%, #F1F5F9 100%);
-    color: #0F172A;
+/* Hide default Streamlit chrome & sidebar */
+#MainMenu, footer, header, [data-testid="stSidebarNav"], [data-testid="collapsedControl"] {
+    visibility: hidden;
+    display: none !important;
 }
 
-[data-testid="stSidebar"] {
-    background-color: #FFFFFF;
-    border-right: 1px solid #E2E8F0;
+.block-container {
+    max-width: 1200px;
+    padding-top: 5.5rem;
+    padding-bottom: 3rem;
 }
 
-.op-hero {
-    position: relative;
-    border-radius: 14px;
-    overflow: hidden;
-    border: 1px solid #CBD5E1;
-    background-color: #FFFFFF;
-    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
-    margin-bottom: 1.25rem;
+/* Transparent frosted top navbar (dark text for high contrast) */
+.op-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 68px;
+    padding: 0 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+    z-index: 9999;
 }
 
-.op-hero-content {
-    padding: 1.5rem 2rem;
-    background: linear-gradient(90deg, rgba(255,255,255,0.97) 0%, rgba(255,255,255,0.88) 55%, rgba(248,250,252,0.45) 100%);
+.op-brand {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.7rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: #0f172a;
 }
 
-.op-kicker {
-    display: inline-block;
-    font-size: 0.72rem;
+.op-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2.2rem;
+}
+
+.op-nav-links a {
+    color: #0f172a;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-size: 0.9rem;
     font-weight: 700;
     letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #0F766E;
-    background: #CCFBF1;
-    padding: 0.25rem 0.65rem;
-    border-radius: 999px;
-    margin-bottom: 0.55rem;
+    transition: color 0.2s ease;
 }
 
-.op-title {
-    font-size: 1.85rem;
+.op-nav-links a:hover {
+    color: #0284c7;
+}
+
+/* Vertical spacer for centered pre-analysis state */
+.op-center-spacer {
+    height: 6vh;
+}
+
+/* Frosted glass card (applied to st.container(border=True)) */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: rgba(255, 255, 255, 0.55) !important;
+    backdrop-filter: blur(18px) !important;
+    -webkit-backdrop-filter: blur(18px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.85) !important;
+    border-radius: 18px !important;
+    padding: 2rem 2rem 1.75rem !important;
+    box-shadow: 0 12px 36px rgba(15, 23, 42, 0.14) !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+
+/* Keep every child block flush and evenly spaced */
+[data-testid="stVerticalBlockBorderWrapper"] > div {
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* Card title & subtitle (dark high-contrast) */
+.op-card-header {
+    text-align: center;
+    margin: 0 0 1.25rem 0;
+}
+
+.op-card-header h1,
+.op-card-title {
+    font-family: "Inter", sans-serif;
+    font-size: 2rem;
     font-weight: 800;
-    color: #0F172A;
+    color: #0f172a !important;
     margin: 0 0 0.35rem 0;
-    line-height: 1.15;
+    line-height: 1.2;
 }
 
-.op-subtitle {
+.op-card-sub {
     font-size: 0.95rem;
-    color: #475569;
+    font-weight: 500;
+    color: #334155;
     margin: 0;
-    max-width: 680px;
 }
 
-.op-card {
-    background: #FFFFFF;
-    border: 1px solid #E2E8F0;
+/* Dashed dropzone styling for Streamlit file uploader */
+[data-testid="stFileUploader"] {
+    width: 100% !important;
+}
+
+[data-testid="stFileUploader"] label,
+[data-testid="stFileUploader"] label p,
+[data-testid="stSelectbox"] label,
+[data-testid="stSelectbox"] label p {
+    color: #0f172a !important;
+    font-weight: 600 !important;
+    font-size: 0.92rem !important;
+    margin-bottom: 0.35rem !important;
+}
+
+[data-testid="stSelectbox"] [data-baseweb="select"] > div {
+    background: rgba(255, 255, 255, 0.85) !important;
+    border-color: rgba(15, 23, 42, 0.16) !important;
+    border-radius: 10px !important;
+    color: #0f172a !important;
+}
+
+[data-testid="stSelectbox"] [data-baseweb="select"] span,
+[data-testid="stSelectbox"] [data-baseweb="select"] svg {
+    color: #0f172a !important;
+    fill: #0f172a !important;
+}
+
+[data-testid="stProgress"] p {
+    color: #0f172a !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    background: rgba(255, 255, 255, 0.48) !important;
+    border: 1.8px dashed #0284c7 !important;
+    border-radius: 12px !important;
+    padding: 1.4rem 1.2rem !important;
+    color: #0f172a !important;
+}
+
+[data-testid="stFileUploaderDropzone"] span,
+[data-testid="stFileUploaderDropzone"] small,
+[data-testid="stFileUploaderDropzone"] div {
+    color: #1e293b !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button {
+    background: #8dadf6 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button:hover {
+    background: #0284c7 !important;
+}
+
+/* Uploaded file chip (light background & dark navy text) */
+[data-testid="stFileUploaderFile"],
+[data-testid="stFileUploaderDropzone"] [data-testid="stFileUploaderFile"] {
+    background-color: rgba(255, 255, 255, 0.92) !important;
+    border: 1px solid rgba(15, 23, 42, 0.16) !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stFileUploaderFileName"],
+[data-testid="stFileUploaderFile"] span,
+[data-testid="stFileUploaderFile"] small,
+[data-testid="stFileUploaderFile"] div {
+    color: #0f172a !important;
+}
+
+[data-testid="stFileUploaderDeleteBtn"] button,
+[data-testid="stFileUploaderDeleteBtn"] svg {
+    color: #475569 !important;
+    fill: #475569 !important;
+}
+
+/* Cyan-blue gradient primary button ("ANALYZE IMAGE →") */
+div.stButton > button[kind="primary"] {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    background: linear-gradient(90deg, #0284c7 0%, #06b6d4 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 0.72rem 1.25rem !important;
+    font-weight: 700 !important;
+    font-size: 0.95rem !important;
+    letter-spacing: 0.06em !important;
+    margin: 0.5rem 0 0 0 !important;
+    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.30) !important;
+    transition: transform 0.15s ease, filter 0.2s ease !important;
+}
+
+div.stButton > button[kind="primary"]:hover {
+    filter: brightness(1.06);
+    transform: translateY(-1px);
+}
+
+div.stButton > button[kind="primary"]:disabled {
+    background: rgba(100, 116, 139, 0.30) !important;
+    color: #475569 !important;
+    box-shadow: none !important;
+}
+
+/* Frosted-glass "Analysis Results" inner box (flush, aligned, never clipped) */
+.op-results-box {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0.5rem 0 0 0;
+    padding: 1.15rem 1.25rem;
+    background: rgba(255, 255, 255, 0.62);
+    border: 1px solid rgba(15, 23, 42, 0.12);
     border-radius: 12px;
-    padding: 1.15rem 1.35rem;
-    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
-    margin-bottom: 1rem;
+    text-align: center;
 }
 
-.op-risk-badge {
-    display: inline-block;
-    font-size: 0.74rem;
+.op-results-title {
+    font-size: 1.15rem;
     font-weight: 700;
-    letter-spacing: 0.05em;
-    padding: 0.28rem 0.7rem;
-    border-radius: 6px;
-    margin-bottom: 0.5rem;
+    color: #0f172a;
+    margin-bottom: 0.25rem;
 }
 
-.op-risk-high { background: #FEE2E2; color: #991B1B; border: 1px solid #FECACA; }
-.op-risk-moderate { background: #FEF3C7; color: #92400E; border: 1px solid #FDE68A; }
-.op-risk-low { background: #D1FAE5; color: #065F46; border: 1px solid #A7F3D0; }
-.op-risk-neutral { background: #F1F5F9; color: #334155; border: 1px solid #CBD5E1; }
+.op-results-placeholder {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #475569;
+}
 
-.op-metric-label {
-    font-size: 0.74rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: #64748B;
+.op-results-verdict {
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+}
+
+/* About & Contact secondary pages */
+.op-page-card {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 18px;
+    padding: 2rem 2.25rem;
+    color: #1e293b;
+    max-width: 720px;
+    margin: 2rem auto 0;
+    box-shadow: 0 12px 36px rgba(15, 23, 42, 0.14);
+}
+
+.op-page-card h1 {
+    color: #0f172a;
+    margin-top: 0;
+}
+
+.op-page-card h3 {
+    color: #0284c7;
+    margin-top: 1.4rem;
+}
+
+.op-page-card a {
+    color: #0284c7;
+    text-decoration: none;
     font-weight: 600;
 }
 
-.op-metric-val {
-    font-size: 1.45rem;
-    font-weight: 800;
-    color: #0F172A;
-    margin-top: 0.15rem;
+.op-page-card a:hover {
+    text-decoration: underline;
 }

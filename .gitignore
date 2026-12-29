@@ -32,6 +32,11 @@ __pycache__/
 *.py[cod]
 *.class
 
+# Secrets & Runtime Temp
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+_tmp/
+
 # IDE & OS
 .idea/
 .vscode/
@@ -39,12 +44,16 @@ __pycache__/
 Thumbs.db
 .DS_Store
 
-# Model Weights (>100MB cannot be pushed to standard GitHub without Git LFS)
+# Model Weights (>100MB cannot be pushed to standard GitHub without Git LFS / Releases)
 *.pt
 *.pth
 *.log
 !models/04_cascade_series/4.3_tri_branch/weights/model4_3_best.pt
 !models/04_cascade_series/4.3.1_focal/weights/model4_3_1_best.pt
+
+# Ignore local ad-hoc heatmap test snapshots
+results/heatmaps/test_*
+results/heatmaps/IMG_*
 
 # Generated full-project export archive (avoid zip-in-repo redundancy)
 exports/oscc-pattern-classification-clean.zip

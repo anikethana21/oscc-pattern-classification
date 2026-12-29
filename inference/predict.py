@@ -1,9 +1,10 @@
 """
 predict.py
 ----------
-Unified Inference Engine for OralPath AI (Models 127.1 [40X/20X] & 128 Dual-Native).
-Also runs batch locked-test evaluation + silent spatial attention heatmap export
-into `results/heatmaps/<wsi_name>_heatmap.png` without displaying heatmaps in UI.
+Unified Inference Engine for OralPath AI
+(Models 127.2 [40X/20X], 127.1 [40X/20X], and 128 Dual-Native).
+Provides single-tile, WSI multi-tile, and `predict_single_tile` helpers
+alongside silent spatial attention heatmap export into `results/heatmaps/`.
 """
 
 from __future__ import annotations
@@ -33,6 +34,7 @@ RESULTS_HEATMAPS_DIR = PROJECT_ROOT / "results" / "heatmaps"
 for p in [
     PROJECT_ROOT,
     PROJECT_ROOT / "inference",
+    PROJECT_ROOT / "models" / "127.2_dual_scale_p3",
     PROJECT_ROOT / "models" / "127.1_dual_scale_val_loss",
     PROJECT_ROOT / "models" / "128_dual_scale_token_film",
 ]:
@@ -109,27 +111,47 @@ CLASS_META = {
 }
 
 MODEL_REGISTRY = {
+    "127_2_40x": {
+        "key": "127_2_40x",
+        "name": "Model 127.2 · Dual-Scale 20X↔4×40X (40X Primary)",
+        "badge": "RECOMMENDED · 40X",
+        "zoom": "40X",
+        "test_acc": "95.52%",
+        "macro_f1": "90.33%",
+        "roc_auc": "0.9914",
+        "checkpoint": PROJECT_ROOT / "models" / "127.2_dual_scale_p3" / "outputs_model127_2_40X" / "weights" / "model127_2_40X_best.pt",
+        "metrics_json": PROJECT_ROOT / "models" / "127.2_dual_scale_p3" / "outputs_model127_2_40X" / "model127_2_40X_metrics.json",
+    },
+    "127_2_20x": {
+        "key": "127_2_20x",
+        "name": "Model 127.2 · Dual-Scale 20X↔4×40X (20X Wide-Field)",
+        "badge": "20X WIDE-FIELD",
+        "zoom": "20X",
+        "test_acc": "91.69%",
+        "macro_f1": "82.02%",
+        "roc_auc": "0.9863",
+        "checkpoint": PROJECT_ROOT / "models" / "127.2_dual_scale_p3" / "outputs_model127_2_20X" / "weights" / "model127_2_20X_best.pt",
+        "metrics_json": PROJECT_ROOT / "models" / "127.2_dual_scale_p3" / "outputs_model127_2_20X" / "model127_2_20X_metrics.json",
+    },
     "127_1_40x": {
         "key": "127_1_40x",
-        "name": "Model 127.1 · Dual-Scale 20X↔4×40X (40X Primary)",
-        "badge": "RECOMMENDED · 40X",
+        "name": "Model 127.1 · Dual-Scale 20X↔4×40X (40X)",
+        "badge": "40X",
         "zoom": "40X",
         "test_acc": "94.14%",
         "macro_f1": "86.45%",
         "roc_auc": "0.9927",
-        "early_stop": "Stopped Ep 3 → Restored Ep 1 (patience=2)",
         "checkpoint": PROJECT_ROOT / "models" / "127.1_dual_scale_val_loss" / "outputs_model127_1_40X" / "weights" / "model127_1_40X_best.pt",
         "metrics_json": PROJECT_ROOT / "models" / "127.1_dual_scale_val_loss" / "outputs_model127_1_40X" / "model127_1_40X_metrics.json",
     },
     "127_1_20x": {
         "key": "127_1_20x",
-        "name": "Model 127.1 · Dual-Scale 20X↔4×40X (20X Wide-Field)",
-        "badge": "20X WIDE-FIELD",
+        "name": "Model 127.1 · Dual-Scale 20X↔4×40X (20X)",
+        "badge": "20X",
         "zoom": "20X",
         "test_acc": "92.08%",
         "macro_f1": "83.53%",
         "roc_auc": "0.9904",
-        "early_stop": "Stopped Ep 10 → Restored Ep 8 (patience=2)",
         "checkpoint": PROJECT_ROOT / "models" / "127.1_dual_scale_val_loss" / "outputs_model127_1_20X" / "weights" / "model127_1_20X_best.pt",
         "metrics_json": PROJECT_ROOT / "models" / "127.1_dual_scale_val_loss" / "outputs_model127_1_20X" / "model127_1_20X_metrics.json",
     },
@@ -140,8 +162,7 @@ MODEL_REGISTRY = {
         "zoom": "40X / 20X Native",
         "test_acc": "94.76% (40X) / 91.14% (20X)",
         "macro_f1": "87.32% (40X) / 79.62% (20X)",
-        "roc_auc": "0.9702 (40X) / 0.9647 (20X)",
-        "early_stop": "Best Ep 10 (max 12 ep)",
+        "roc_auc": "0.9702 (40X) / 0.9700 (20X)",
         "checkpoint": PROJECT_ROOT / "models" / "128_dual_scale_token_film" / "outputs_model128_dual_native" / "weights" / "model128_dual_native_best.pt",
         "metrics_json": PROJECT_ROOT / "models" / "128_dual_scale_token_film" / "outputs_model128_dual_native" / "model128_dual_native_metrics.json",
     },
@@ -153,7 +174,7 @@ _TRANSFORM = transforms.Compose([
 ])
 
 _DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-_MODEL_CACHE: dict = {"key": None, "model": None, "ood_threshold": None}
+_MODEL_CACHE: dict = {"key": None, "ckpt_path": None, "model": None, "ood_threshold": None}
 
 
 def _make_16_crops(t512: torch.Tensor) -> torch.Tensor:
@@ -184,11 +205,35 @@ def _make_40x_quad_16_crops(t1024: torch.Tensor) -> torch.Tensor:
     return torch.stack(crops, dim=1)
 
 
-def get_loaded_model(model_key: str):
+def _resolve_model_key_from_weights(weights_path: str | Path | None, default_key: str = "127_2_40x") -> str:
+    if not weights_path:
+        return default_key
+    wp = str(weights_path).lower()
+    if "127_2_20x" in wp:
+        return "127_2_20x"
+    if "127_2_40x" in wp:
+        return "127_2_40x"
+    if "127_1_20x" in wp:
+        return "127_1_20x"
+    if "127_1_40x" in wp:
+        return "127_1_40x"
+    if "128" in wp:
+        return "128_dual_native"
+    return default_key
+
+
+def get_loaded_model(model_key: str, override_checkpoint: str | Path | None = None):
     if model_key not in MODEL_REGISTRY:
         raise ValueError(f"Unsupported model_key: {model_key}")
-    if _MODEL_CACHE["key"] == model_key and _MODEL_CACHE["model"] is not None:
-        return _MODEL_CACHE["model"], _MODEL_CACHE["ood_threshold"], MODEL_REGISTRY[model_key]
+    meta = MODEL_REGISTRY[model_key]
+    ckpt_path = Path(override_checkpoint) if override_checkpoint and Path(override_checkpoint).exists() else meta["checkpoint"]
+
+    if (
+        _MODEL_CACHE["key"] == model_key
+        and _MODEL_CACHE["ckpt_path"] == str(ckpt_path)
+        and _MODEL_CACHE["model"] is not None
+    ):
+        return _MODEL_CACHE["model"], _MODEL_CACHE["ood_threshold"], meta
 
     if _MODEL_CACHE["model"] is not None:
         del _MODEL_CACHE["model"]
@@ -196,15 +241,20 @@ def get_loaded_model(model_key: str):
         if torch.cuda.is_available():
             torch.cuda.empty_cache()
 
-    meta = MODEL_REGISTRY[model_key]
-    ckpt_path = meta["checkpoint"]
     if not ckpt_path.exists():
         raise FileNotFoundError(f"Checkpoint not found: {ckpt_path}")
 
     ckpt = torch.load(str(ckpt_path), map_location=_DEVICE, weights_only=False)
     ood_threshold = None
 
-    if model_key.startswith("127_1"):
+    if model_key.startswith("127_2"):
+        from model127_2_architecture import Model127_2_DualScale20x40xCrossAttnNet
+        model = Model127_2_DualScale20x40xCrossAttnNet(
+            num_classes=len(CLASSES_7), embed_dim=512, num_heads=8, unfreeze_blocks=4, device=str(_DEVICE)
+        ).to(_DEVICE)
+        sd = ckpt.get("state_dict", ckpt)
+        model.load_state_dict({k.replace("module.", ""): v for k, v in sd.items()}, strict=True)
+    elif model_key.startswith("127_1"):
         from model127_1_architecture import Model127_1_DualScale20x40xCrossAttnNet
         model = Model127_1_DualScale20x40xCrossAttnNet(
             num_classes=len(CLASSES_7), embed_dim=512, num_heads=8, unfreeze_blocks=4, device=str(_DEVICE)
@@ -225,6 +275,7 @@ def get_loaded_model(model_key: str):
         p.requires_grad_(False)
 
     _MODEL_CACHE["key"] = model_key
+    _MODEL_CACHE["ckpt_path"] = str(ckpt_path)
     _MODEL_CACHE["model"] = model
     _MODEL_CACHE["ood_threshold"] = ood_threshold
     return model, ood_threshold, meta
@@ -233,23 +284,23 @@ def get_loaded_model(model_key: str):
 @torch.no_grad()
 def predict_single_image(
     img_pil: Image.Image,
-    model_key: str = "127_1_40x",
+    model_key: str = "127_2_40x",
     wsi_name: str = "uploaded_tile",
     scale_mode: str = "40X",
     save_heatmap: bool = True,
+    override_checkpoint: str | Path | None = None,
 ) -> dict:
     """
     Runs inference on one microscopy tile/image.
-    When `save_heatmap=True`, writes the spatial attention heatmap PNG silently into
-    `results/heatmaps/` under `<wsi_name>_<model_key>_heatmap.png` without returning image bytes.
+    When `save_heatmap=True`, writes `<wsi_name>_<model_key>_heatmap.png` under `results/heatmaps/`.
     """
     t0 = time.perf_counter()
-    model, ood_thresh, meta = get_loaded_model(model_key)
+    model, ood_thresh, meta = get_loaded_model(model_key, override_checkpoint=override_checkpoint)
     rgb = img_pil.convert("RGB")
     ood_info = None
 
     with torch.amp.autocast("cuda", enabled=(_DEVICE.type == "cuda")):
-        if model_key.startswith("127_1"):
+        if model_key.startswith("127_2") or model_key.startswith("127_1"):
             t1024 = _TRANSFORM(rgb.resize((1024, 1024), Image.Resampling.BILINEAR)).unsqueeze(0).to(_DEVICE)
             t512 = F.interpolate(t1024, size=(512, 512), mode="bilinear", align_corners=False)
             c20 = _make_16_crops(t512)
@@ -314,18 +365,81 @@ def predict_single_image(
     }
 
 
+def predict_single_tile(
+    region_rgb: Image.Image,
+    weights_path: str | Path | None = None,
+    model_key: str | None = None,
+) -> dict:
+    """Adapter for `inference/wsi_pipeline.py` single-tile WSI loop."""
+    res = predict_tiles_batch([region_rgb], weights_path=weights_path, model_key=model_key, batch_size=1)
+    return res[0]
+
+
+@torch.inference_mode()
+def predict_tiles_batch(
+    regions_rgb: list[Image.Image],
+    weights_path: str | Path | None = None,
+    model_key: str | None = None,
+    batch_size: int = 8,
+) -> list[dict]:
+    """
+    Batched GPU inference over multiple WSI tiles (4-6x faster than tile-by-tile).
+    Supports Model 127.2, Model 127.1, and Model 128 Dual-Native.
+    """
+    if not regions_rgb:
+        return []
+    resolved_key = model_key or _resolve_model_key_from_weights(weights_path, default_key="127_2_40x")
+    model, _, _ = get_loaded_model(resolved_key, override_checkpoint=weights_path)
+    scale_mode = "20X" if "20x" in resolved_key else "40X"
+    results: list[dict] = []
+
+    for i in range(0, len(regions_rgb), batch_size):
+        chunk = regions_rgb[i:i + batch_size]
+        with torch.amp.autocast("cuda", enabled=(_DEVICE.type == "cuda")):
+            if resolved_key.startswith("127_2") or resolved_key.startswith("127_1"):
+                batch_t1024 = torch.stack([
+                    _TRANSFORM(img.convert("RGB").resize((1024, 1024), Image.Resampling.BILINEAR))
+                    for img in chunk
+                ]).to(_DEVICE, non_blocking=True)
+                batch_t512 = F.interpolate(batch_t1024, size=(512, 512), mode="bilinear", align_corners=False)
+                c20 = _make_16_crops(batch_t512)
+                c40 = _make_40x_quad_16_crops(batch_t1024)
+                logits, _, _, _ = model(c20, batch_t512, c40, batch_t1024)
+                probs_np = F.softmax(logits.float(), dim=-1).cpu().numpy()
+            else:
+                batch_t512 = torch.stack([
+                    _TRANSFORM(img.convert("RGB").resize((512, 512), Image.Resampling.BILINEAR))
+                    for img in chunk
+                ]).to(_DEVICE, non_blocking=True)
+                c16 = _make_16_crops(batch_t512)
+                if scale_mode == "20X":
+                    logits, _, dists, _ = model(batch_t512, c16, None, None)
+                else:
+                    logits, _, dists, _ = model(None, None, batch_t512, c16)
+                fused, _, _ = model.compute_fused_probs(logits, dists, cls_weight=0.70)
+                probs_np = fused.cpu().numpy()
+
+        for row_probs in probs_np:
+            top_idx = int(np.argmax(row_probs))
+            pred_cls = CLASSES_7[top_idx]
+            results.append({
+                "pred_class": pred_cls,
+                "confidence": round(float(row_probs[top_idx]) * 100.0, 2),
+                "probs_map": {c: round(float(row_probs[j]), 4) for j, c in enumerate(CLASSES_7)},
+            })
+
+    return results
+
+
 @torch.no_grad()
 def predict_wsi_tiles(
     named_images: list[tuple[str, Image.Image]],
-    model_key: str = "127_1_40x",
+    model_key: str = "127_2_40x",
     wsi_name: str = "wsi_case",
     scale_mode: str = "40X",
     save_heatmaps: bool = True,
 ) -> dict:
-    """
-    Runs tile-by-tile inference across a multi-tile WSI, aggregates clinical staging
-    via `inference/staging.py`, and silently writes slide + tile heatmaps into `results/heatmaps/`.
-    """
+    """Runs multi-tile WSI inference and aggregates 5-class clinical staging."""
     t0 = time.perf_counter()
     tile_records = []
     for idx, (fname, pil_img) in enumerate(named_images):
@@ -334,7 +448,7 @@ def predict_wsi_tiles(
             model_key=model_key,
             wsi_name=f"{wsi_name}_{Path(fname).stem}",
             scale_mode=scale_mode,
-            save_heatmap=(save_heatmaps and idx < 8),  # cap per-tile heatmaps for speed, always build slide heatmap
+            save_heatmap=(save_heatmaps and idx < 8),
         )
         tile_records.append({
             "filename": fname,
@@ -358,10 +472,9 @@ def predict_wsi_tiles(
 
 
 def main():
-    parser = argparse.ArgumentParser(description="OralPath AI Offline Inference & Silent Heatmap Test")
-    parser.add_argument("--model", type=str, default="127_1_40x", choices=list(MODEL_REGISTRY.keys()))
+    parser = argparse.ArgumentParser(description="OralPath AI Offline Inference")
+    parser.add_argument("--model", type=str, default="127_2_40x", choices=list(MODEL_REGISTRY.keys()))
     parser.add_argument("--image", type=str, default="", help="Single image path to classify")
-    parser.add_argument("--manifest_samples", type=int, default=0, help="Run test predictions + heatmaps on N locked-test WSI tiles")
     args = parser.parse_args()
 
     if args.image:
@@ -369,27 +482,6 @@ def main():
         with Image.open(p) as im:
             out = predict_single_image(im, model_key=args.model, wsi_name=p.stem, save_heatmap=True)
         print(out)
-
-    if args.manifest_samples > 0:
-        zoom = "20X" if "20x" in args.model else "40X"
-        mpath = PROJECT_ROOT / "data" / "manifests" / "oscc_27k" / f"manifest_{zoom}_122_3split.csv"
-        df = pd.read_csv(mpath)
-        test_df = df[df["split"] == "test"]
-        # Pick 1 sample per priority class up to manifest_samples
-        chosen = []
-        for cls_name in ["dispersive", "noncohesive", "cohesive", "dysplasia", "normal"]:
-            sub = test_df[test_df["class_name"] == cls_name]
-            if not sub.empty:
-                chosen.append(sub.iloc[0])
-            if len(chosen) >= args.manifest_samples:
-                break
-        for row in chosen:
-            p = Path(row["file_path"])
-            if not p.exists():
-                continue
-            with Image.open(p) as im:
-                out = predict_single_image(im, model_key=args.model, wsi_name=p.stem, scale_mode=zoom, save_heatmap=True)
-            print(f"[TEST HEATMAP] true={row['class_name']} | pred={out['predicted_class']} ({out['confidence']}%) -> {out['heatmap_stored']}")
 
 
 if __name__ == "__main__":

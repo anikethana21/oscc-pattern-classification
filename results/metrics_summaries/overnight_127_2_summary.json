@@ -1,0 +1,21 @@
+{
+  "completed_at": "2026-12-24T05:55:11.604548",
+  "paused": false,
+  "total_elapsed_min": 292.92,
+  "stages": [
+    {
+      "stage": "Model_127_2_40X",
+      "status": "skipped",
+      "returncode": 0,
+      "elapsed_min": 0.0
+    },
+    {
+      "stage": "Model_127_2_20X",
+      "status": "done",
+      "returncode": 0,
+      "elapsed_min": 292.88
+    }
+  ],
+  "docx_returncode": 0,
+  "log_file": "D:\\Project\\overnight_127_2.log"
+}

@@ -2,9 +2,8 @@
 backend/api.py
 --------------
 OralPath AI REST Backend (Starlette + Uvicorn).
-Serves Model 127.1 (40X & 20X) and Model 128 Dual-Native for single-tile and
-multi-tile WSI staging inference, while silently saving spatial attention and
-WSI risk heatmaps into `results/heatmaps/` keyed by WSI name.
+Serves Model 127.2 (40X & 20X), Model 127.1, and Model 128 Dual-Native for single-tile and
+multi-tile WSI staging inference, while saving spatial attention and WSI risk heatmaps into `results/heatmaps/`.
 """
 
 from __future__ import annotations
@@ -68,8 +67,6 @@ async def list_models(request):
                     "accuracy": tm.get("accuracy"),
                     "macro_f1": tm.get("macro_f1"),
                     "weighted_f1": tm.get("weighted_f1"),
-                    "best_epoch": raw.get("best_epoch"),
-                    "stopped_epoch": raw.get("stopped_epoch"),
                 }
             except Exception:
                 pass
@@ -81,7 +78,6 @@ async def list_models(request):
             "test_acc": meta["test_acc"],
             "macro_f1": meta["macro_f1"],
             "roc_auc": meta["roc_auc"],
-            "early_stop": meta["early_stop"],
             "ready": meta["checkpoint"].exists(),
             "metrics": metrics_summary,
         })
@@ -94,7 +90,7 @@ async def predict_tile(request):
     if upload is None:
         return JSONResponse({"error": "No image file provided under field 'file'."}, status_code=400)
 
-    model_key = str(form.get("model_key", "127_1_40x"))
+    model_key = str(form.get("model_key", "127_2_40x"))
     scale_mode = str(form.get("scale_mode", "40X"))
     raw_name = getattr(upload, "filename", None) or "tile"
     wsi_name = str(form.get("wsi_name") or Path(raw_name).stem)
@@ -112,10 +108,9 @@ async def predict_tile(request):
             model_key,
             wsi_name,
             scale_mode,
-            True,  # Silently save heatmap PNG to results/heatmaps/
+            True,
         )
 
-    # Strip internal heatmap filename so frontend never renders or displays heatmaps
     res_public = {k: v for k, v in res.items() if k != "heatmap_stored"}
     return JSONResponse(res_public)
 
@@ -126,7 +121,7 @@ async def predict_wsi(request):
     if not uploads:
         return JSONResponse({"error": "No tile files provided under field 'files'."}, status_code=400)
 
-    model_key = str(form.get("model_key", "127_1_40x"))
+    model_key = str(form.get("model_key", "127_2_40x"))
     scale_mode = str(form.get("scale_mode", "40X"))
     wsi_name = str(form.get("wsi_name") or "wsi_case")
 
@@ -150,7 +145,7 @@ async def predict_wsi(request):
             model_key,
             wsi_name,
             scale_mode,
-            True,  # Silently save slide & tile heatmaps to results/heatmaps/
+            True,
         )
 
     return JSONResponse(res)
@@ -163,7 +158,7 @@ routes = [
     Route("/api/predict_wsi", predict_wsi, methods=["POST"]),
 ]
 
-app = Starlette(debug=False, routes=routes)
+app = Starlette(routes=routes)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -171,8 +166,5 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-
 if __name__ == "__main__":
-    host = os.environ.get("ORALPATH_API_HOST", "127.0.0.1")
-    port = int(os.environ.get("ORALPATH_API_PORT", "8787"))
-    uvicorn.run(app, host=host, port=port, log_level="info")
+    uvicorn.run(app, host="127.0.0.1", port=8787, log_level="info")
