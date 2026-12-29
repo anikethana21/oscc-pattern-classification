@@ -19,6 +19,9 @@ env/
 !training/benchmarks/benchmark_out/*.png
 !legacy_apps/streamlit_wsi_demo/*.png
 !frontend/hero_bg.jpg
+!frontend/hero1_bg.png
+!frontend/pages/hero1_bg.png
+!glass_oscc_web/static/hero_bg.jpg
 
 # Large Feature Embeddings (optional, available locally or via releases)
 *.npy
